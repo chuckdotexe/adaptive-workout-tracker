@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "processed-2026-11-27-w6d5",
-  "updatedAt": "2026-11-27T14:31:44.262Z",
+  "revision": "processed-2026-11-28-w6d6",
+  "updatedAt": "2026-11-28T23:26:05Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -130,144 +130,13 @@
     {
       "id": "31d0d958-a7a9-4769-b991-2a39a0cd02e0",
       "digest": "566389e82ffdab6ea5ab63a77fc39b444e577e5c60ab5f515273ab4a70aa76d0"
+    },
+    {
+      "id": "b9709bcf-04b3-4346-a49f-95cf51db4418",
+      "digest": "758485d1ca40a504b844a0b0494fd23c0a4e732dc216adb7a13e5cf498eb82c0"
     }
   ],
   "workouts": [
-    {
-      "week": 6,
-      "day": 6,
-      "dayLabel": "Saturday - Upper C — Chest + Arms + Delts",
-      "exercises": [
-        {
-          "exerciseId": "w6d6e1",
-          "weight": 85,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "Nov 14: 85 x 10/10/10/9; consolidate ten reps.",
-          "lastSet": {
-            "date": "2026-11-21",
-            "weight": 75,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w6d6e2",
-          "weight": 90,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Nov 14: 80 x 15 twice, final 2 RIR; progress load.",
-          "lastSet": {
-            "date": "2026-11-21",
-            "weight": 70,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w6d6e11",
-          "weight": 25,
-          "targetReps": 17,
-          "increment": null,
-          "reason": "Nov 14: 25 x 20/20/15, final 1 RIR; target consistent reps.",
-          "lastSet": {
-            "date": "2026-11-21",
-            "weight": 20,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w6d6e4",
-          "weight": 70,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "Nov 14: 70 x 12/12/10, final 1 RIR; consolidate at 2 RIR.",
-          "lastSet": {
-            "date": "2026-11-21",
-            "weight": 60,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 4,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w6d6e5",
-          "weight": 35,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "Nov 14: 35 x 15 at 2 RIR on final set; consolidate across three sets.",
-          "lastSet": {
-            "date": "2026-11-23",
-            "weight": 30,
-            "unit": "lb",
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w6d6e8",
-          "weight": 30,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "Nov 14: 30 x 15 three sets, final 1 RIR; reduce one rep.",
-          "lastSet": {
-            "date": "2026-11-21",
-            "weight": 25,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w6d6e7",
-          "weight": 25,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Nov 14: 25 x 12/10/10 at 2 RIR; build consistency.",
-          "lastSet": {
-            "date": "2026-11-21",
-            "weight": 20,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w6d6e10",
-          "weight": 80,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Nov 14: 75 x 15 twice at 3 RIR; increase load.",
-          "lastSet": {
-            "date": "2026-11-21",
-            "weight": 65,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 7,
       "day": 1,
@@ -286,7 +155,7 @@
             "reps": 5,
             "rir": 2,
             "bodyweight": false,
-            "loadSemantics": "total"
+            "loadSemantics": ""
           }
         },
         {
@@ -318,7 +187,7 @@
             "reps": 8,
             "rir": 2,
             "bodyweight": false,
-            "loadSemantics": "total"
+            "loadSemantics": ""
           }
         },
         {
@@ -334,7 +203,7 @@
             "reps": 8,
             "rir": 2,
             "bodyweight": false,
-            "loadSemantics": "total"
+            "loadSemantics": ""
           }
         },
         {
@@ -350,15 +219,15 @@
             "reps": 14,
             "rir": 1,
             "bodyweight": false,
-            "loadSemantics": "total"
+            "loadSemantics": ""
           }
         },
         {
           "exerciseId": "w7d1e6",
           "weight": 70,
-          "targetReps": 11,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Week 6: 70 x 11/11 at 2 RIR; build reps.",
+          "reason": "Nov 23: 70 x 11/11 at RIR 2; trial 12 within range, stop at RIR 2.",
           "lastSet": {
             "date": "2026-11-23",
             "weight": 70,
@@ -371,18 +240,17 @@
         },
         {
           "exerciseId": "w7d1e7",
-          "weight": 30,
+          "weight": 35,
           "targetReps": 15,
           "increment": null,
-          "reason": "Week 6: 30 x 15/15 at 2 RIR; maintain load pending small increment.",
+          "reason": "Nov 28: 35 x 15/15/13 at RIR 2; use demonstrated 35 for two sets, stop at RIR 2.",
           "lastSet": {
-            "date": "2026-11-23",
-            "weight": 30,
-            "unit": "lb",
-            "reps": 15,
+            "date": "2026-11-28",
+            "weight": 35,
+            "reps": 13,
             "rir": 2,
             "bodyweight": false,
-            "loadSemantics": "total"
+            "loadSemantics": "35 lb"
           }
         }
       ]
@@ -758,14 +626,77 @@
           }
         }
       ]
+    },
+    {
+      "week": 7,
+      "day": 6,
+      "dayLabel": "Saturday - Upper C — Chest + Arms + Delts",
+      "exercises": [
+        {
+          "exerciseId": "w7d6e1",
+          "weight": 85,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w7d6e2",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w7d6e4",
+          "weight": 70,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w7d6e5",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w7d6e7",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w7d6e8",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w7d6e10",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w7d6e11",
+          "weight": 25,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1445:V1460",
-    "verifiedAt": "2026-11-27T14:31:44.262Z",
+    "range": "'Workout Log'!A1461:V1484",
+    "verifiedAt": "2026-11-28T23:26:05Z",
     "sessionIds": [
-      "31d0d958-a7a9-4769-b991-2a39a0cd02e0"
+      "b9709bcf-04b3-4346-a49f-95cf51db4418"
     ]
   }
 }
