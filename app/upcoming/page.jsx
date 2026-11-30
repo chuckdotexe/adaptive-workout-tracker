@@ -22,7 +22,7 @@ export default function Upcoming(){
  useEffect(()=>{
   try{
    const saved=JSON.parse(localStorage.getItem('awt-recovery-v1')||'null')?.remote;
-   if(saved){validatePlan(saved.plan,program);validateQueue(saved.queue,program);setSnapshot(saved);setCached(true);}
+   if(saved){validatePlan(saved.plan,program);validateQueue(saved.queue,program);setSnapshot(saved);setCached(true);setBusy(false);return;}
   }catch{}
   refresh();
  },[]);
@@ -32,7 +32,7 @@ export default function Upcoming(){
   <Link className="back-link" href="/">← Back to workout</Link>
   <h1>Next five workouts</h1>
   <p>{programInfo.name} · Upcoming training sessions in program order.</p>
-  <button className="secondary" disabled={busy} onClick={refresh}>{busy?'Refreshing…':'Refresh workouts'}</button>
+  <button className="secondary" disabled={busy} onClick={refresh}>{busy?'Refreshing…':'Refresh Git'}</button>
   {error&&<p role="alert">{error}{snapshot?' Showing the last available plan.':''}</p>}
   {snapshot&&<>
    <p className="muted">{cached?'Saved plan':'Published plan'} · Updated {new Date(snapshot.plan.updatedAt).toLocaleString()}</p>

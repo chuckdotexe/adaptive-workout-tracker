@@ -8,7 +8,7 @@ import programInfo from '../data/program.json';
 import {latestHistory,lastRecordedSet,historyName,elapsedSeconds,stopWorkoutTimer,durationLabel} from '../lib/session-details.mjs';
 import {empty, start, record, recordOptionalTreadmill, setIncrement, validate} from '../lib/workout.mjs';
 import {GitHubStore, DEFAULT_REPOSITORY} from '../lib/github-store.mjs';
-import {currentDay, makeSubmission, ordinal, targetFromPlan} from '../lib/online-workflow.mjs';
+import {currentDay, makeSubmission, ordinal, targetFromPlan, validatePlan, validateQueue} from '../lib/online-workflow.mjs';
 
 const REST_SECONDS = 90;
 const repRange = ex => ex.minReps === ex.maxReps ? `${ex.minReps}` : `${ex.minReps}–${ex.maxReps}`;
@@ -71,21 +71,21 @@ export default function Home() {
     finally { setBusy(false); }
   }
   useEffect(() => {
-    let auth='';
+    let auth='', cached=null;
     try {
       auth=localStorage.getItem(AUTH)||''; setToken(auth);
       const raw=localStorage.getItem(RECOVERY);
-      if(raw) {const saved=JSON.parse(raw); const state=validate(saved.draft); recovered.current=!!state.activeId; setDraft(state);setRemote(saved.remote);setSessionPlan(saved.sessionPlan);setIdx(saved.idx||0);setRestEnd(saved.restEnd||null);pending.current=saved.pending||null;}
+      if(raw) {const saved=JSON.parse(raw); const state=validate(saved.draft); recovered.current=!!state.activeId; setDraft(state);setSessionPlan(saved.sessionPlan);setIdx(saved.idx||0);setRestEnd(saved.restEnd||null);pending.current=saved.pending||null;
+        if(saved.remote){validatePlan(saved.remote.plan,program);validateQueue(saved.remote.queue,program);cached=saved.remote;setRemote(cached);
+          if(!recovered.current){const next=currentDay(cached.plan,cached.queue);const cookie=document.cookie.match(/(?:^|; )awt-day=([1-8])-([1-6])(?:;|$)/);const samePlan=document.cookie.split('; ').includes('awt-plan='+encodeURIComponent(cached.plan.revision));if(cookie&&samePlan&&!cached.queue.sessions.length)choose(+cookie[1],+cookie[2],cached.plan.revision);else if(next)choose(next.week,next.day,cached.plan.revision);setIdx(saved.idx||0);}
+        }
+      }
     } catch(e) {setError('Device recovery unavailable: '+e.message);}
     setOnline(navigator.onLine);
     try {setSound(localStorage.getItem('awt-timer-sound')==='true');} catch {}
-    setReady(true); load(auth,true);
+    setReady(true); if(!cached)load(auth,true);
     if ('serviceWorker' in navigator) {
-      const hadController = !!navigator.serviceWorker.controller;
-      const update = () => { if (hadController && !recovered.current) window.location.reload(); };
-      navigator.serviceWorker.addEventListener('controllerchange', update);
-      navigator.serviceWorker.register((process.env.NEXT_PUBLIC_BASE_PATH || '') + '/sw.js', {updateViaCache: 'none'}).then(reg => reg.update()).catch(() => {});
-      return () => navigator.serviceWorker.removeEventListener('controllerchange', update);
+      navigator.serviceWorker.register((process.env.NEXT_PUBLIC_BASE_PATH || '') + '/sw.js', {updateViaCache: 'none'}).catch(() => {});
     }
   }, []);
   useEffect(()=>{
@@ -213,7 +213,7 @@ export default function Home() {
         <small>Use a fine-grained token for {DEFAULT_REPOSITORY} with Contents read/write. It is remembered in this browser on this device and sent only to GitHub. Disconnect removes it.</small>
         <button disabled={!ready || busy || !credential}>Connect GitHub</button>
       </form> : <p>{online ? (token ? 'Token saved · sync on Finish' : 'Connect to sync') : 'Offline · logging on device'}. <button className="secondary" disabled={busy} onClick={() => {localStorage.removeItem(AUTH);setToken(''); setMessage('GitHub disconnected.');}}>Disconnect</button></p>}
-      <button className="secondary" disabled={!ready || busy} onClick={() => load()}>{busy ? 'Refreshing…' : 'Refresh app data'}</button>
+      <button className="secondary" disabled={!ready || busy} onClick={() => load()}>{busy ? 'Refreshing…' : 'Refresh Git'}</button>
       <small>Sets save on this device immediately. Internet is required to submit to GitHub.</small>
     </section>
     {!remote ? <p>{busy ? 'Loading workouts from Git…' : 'Connect or refresh to load the workout files.'}</p> : <>
