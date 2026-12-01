@@ -4,109 +4,144 @@
   "updatedAt": "2026-12-01T14:24:55.022Z",
   "processedSessions": [
     {
-      "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86"
+      "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
+      "digest": "e8004f9df0977d9ae13795e8843f75b3020bd6858c206e8741ad7b242b7d8dd4"
     },
     {
-      "id": "beb44c55-605f-490c-ad14-a6c94d80947a"
+      "id": "beb44c55-605f-490c-ad14-a6c94d80947a",
+      "digest": "9eab2804465f1b305296225ca81b137ef80489d158f58d43006c09170fa0c6b3"
     },
     {
-      "id": "471656aa-420f-449b-bdf9-3c1a4ecb1650"
+      "id": "471656aa-420f-449b-bdf9-3c1a4ecb1650",
+      "digest": "75babb0213de3428b27eb0292fd47535e62a4dc7d27e9039d92fc00b8d168db2"
     },
     {
-      "id": "1cc32550-f511-40e9-a34e-e439bdf9e161"
+      "id": "1cc32550-f511-40e9-a34e-e439bdf9e161",
+      "digest": "55727d42d0e8dadaa8e9fe3f1bd19c90ad7970a56bb0983efaad8d67266743dc"
     },
     {
-      "id": "170af20a-48f1-4278-b4be-70a4625d8cf2"
+      "id": "170af20a-48f1-4278-b4be-70a4625d8cf2",
+      "digest": "03bcebffd9038990e29c0fc8d2933b32027a83b2dd00c5ca183f2957953074ab"
     },
     {
-      "id": "f3d9e728-bcfb-407a-922f-79779a6fe721"
+      "id": "f3d9e728-bcfb-407a-922f-79779a6fe721",
+      "digest": "26408bd04acd9bcceab8d660566b69bcb4e4a139650448347bf5671fe114d432"
     },
     {
-      "id": "ef3fc068-7aad-4fb9-a91f-f8225ab9c880"
+      "id": "ef3fc068-7aad-4fb9-a91f-f8225ab9c880",
+      "digest": "528d72be79170302973e8f67a97952d8ab1b87d9c1ae7870e8b8214ff48473c9"
     },
     {
-      "id": "d6cb1561-ea1a-4f02-ab4e-109cadb6ab40"
+      "id": "d6cb1561-ea1a-4f02-ab4e-109cadb6ab40",
+      "digest": "b8a0b7579b7d4cdf03667e48ddb82ec2fa968cd97b50e4cde92f0277f5a7aac3"
     },
     {
-      "id": "8a33c9bd-898c-4803-a82c-359a6560bed5"
+      "id": "8a33c9bd-898c-4803-a82c-359a6560bed5",
+      "digest": "403ac29a8bad07c11fb7184f5c39fd996e942d601eb65b39c43fc0d234eae85c"
     },
     {
-      "id": "b768ca6f-39a6-44c0-851e-9dcb52e9c97c"
+      "id": "b768ca6f-39a6-44c0-851e-9dcb52e9c97c",
+      "digest": "c611971e7c8db82e03eff405d67d256dc762f2dc8041c6dbdb5a1381dcb65e80"
     },
     {
-      "id": "a8d7978b-2ad5-4310-9251-fed16e584511"
+      "id": "a8d7978b-2ad5-4310-9251-fed16e584511",
+      "digest": "9a0c3043774b6d7988a75c23b2dff874d66807778481abe0036cff6112340b38"
     },
     {
-      "id": "2d63f559-f508-4b0a-8ecc-dd16c4be85c4"
+      "id": "2d63f559-f508-4b0a-8ecc-dd16c4be85c4",
+      "digest": "94abcae36d9fc53dcc7895a2c0206101a88abaa41e2a1e6e601cb1fb08ca3ab6"
     },
     {
-      "id": "f5b7d68d-a7a7-4bdb-8b63-05f8f06b04ec"
+      "id": "f5b7d68d-a7a7-4bdb-8b63-05f8f06b04ec",
+      "digest": "39b2da4dcf2f7dafa04025f93836ede348ec50d80e66bac73d3f2883d78a4645"
     },
     {
-      "id": "2596265e-d3b9-44a5-8ef2-26f3f7b36944"
+      "id": "2596265e-d3b9-44a5-8ef2-26f3f7b36944",
+      "digest": "1cf000dc5fe190b7c350a68a8f6e6cfd81d1216a8d08cf525cdb02cff600f577"
     },
     {
-      "id": "1787f2c0-958c-4a94-9618-28b9b48e69df"
+      "id": "1787f2c0-958c-4a94-9618-28b9b48e69df",
+      "digest": "b91866dbfb63ef46a4c85f17f7b1e13edddcf3e39fa4bb9d37f9e9f6d81c2792"
     },
     {
-      "id": "9470896b-02fc-4e07-95e6-b5c7643935a5"
+      "id": "9470896b-02fc-4e07-95e6-b5c7643935a5",
+      "digest": "aac282a9f7c9e8666282571dc78fd68daa3a0b816a8781b122027f362f85d348"
     },
     {
-      "id": "6c4a5742-75f1-4171-9a60-3fa14475f8f3"
+      "id": "6c4a5742-75f1-4171-9a60-3fa14475f8f3",
+      "digest": "f52935b741afa52aa48ea3c5d5fc21d2378b476d43d96b068de2a1500ff3466b"
     },
     {
-      "id": "5696539d-ef8f-46cf-be5f-8637e5c2994f"
+      "id": "5696539d-ef8f-46cf-be5f-8637e5c2994f",
+      "digest": "229da3645657bdfcab6a89fabc52c35aa136bd64825ce1c802602e7229726ea2"
     },
     {
-      "id": "856f5357-be85-4e38-a05f-5e88709a24e3"
+      "id": "856f5357-be85-4e38-a05f-5e88709a24e3",
+      "digest": "56b5c3b72e7433cded4c1a0e55b17bc69479d17a19d6f290fd8ce6df9f68d2cc"
     },
     {
-      "id": "02c3da9c-619e-4603-8b05-1236a5589b66"
+      "id": "02c3da9c-619e-4603-8b05-1236a5589b66",
+      "digest": "5c30e846e7aa54c34332cc976b9803f8e7e6ec9cbc8db78f81c0eef1f2946ad7"
     },
     {
-      "id": "489ab23e-6144-403d-aedc-e06cf39666ab"
+      "id": "489ab23e-6144-403d-aedc-e06cf39666ab",
+      "digest": "b8ae2ce98f038bf3288b7aee4d5acc50817ea8617a0a4232aa238af3d60f09f4"
     },
     {
-      "id": "5922744a-aaad-41bf-b105-ee0d4e7742c9"
+      "id": "5922744a-aaad-41bf-b105-ee0d4e7742c9",
+      "digest": "7e5581b5cf4756b0eee9a5e3d3fe8ea53358ba41cd84724136fc8e4ca044e580"
     },
     {
-      "id": "4f9502d1-5c52-464b-9f0d-691cb6b07e3a"
+      "id": "4f9502d1-5c52-464b-9f0d-691cb6b07e3a",
+      "digest": "08b72243564353cd7a5e93cc4a1046918022d74a77fb6de9ed6a48ecb6619c08"
     },
     {
-      "id": "12eb6409-4fa7-4c1f-b591-0c79629e365a"
+      "id": "12eb6409-4fa7-4c1f-b591-0c79629e365a",
+      "digest": "900ca8b85a19fc387190fdf5455a79db7a3896167449246c3109c08cf2065273"
     },
     {
-      "id": "9337ce8f-8837-43d9-95cf-a64eca02bbc8"
+      "id": "9337ce8f-8837-43d9-95cf-a64eca02bbc8",
+      "digest": "65d7f5498a3070ede548bf38ca83b6fe10604c536a350384c5177405a66cc5e2"
     },
     {
-      "id": "bdb83b91-6df9-49f8-bcf6-75aea8841fc3"
+      "id": "bdb83b91-6df9-49f8-bcf6-75aea8841fc3",
+      "digest": "e98ea1fed481165f678ab6cd15fe6654582013fdad713d9c87d40fe73c8177ee"
     },
     {
-      "id": "626bfe33-e5c2-4b7f-86e2-e2235846e5a4"
+      "id": "626bfe33-e5c2-4b7f-86e2-e2235846e5a4",
+      "digest": "bcb6694aaf693d35b25d97277272fd0c0792a74d84136f9f6b2ee8f6cfd4027e"
     },
     {
-      "id": "47bc9baf-8d1c-49f7-8786-8b6bdb0f62fc"
+      "id": "47bc9baf-8d1c-49f7-8786-8b6bdb0f62fc",
+      "digest": "7d112b4c9da87f42fd5e946f1f7c6f4f9e1122efc03d871eff91633cbc6641cc"
     },
     {
-      "id": "8fa28375-b2a1-4b60-89b9-95c4cfe0f745"
+      "id": "8fa28375-b2a1-4b60-89b9-95c4cfe0f745",
+      "digest": "b64f0f056ecaa447a6b78728d4c3ae1e4901f951af22eeaf0ea7aef9167f5d65"
     },
     {
-      "id": "ae725053-88ce-4631-b177-aff957d5a51d"
+      "id": "ae725053-88ce-4631-b177-aff957d5a51d",
+      "digest": "db4abda2c6e6f5e611530f61e4b9f44acc5fc665068ee3a11732b274c41bff85"
     },
     {
-      "id": "0fe5f68c-64b1-4e57-88b9-1fbee848e0a5"
+      "id": "0fe5f68c-64b1-4e57-88b9-1fbee848e0a5",
+      "digest": "0c80bd400d0cf6ed8b583f0965e2b0d8875c42b86b3d0fe9d102db02a3084181"
     },
     {
-      "id": "31d0d958-a7a9-4769-b991-2a39a0cd02e0"
+      "id": "31d0d958-a7a9-4769-b991-2a39a0cd02e0",
+      "digest": "566389e82ffdab6ea5ab63a77fc39b444e577e5c60ab5f515273ab4a70aa76d0"
     },
     {
-      "id": "b9709bcf-04b3-4346-a49f-95cf51db4418"
+      "id": "b9709bcf-04b3-4346-a49f-95cf51db4418",
+      "digest": "758485d1ca40a504b844a0b0494fd23c0a4e732dc216adb7a13e5cf498eb82c0"
     },
     {
-      "id": "6c0b3129-90ee-47b9-b15f-e415f0bd700d"
+      "id": "6c0b3129-90ee-47b9-b15f-e415f0bd700d",
+      "digest": "953b5c3dca5d0f43589f9948d300f5831319e8e056a6449618238095ceb29a6d"
     },
     {
-      "id": "0f25c2a1-d231-4246-9e58-cc0d855ba0cb"
+      "id": "0f25c2a1-d231-4246-9e58-cc0d855ba0cb",
+      "digest": "0e48756836bf140b65bc49dce0f56753bcaa1d1411e5554b8a07a50a8fab3cc7"
     }
   ],
   "workouts": [
