@@ -235,7 +235,7 @@ export default function Home() {
           <label>Day<select aria-label="Day" value={day} disabled={busy} onChange={e => choose(week,+e.target.value)}>{Array.from({length:6},(_,i)=><option key={i}>{i+1}</option>)}</select></label>
         </div>
         <p>Program day {ordinal({week,day})} of 48 · {ex.dayLabel}</p>
-        {!target && <p>This day is outside the saved upcoming plan. Original program targets are shown.</p>}
+        {!target && <p>This day is outside the saved upcoming plan. Original program targets will be used.</p>}
         {!currentDay(remote.plan, remote.queue) && <p>Program complete. Select a day to repeat it.</p>}
         <button disabled={busy} onClick={begin}>Start workout</button>
       </section>}

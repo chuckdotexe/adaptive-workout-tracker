@@ -71,3 +71,14 @@ test('exercise dropdown and Next allow unfinished lifts without losing sets; Fin
  expect(fixture.files['completed.json'].sessions).toHaveLength(0);
  await expect(page.getByRole('button',{name:'Machine busy: do later',exact:true})).toHaveCount(0);
 });
+
+test('exercise panel is visible only during an active workout',async({page})=>{
+ await mockGitHub(page);await connect(page);
+ await expect(page.getByLabel('Exercise',{exact:true})).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'Next exercise',exact:true})).toHaveCount(0);
+ await page.getByRole('button',{name:'Start workout',exact:true}).click();
+ await expect(page.getByLabel('Exercise',{exact:true})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Next exercise',exact:true})).toBeVisible();
+ page.once('dialog',d=>d.accept());await page.getByRole('button',{name:'Cancel workout',exact:true}).click();
+ await expect(page.getByLabel('Exercise',{exact:true})).toHaveCount(0);
+});

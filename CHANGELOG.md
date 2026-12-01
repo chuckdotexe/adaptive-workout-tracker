@@ -1,3 +1,8 @@
+# 2026-12-01 — Hide inactive exercise controls
+
+- Show exercise details and navigation only after Start workout, and hide them again after cancellation or completion.
+- Validation: source review; browser tests not run at publication.
+
 # 2026-12-01 — Treadmill speed rounding
 
 - Eliminate floating-point artifacts in speed controls, new treadmill records, history display and Sheets export. Existing actual records remain unchanged.

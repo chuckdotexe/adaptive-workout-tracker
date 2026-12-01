@@ -101,3 +101,5 @@ The tracker restores local data without automatic Git requests on startup or for
 Refresh Git checks for a waiting application update before fetching Git data; a confirmed Finish workout also checks for an update. Only these explicit actions activate a waiting worker and navigate to the new application. Local recovery and credentials are retained. Older clients without this feature may use the recovery page once.
 
 Treadmill speed controls use decimal-safe increments and display speed to one decimal place. New optional treadmill records store speed rounded to tenths; existing workout records are not rewritten.
+
+The exercise selector, exercise details and Next exercise button are shown only during an active workout. Use the upcoming-workout preview before starting.
