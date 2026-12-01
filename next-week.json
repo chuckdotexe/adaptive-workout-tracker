@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "processed-2026-12-01-w7d2",
-  "updatedAt": "2026-12-01T14:24:55.022Z",
+  "revision": "stratum-2026-12-02",
+  "updatedAt": "2026-12-01T16:00:00Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -207,7 +207,7 @@
     {
       "week": 7,
       "day": 4,
-      "dayLabel": "Thursday - Upper B — Back + Shoulders",
+      "dayLabel": "Thursday - Upper B — Back and Chest",
       "exercises": [
         {
           "exerciseId": "w7d4e1",
@@ -226,52 +226,25 @@
           }
         },
         {
-          "exerciseId": "w7d4e2",
-          "weight": 80,
+          "exerciseId": "w7d4new1",
+          "weight": 85,
           "targetReps": 8,
           "increment": null,
-          "reason": "Week 6: 80 x 8/8/7/7 at 2 RIR; consolidate eight reps.",
-          "lastSet": {
-            "date": "2026-11-23",
-            "weight": 80,
-            "unit": "lb",
-            "reps": 7,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
+          "reason": "Original program target; awaiting processed workout history."
         },
         {
-          "exerciseId": "w7d4e3",
-          "weight": 65,
-          "targetReps": 11,
+          "exerciseId": "w7d4new2",
+          "weight": null,
+          "targetReps": 10,
           "increment": null,
-          "reason": "2026-11-26: 65 x 13/13/11 at final 2 RIR; consolidate at 11 reps.",
-          "lastSet": {
-            "date": "2026-11-26",
-            "weight": 65,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
         },
         {
-          "exerciseId": "w7d4e4",
-          "weight": 20,
-          "targetReps": 14,
+          "exerciseId": "w7d4new3",
+          "weight": null,
+          "targetReps": 13,
           "increment": null,
-          "reason": "2026-11-26: 20 x 14/14/14/14 at final 2 RIR; consolidate at 14 reps.",
-          "lastSet": {
-            "date": "2026-11-26",
-            "weight": 20,
-            "unit": "lb",
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
         },
         {
           "exerciseId": "w7d4e5",
@@ -306,34 +279,32 @@
           }
         },
         {
-          "exerciseId": "w7d4e7",
-          "weight": 65,
-          "targetReps": 12,
+          "exerciseId": "w7d4new4",
+          "weight": null,
+          "targetReps": 13,
           "increment": null,
-          "reason": "2026-11-26: 65 x 13/13/13 at final 1 RIR; consolidate at 12 reps.",
-          "lastSet": {
-            "date": "2026-11-26",
-            "weight": 65,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 1,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
         }
       ]
     },
     {
       "week": 7,
       "day": 5,
-      "dayLabel": "Friday - Lower B — Posterior Chain",
+      "dayLabel": "Friday - Lower B — Glute Emphasis",
       "exercises": [
+        {
+          "exerciseId": "w7d5new1",
+          "weight": null,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
+        },
         {
           "exerciseId": "w7d5e1",
           "weight": 200,
           "targetReps": 10,
           "increment": null,
-          "reason": "Repeat latest comparable normal-session load and reps; no equipment substitution inferred.",
+          "reason": "Approved STRATUM starting target based on comparable historical performance.",
           "lastSet": {
             "date": "2026-11-24",
             "weight": 200,
@@ -345,27 +316,18 @@
           }
         },
         {
-          "exerciseId": "w7d5e2",
-          "weight": 205,
-          "targetReps": 12,
+          "exerciseId": "w7d5new2",
+          "weight": null,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Repeat latest comparable normal-session load and reps; no equipment substitution inferred.",
-          "lastSet": {
-            "date": "2026-11-24",
-            "weight": 205,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
         },
         {
           "exerciseId": "w7d5e3",
           "weight": 145,
           "targetReps": 12,
           "increment": null,
-          "reason": "Nov 24 and 27: 145 x 11 at 2 RIR; trial 12 reps, retain 2 RIR.",
+          "reason": "Approved STRATUM starting target based on comparable historical performance.",
           "lastSet": {
             "date": "2026-11-27",
             "weight": 145,
@@ -377,27 +339,11 @@
           }
         },
         {
-          "exerciseId": "w7d5e4",
-          "weight": 45,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Repeat latest comparable normal-session load and reps; no equipment substitution inferred.",
-          "lastSet": {
-            "date": "2026-11-20",
-            "weight": 45,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
           "exerciseId": "w7d5e5",
           "weight": 320,
           "targetReps": 16,
           "increment": null,
-          "reason": "Nov 27: 320 x 15/15/20 at 2 RIR; trial 16 reps across sets.",
+          "reason": "Approved STRATUM starting target based on comparable historical performance.",
           "lastSet": {
             "date": "2026-11-27",
             "weight": 320,
@@ -433,19 +379,19 @@
     {
       "week": 7,
       "day": 6,
-      "dayLabel": "Saturday - Upper C — Chest + Arms + Delts",
+      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
       "exercises": [
         {
-          "exerciseId": "w7d6e1",
-          "weight": 85,
-          "targetReps": 8,
-          "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
-        },
-        {
-          "exerciseId": "w7d6e2",
+          "exerciseId": "w7d6new1",
           "weight": null,
           "targetReps": 10,
+          "increment": null,
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
+        },
+        {
+          "exerciseId": "w7d6e11",
+          "weight": 25,
+          "targetReps": 12,
           "increment": null,
           "reason": "Original program target; awaiting processed workout history."
         },
@@ -453,13 +399,6 @@
           "exerciseId": "w7d6e4",
           "weight": 70,
           "targetReps": 8,
-          "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
-        },
-        {
-          "exerciseId": "w7d6e5",
-          "weight": null,
-          "targetReps": 10,
           "increment": null,
           "reason": "Original program target; awaiting processed workout history."
         },
@@ -483,20 +422,13 @@
           "targetReps": 10,
           "increment": null,
           "reason": "Original program target; awaiting processed workout history."
-        },
-        {
-          "exerciseId": "w7d6e11",
-          "weight": 25,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
         }
       ]
     },
     {
       "week": 8,
       "day": 1,
-      "dayLabel": "Monday - Upper A — Chest Focus",
+      "dayLabel": "Monday - Upper A — Chest",
       "exercises": [
         {
           "exerciseId": "w8d1e1",
@@ -506,11 +438,11 @@
           "reason": "Original program target; awaiting processed workout history."
         },
         {
-          "exerciseId": "w8d1e2",
-          "weight": 70,
-          "targetReps": 6,
+          "exerciseId": "w8d1new1",
+          "weight": null,
+          "targetReps": 8,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
         },
         {
           "exerciseId": "w8d1e3",
@@ -552,42 +484,42 @@
     {
       "week": 8,
       "day": 2,
-      "dayLabel": "Tuesday - Lower A — Quad Focus + Delts",
+      "dayLabel": "Tuesday - Lower A — Quad Emphasis",
       "exercises": [
         {
-          "exerciseId": "w8d2e1",
-          "weight": 280,
-          "targetReps": 6,
+          "exerciseId": "w8d2new1",
+          "weight": null,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
         },
         {
           "exerciseId": "w8d2e2",
-          "weight": 185,
-          "targetReps": 6,
+          "weight": 165,
+          "targetReps": 8,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Approved ROM reset to 165 lb; establish controlled depth at 2 RIR."
+        },
+        {
+          "exerciseId": "w8d2new2",
+          "weight": 200,
+          "targetReps": 9,
+          "increment": null,
+          "reason": "Approved STRATUM starting target based on comparable historical performance."
         },
         {
           "exerciseId": "w8d2e3",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 145,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Approved STRATUM starting target based on comparable historical performance."
         },
         {
           "exerciseId": "w8d2e4",
-          "weight": 165,
-          "targetReps": 10,
+          "weight": 185,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
-        },
-        {
-          "exerciseId": "w8d2e6",
-          "weight": null,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Approved STRATUM starting target based on comparable historical performance."
         }
       ]
     }
