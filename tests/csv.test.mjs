@@ -6,7 +6,8 @@ test('source CSV remains a readable historical reference, not an active-plan con
 test('public program notes do not embed copied workout-log evidence',()=>{const program=JSON.parse(fs.readFileSync(new URL('../data/ironledger-program.json',import.meta.url)));for(const e of program)assert.doesNotMatch(e.notes,/Starting load evidence:|Load not populated:|Workout Log \d{4}-/);});
 
 test('active JSON defines exercise structure and upcoming workouts without fixed counts or names',()=>{
-  const program=JSON.parse(fs.readFileSync(new URL('../data/ironledger-program.json',import.meta.url)));
+  const pointer=JSON.parse(fs.readFileSync(new URL('../data/current-program.json',import.meta.url)));
+  const program=JSON.parse(fs.readFileSync(new URL('../'+pointer.programPath,import.meta.url)));
   const plan=JSON.parse(fs.readFileSync(new URL('../next-week.json',import.meta.url)));
   const exercises=(week,day)=>program.filter(e=>e.week===week&&e.day===day);
   assert.ok(program.length>0);

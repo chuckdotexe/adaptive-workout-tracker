@@ -2,7 +2,7 @@ import {seedPlan} from '../../lib/online-workflow.mjs';
 export class GitHubFixture {
   constructor(program) {
     this.head = 'head-0'; this.sequence = 0;
-    this.commits = new Map([[this.head, {files: {'completed.json': {version:1,sessions:[]}, 'next-week.json':seedPlan(program)}}]]);
+    this.commits = new Map([[this.head, {files: {'completed.json': {version:1,sessions:[]}, 'next-week.json':seedPlan(program), 'data/current-program.json':{name:'Fixture',programPath:'data/fixture-program.json'}, 'data/fixture-program.json':program, 'data/exercise-registry.json':{version:1,exercises:[]}}}]]);
     this.trees = new Map(); this.failAfterPublish = false; this.rejectWrite = false; this.requests = [];
     this.fetch = this.fetch.bind(this);
   }

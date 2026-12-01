@@ -2,7 +2,13 @@ name: Verify workout tracker
 on:
   push:
     branches: [main]
-    paths-ignore: [completed.json, next-week.json]
+    paths-ignore:
+      - completed.json
+      - next-week.json
+      - data/current-program.json
+      - data/exercise-registry.json
+      - data/stratum-program.json
+      - data/ironledger-program.json
   workflow_dispatch:
 permissions:
   contents: read

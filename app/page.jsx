@@ -5,7 +5,7 @@ import {isCardio, cardioTarget,isBodyweight,OPTIONAL_TREADMILL_ID,treadmillMetri
 import recoveryProgram from '../data/recovery-program.json';
 import initialHistory from '../data/last-sets.json';
 import defaultProgramInfo from '../data/program.json';
-import {latestHistory,lastRecordedSet,historyName,elapsedSeconds,stopWorkoutTimer,durationLabel} from '../lib/session-details.mjs';
+import {setExerciseRegistry,latestHistory,lastRecordedSet,historyName,elapsedSeconds,stopWorkoutTimer,durationLabel} from '../lib/session-details.mjs';
 import {empty, start, record, recordOptionalTreadmill, setIncrement, validate} from '../lib/workout.mjs';
 import {GitHubStore, DEFAULT_REPOSITORY} from '../lib/github-store.mjs';
 import {currentDay, makeSubmission, ordinal, targetFromPlan, validatePlan, validateQueue} from '../lib/online-workflow.mjs';
@@ -79,7 +79,7 @@ export default function Home() {
       auth=localStorage.getItem(AUTH)||''; setToken(auth);
       const raw=localStorage.getItem(RECOVERY);
       if(raw) {const saved=JSON.parse(raw); const state=validate(saved.draft); recovered.current=!!state.activeId; setDraft(state);setSessionPlan(saved.sessionPlan);setIdx(saved.idx||0);setRestEnd(saved.restEnd||null);pending.current=saved.pending||null;
-        if(saved.remote){validatePlan(saved.remote.plan,saved.remote.program ?? recoveryProgram);validateQueue(saved.remote.queue,saved.remote.program ?? recoveryProgram);cached=saved.remote;setRemote(cached);
+        if(saved.remote){validatePlan(saved.remote.plan,saved.remote.program ?? recoveryProgram);validateQueue(saved.remote.queue,saved.remote.program ?? recoveryProgram);cached=saved.remote;if(cached.registry)setExerciseRegistry(cached.registry);setRemote(cached);
           if(!recovered.current){const next=currentDay(cached.plan,cached.queue);const cookie=document.cookie.match(/(?:^|; )awt-day=([1-8])-([1-6])(?:;|$)/);const samePlan=document.cookie.split('; ').includes('awt-plan='+encodeURIComponent(cached.plan.revision));if(cookie&&samePlan&&!cached.queue.sessions.length)choose(+cookie[1],+cookie[2],cached.plan.revision);else if(next)choose(next.week,next.day,cached.plan.revision);setIdx(saved.idx||0);}
         }
       }
@@ -205,7 +205,7 @@ export default function Home() {
       localStorage.setItem(RECOVERY,JSON.stringify({draft,remote,sessionPlan,idx,restEnd,pending:pending.current}));
       const auth=localStorage.getItem(AUTH)||token;
       const result = await new GitHubStore({token:auth}).submit(pending.current, program);
-      localStorage.setItem(RECOVERY,JSON.stringify({draft:empty(),remote:{...result,program,programInfo}}));recovered.current=false;setRestEnd(null);setRemote({...result,program,programInfo}); setDraft(empty()); setSessionPlan(null); pending.current = null;
+      localStorage.setItem(RECOVERY,JSON.stringify({draft:empty(),remote:{...result,program,programInfo,registry:remote?.registry}}));recovered.current=false;setRestEnd(null);setRemote({...result,program,programInfo,registry:remote?.registry}); setDraft(empty()); setSessionPlan(null); pending.current = null;
       const next = currentDay(result.plan, result.queue); if (next) choose(next.week, next.day, result.plan.revision);
       setMessage('Workout saved to Git. Awaiting target processing; refresh from Git to check for an updated plan.');
       try {if(!await applyAppUpdate()){const latest=await new GitHubStore({token:auth}).snapshot();setRemote(latest);}} catch(e){setMessage('Workout saved to Git. App update deferred: '+e.message);}

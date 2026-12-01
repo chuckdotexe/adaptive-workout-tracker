@@ -2,7 +2,8 @@
 // Never copy private Sheets history into a public static asset.
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
-import {lastRecordedSet,historyName} from '../lib/session-details.mjs';
+import {setExerciseRegistry,lastRecordedSet,historyName} from '../lib/session-details.mjs';
+setExerciseRegistry(JSON.parse(fs.readFileSync('data/exercise-registry.json','utf8')));
 const program=JSON.parse(fs.readFileSync(JSON.parse(fs.readFileSync('data/current-program.json','utf8')).programPath,'utf8'));
 const sessions=new Map();
 const revisions=execFileSync('git',['rev-list','--reverse','HEAD','--','completed.json'],{encoding:'utf8'}).trim().split(/\s+/);
