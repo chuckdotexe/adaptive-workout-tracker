@@ -35,6 +35,7 @@ test('preview excludes submitted sessions and retains a labelled cached plan off
  await expect(page.getByText('Submitted workouts are awaiting processing.',{exact:false})).toBeVisible();
  await page.route('https://api.github.com/**',route=>route.abort('failed'));
  await page.reload();
+ await page.getByRole('button',{name:'Refresh Git',exact:true}).click();
  await expect(page.locator('main [role=alert]')).toContainText('Showing the last available plan.',{timeout:10000});
  await expect(page.getByText('Saved plan',{exact:false})).toBeVisible();
  await expect(page.locator('.upcoming-workout')).toHaveCount(5);

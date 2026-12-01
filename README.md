@@ -17,7 +17,7 @@ The active JSON program is authoritative for exercise order, names and sets. `da
 
 Last-set history includes legacy production Sheets records as well as website submissions. Processing requires the historical source rows and fills display metadata independently of target loads; active workouts keep their starting prescription while receiving refreshed history. **Next five workouts** opens a new tab so the tracker stays open.
 
-Open **Next five workouts** from the tracker to view a separate `/upcoming/` page with the next five published training sessions, exercises, rep ranges, loads (including per-hand/bodyweight), RIR, 90-second rest defaults and target reasons. Submitted queue entries are excluded. The page reads the current Git plan, supports refresh and labels cached fallback data when offline. Returning to the tracker restores an active draft. At the end of the program or while processing is pending, it shows only the sessions actually published.
+Open **Next five workouts** from the tracker to view a separate `/upcoming/` page with the next five published training sessions, exercises, rep ranges, loads (including per-hand/bodyweight), RIR, 90-second rest defaults and target reasons. Submitted queue entries are excluded. The page restores its cached plan and fetches Git data only on explicit refresh. Returning to the tracker restores an active draft. At the end of the program or while processing is pending, it shows only the sessions actually published.
 
 Each exercise card also includes a collapsed **Why this target?** section below the set log. It uses the exact published reason for that exercise from `next-week.json`, including the relevant previous performance and load decision; the explanation remains accessible during an active workout without changing any workout targets or logging behavior.
 
@@ -40,7 +40,7 @@ All completed workouts and plans in this public repository are public, including
 
 ## Persistence and connectivity
 
-The active workout, session plan, exercise selection, pending submission and rest deadline are stored under `awt-recovery-v1`. Reload restores them even if GitHub is unavailable. The repository token is remembered under `awt-github-token`; Disconnect removes it. Browser data clearing removes recovery and credentials. Internet is needed for Git submission. Logging can continue without a GitHub connection, and restored workouts remain editable while a background refresh runs. Finish reuses the saved token and retries transient GitHub reads as well as writes. The header reports token presence and browser online/offline status; it does not certify token write permissions. The compact workout view keeps primary controls together; notes and equipment options expand when needed.
+The active workout, session plan, exercise selection, pending submission and rest deadline are stored under `awt-recovery-v1`. Reload restores them even if GitHub is unavailable. The repository token is remembered under `awt-github-token`; Disconnect removes it. Browser data clearing removes recovery and credentials. Internet is needed for Git submission. Logging can continue without a GitHub connection, and restored workouts remain editable without a background Git refresh. Finish reuses the saved token and retries transient GitHub reads as well as writes. The header reports token presence and browser online/offline status; it does not certify token write permissions. The compact workout view keeps primary controls together; notes and equipment options expand when needed.
 
 The service worker caches only the public static application shell, not responses from GitHub. Existing legacy local records (`awt-v1` and `awt-v03-local`) are neither read, deleted, nor automatically uploaded. The earlier local-storage workflow is superseded; any existing device history remains there until separately migrated.
 
@@ -49,7 +49,7 @@ The week/day cookie is a device preference. Successful submissions advance to th
 
 ## Safety of queue processing
 
-Submission and processing use Git tree/commit APIs and non-force branch updates. On conflicts they re-read and merge rather than overwriting. Session hashes catch reuse of an ID with different values. Retried submissions are skipped if already queued or acknowledged by a receipt in next-week.json. A lost success response is safe to retry with the same session ID.
+Submission and processing use Git tree/commit APIs and non-force branch updates. On conflicts they re-read and merge rather than overwriting. Direct comparison catches reuse of a queued ID with different values; acknowledged IDs prevent resubmission without hashing. Retried submissions are skipped if already queued or acknowledged by a receipt in next-week.json. A lost success response is safe to retry with the same session ID.
 
 Processing must verify all Sheets rows before finalizing. Plan update, receipts, and removal of acknowledged queue entries happen in one Git commit. New arrivals remain queued. Sheets and Git cannot participate in one transaction: Sheets ID-based deduplication makes a failure between them recoverable. The processing agent must read back Sheets values; the finalization script checks the supplied receipt's coverage, not Google Sheets independently.
 
@@ -92,6 +92,8 @@ Bayesian Curl uses the user-confirmed 90 lb machine setting; older 30 lb setup n
 
 Your set comments appear as “Exercise notes” when revisiting an exercise, separate from program notes. The latest nonempty comment is retained even when later sets have no comment. Newly processed Sheets notes label user comments explicitly; ambiguous legacy notes are not presented as yours.
 
-The main workout screen includes **Refresh app data**, which fetches the latest GitHub plan and queue even during an active workout without discarding locally logged sets or changing its pinned prescriptions. **Cancel workout** is available for unfinished sessions: a confirmation dialog warns that unsent sets will be discarded, then clears local recovery and returns to workout selection without submitting. Cancellation is disabled during saving and after an uncertain submission attempt to avoid falsely implying a remotely saved workout was discarded.
+The main workout screen includes **Refresh Git**, which fetches the latest GitHub plan and queue even during an active workout without discarding locally logged sets or changing its pinned prescriptions. **Cancel workout** is available for unfinished sessions: a confirmation dialog warns that unsent sets will be discarded, then clears local recovery and returns to workout selection without submitting. Cancellation is disabled during saving and after an uncertain submission attempt to avoid falsely implying a remotely saved workout was discarded.
 
 Cable Crunch is the canonical exercise name for previously labeled Kneeling Cable Crunch prescriptions. Existing logged rows in Daily Health Data → Workout Log were normalized, and the app retains a history alias for legacy records. The movement cues remain in the exercise notes.
+
+The tracker restores local data without automatic Git requests on startup or foregrounding. Git data refreshes only on Refresh Git, explicit initial connection, or successful Finish workout. Service worker updates do not take over open pages automatically; browser/OS reloads remain outside app control.

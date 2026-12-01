@@ -1,3 +1,9 @@
+# 2026-12-01 — ID-only acknowledgement and manual refresh
+
+- Removed workout SHA-256 receipts; compare queued session snapshots directly and retain ID-based deduplication and verified Sheets receipts.
+- Restore cached tracker/preview data without automatic Git fetches; explicit connection, Refresh Git and Finish remain available. Stop forced service-worker takeover of open pages.
+- Validation: source changes reviewed; automated tests and deployment not yet verified at commit creation.
+
 # Changelog
 
 ## 2026-11-14

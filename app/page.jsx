@@ -83,7 +83,7 @@ export default function Home() {
     } catch(e) {setError('Device recovery unavailable: '+e.message);}
     setOnline(navigator.onLine);
     try {setSound(localStorage.getItem('awt-timer-sound')==='true');} catch {}
-    setReady(true); if(!cached)load(auth,true);
+    setReady(true);
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register((process.env.NEXT_PUBLIC_BASE_PATH || '') + '/sw.js', {updateViaCache: 'none'}).catch(() => {});
     }

@@ -47,6 +47,7 @@ test('reload offline recovers sets, token, timer and exercise on iPhone',async({
 test('GitHub errors are visible and cannot be mistaken for an empty queue',async({page})=>{
   await page.route('https://api.github.com/**',route=>route.fulfill({status:403,contentType:'application/json',body:'{}'}));
   await page.goto('/');
+  await page.getByRole('button',{name:'Refresh Git',exact:true}).click();
   await expect(page.locator('main [role=alert]')).toContainText('Could not load Git workouts');
   await expect(page.getByRole('button',{name:'Start workout',exact:true})).toHaveCount(0);
 });

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {empty,start,record,recordOptionalTreadmill,validate} from '../lib/workout.mjs';
-import {appendToQueue,digest,makeSubmission,seedPlan,validatePlan,validateQueue,currentDay} from '../lib/online-workflow.mjs';
+import {appendToQueue,makeSubmission,seedPlan,validatePlan,validateQueue,currentDay} from '../lib/online-workflow.mjs';
 import {GitHubStore} from '../lib/github-store.mjs';
 import {prepareBatch,finalizeProcessing,sheetRows} from '../lib/processing.mjs';
 import {GitHubFixture} from './helpers/github-fixture.mjs';
@@ -108,7 +108,7 @@ test('Git queue and processing receipts retain optional treadmill set IDs safely
  await assert.rejects(()=>finalizeProcessing(store,batch,batch.nextPlan,short,program),/receipt/);
  const result=await finalizeProcessing(store,batch,batch.nextPlan,receipt(batch),program);
  assert.equal(result.processed,1);assert.equal(fixture.files['completed.json'].sessions.length,0);
- assert.equal(fixture.files['next-week.json'].processedSessions[0].digest,await digest(session));
+ assert.deepEqual(fixture.files['next-week.json'].processedSessions[0],{id:session.id});
 });
 test('processing requires a verified receipt for every set and never clears on missing receipt',async()=>{
   const {fixture,store}=setup();await store.submit(submission(),program);
@@ -130,7 +130,7 @@ test('processor publishes plan and clears only processed sessions atomically, re
   await finalizeProcessing(store,batch,plan,receipt(batch),program);
   assert.deepEqual(fixture.files['completed.json'].sessions,[two]);
   assert.equal(fixture.files['next-week.json'].workouts[0].exercises[0].reason,'Hold based on recent history');
-  assert.equal(fixture.files['next-week.json'].processedSessions[0].digest,await digest(one));
+  assert.deepEqual(fixture.files['next-week.json'].processedSessions[0],{id:one.id});
   const head=fixture.head;await store.submit(one,program);assert.equal(fixture.head,head);
   const again=await finalizeProcessing(store,batch,plan,receipt(batch),program);assert.equal(again.alreadyProcessed,true);
 });

@@ -24,7 +24,7 @@ export default function Upcoming(){
    const saved=JSON.parse(localStorage.getItem('awt-recovery-v1')||'null')?.remote;
    if(saved){validatePlan(saved.plan,program);validateQueue(saved.queue,program);setSnapshot(saved);setCached(true);setBusy(false);return;}
   }catch{}
-  refresh();
+  setBusy(false);
  },[]);
  const next=snapshot&&currentDay(snapshot.plan,snapshot.queue);
  const workouts=next?snapshot.plan.workouts.filter(w=>ordinal(w)>=ordinal(next)).slice(0,5):[];
@@ -55,6 +55,7 @@ export default function Upcoming(){
     })}</ul>
    </section>)}</div>
   </>}
+  {!snapshot&&!busy&&!error&&<p>Tap Refresh Git to load workouts.</p>}
   {!snapshot&&busy&&<p role="status">Loading upcoming workouts…</p>}
  </main>;
 }
