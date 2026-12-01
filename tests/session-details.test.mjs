@@ -1,7 +1,9 @@
+import {setExerciseRegistry} from '../lib/session-details.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {elapsedSeconds,stopWorkoutTimer,lastRecordedSet,lastSetFromRows,attachSheetHistory} from '../lib/session-details.mjs';
 import fs from 'node:fs';
+setExerciseRegistry(JSON.parse(fs.readFileSync(new URL('../data/exercise-registry.json',import.meta.url))));
 import {makeSubmission,seedPlan} from '../lib/online-workflow.mjs';
 import {sheetRows} from '../lib/processing.mjs';
 test('submission freezes workout total separately from cardio time and exports its meaning',()=>{

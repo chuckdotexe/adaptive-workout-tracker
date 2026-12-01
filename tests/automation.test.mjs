@@ -1,6 +1,8 @@
+import {setExerciseRegistry} from '../lib/session-details.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+setExerciseRegistry(JSON.parse(fs.readFileSync(new URL('../data/exercise-registry.json',import.meta.url))));
 import {reconcileRows,decisionContext,applyDecisions,historyFor,publicReviewContext} from '../lib/automation.mjs';
 import {GoogleSheetStore,readWorkoutSheetState} from '../lib/google-sheet-store.mjs';
 import {SHEET_HEADERS,sheetRows} from '../lib/processing.mjs';

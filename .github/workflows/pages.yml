@@ -7,6 +7,7 @@ on:
       - next-week.json
       - data/current-program.json
       - data/exercise-registry.json
+      - 'data/programs/**'
       - data/stratum-program.json
       - data/ironledger-program.json
   workflow_dispatch:
