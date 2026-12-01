@@ -295,6 +295,12 @@
       "name": "Plate-Loaded Hip Sled",
       "aliases": [],
       "loadSemantics": "total"
+    },
+    {
+      "id": "machine-abdominal-crunch",
+      "name": "Machine Abdominal Crunch",
+      "aliases": [],
+      "loadSemantics": "total"
     }
   ]
 }

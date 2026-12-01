@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "stratum-tbar-confirmed-2026-12-01",
-  "updatedAt": "2026-12-01T19:00:00Z",
+  "revision": "stratum-abs-2026-12-02",
+  "updatedAt": "2026-12-01T20:46:23.066Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -171,20 +171,11 @@
           }
         },
         {
-          "exerciseId": "w7d3e2",
+          "exerciseId": "w7d3new1",
           "weight": null,
-          "targetReps": 13,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Nov 25: bodyweight 12/12/12 at RIR 2, improved from Nov 10 13/13/10 with final RIR 1. Trial 13 strict reps, stop at RIR 2; 12 acceptable. Ignore week 5 deload.",
-          "lastSet": {
-            "date": "2026-11-25",
-            "weight": null,
-            "unit": "",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": true,
-            "loadSemantics": "total"
-          }
+          "reason": "New machine exercise; no comparable machine load established. Select resistance for 10 controlled reps at 2 RIR."
         },
         {
           "exerciseId": "w7d3e3",
@@ -502,7 +493,7 @@
           "weight": 80,
           "targetReps": 15,
           "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-28, 80 lb × 15, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "reason": "Comparable Workout Log: 2026-11-28, 80 lb × 15, RIR 2. Start at recorded load; adjust to 2 RIR. Three sets; retain 80 lb and target 15 reps at 2 RIR; adjust if needed.",
           "lastSet": {
             "date": "2026-11-28",
             "weight": 80,
