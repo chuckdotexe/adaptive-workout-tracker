@@ -99,3 +99,5 @@ Cable Crunch is the canonical exercise name for previously labeled Kneeling Cabl
 The tracker restores local data without automatic Git requests on startup or foregrounding. Git data refreshes only on Refresh Git, explicit initial connection, or successful Finish workout. Service worker updates do not take over open pages automatically; browser/OS reloads remain outside app control.
 
 Refresh Git checks for a waiting application update before fetching Git data; a confirmed Finish workout also checks for an update. Only these explicit actions activate a waiting worker and navigate to the new application. Local recovery and credentials are retained. Older clients without this feature may use the recovery page once.
+
+Treadmill speed controls use decimal-safe increments and display speed to one decimal place. New optional treadmill records store speed rounded to tenths; existing workout records are not rewritten.

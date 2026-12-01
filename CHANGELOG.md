@@ -1,3 +1,8 @@
+# 2026-12-01 — Treadmill speed rounding
+
+- Eliminate floating-point artifacts in speed controls, new treadmill records, history display and Sheets export. Existing actual records remain unchanged.
+- Validation: source review; automated tests not run at publication.
+
 # 2026-12-01 — Explicit application update control
 
 - Refresh Git and confirmed Finish now check for and activate waiting app updates; persist workout recovery before navigation. No foreground or timer-triggered reloads.

@@ -2,7 +2,7 @@
 import {applyAppUpdate} from '../lib/app-update.mjs';
 import {useEffect, useRef, useState} from 'react';
 import Link from 'next/link';
-import {isCardio, cardioTarget,isBodyweight,OPTIONAL_TREADMILL_ID,treadmillMetrics} from '../lib/activity.mjs';
+import {isCardio, cardioTarget,isBodyweight,OPTIONAL_TREADMILL_ID,treadmillMetrics,roundSpeed,formatSpeed} from '../lib/activity.mjs';
 import program from '../data/ironledger-program.json';
 import initialHistory from '../data/last-sets.json';
 import programInfo from '../data/program.json';
@@ -15,7 +15,7 @@ const REST_SECONDS = 90;
 const repRange = ex => ex.minReps === ex.maxReps ? `${ex.minReps}` : `${ex.minReps}–${ex.maxReps}`;
 const RECOVERY = 'awt-recovery-v1', AUTH = 'awt-github-token';
 function Stepper({label,value,onChange,step=1,max=Infinity}) {
- return <label className="stepper">{label}<input aria-label={label} type="number" min="0" max={max} step="any" value={value} onChange={e=>onChange(e.target.value)}/><div><button type="button" aria-label={'Decrease '+label} onClick={()=>onChange(Math.max(0,+(value||0)-step))}>−</button><button type="button" aria-label={'Increase '+label} onClick={()=>onChange(Math.min(max,+(value||0)+step))}>+</button></div></label>;
+ return <label className="stepper">{label}<input aria-label={label} type="number" min="0" max={max} step="any" value={value} onChange={e=>onChange(e.target.value)}/><div><button type="button" aria-label={'Decrease '+label} onClick={()=>onChange(Math.max(0,Number((+(value||0)-step).toFixed(10))))}>−</button><button type="button" aria-label={'Increase '+label} onClick={()=>onChange(Math.min(max,Number((+(value||0)+step).toFixed(10))))}>+</button></div></label>;
 }
 export default function Home() {
   const [remote, setRemote] = useState(null), [draft, setDraft] = useState(empty);
@@ -145,7 +145,7 @@ export default function Home() {
   function logEntry() {
     const logged=change(state=>{
       const base={id:crypto.randomUUID(),notes:note,created:new Date().toISOString()};
-      if(cardio) return record(state,ex,{...base,kind:'cardio',durationMinutes:+minutes,speedMph:speed===''?null:+speed,inclinePercent:incline===''?null:+incline,reps:0,weight:null,rir:null});
+      if(cardio) return record(state,ex,{...base,kind:'cardio',durationMinutes:+minutes,speedMph:speed===''?null:roundSpeed(speed),inclinePercent:incline===''?null:+incline,reps:0,weight:null,rir:null});
       if(reps==='') throw Error('Reps are required');
       return record(state,ex,{...base,weight:weight===''?null:+weight,reps:+reps,rir:rir===''?null:+rir});
     });
@@ -153,7 +153,7 @@ export default function Home() {
   }
   function logBonus() {
     change(state=>recordOptionalTreadmill(state,{id:crypto.randomUUID(),durationMinutes:bonusMinutes===''?0:+bonusMinutes,
-      speedMph:bonusSpeed===''?0:+bonusSpeed,inclinePercent:bonusIncline===''?null:+bonusIncline,
+      speedMph:bonusSpeed===''?0:roundSpeed(bonusSpeed),inclinePercent:bonusIncline===''?null:+bonusIncline,
       notes:bonusNotes,created:new Date().toISOString()}));
   }
   async function refreshApp() {
@@ -243,7 +243,7 @@ export default function Home() {
       <section className="card">
         <label className="exercise-picker">Exercise<select aria-label="Exercise" value={Math.min(idx,exercises.length-1)} onChange={e=>navigate(+e.target.value)}>{exercises.map((e,i)=><option key={e.id} value={i}>{e.name}{session ? (session.skipped?.[e.id] ? ' · skipped' : ` · ${session.sets.filter(s=>s.exerciseId===e.id).length}/${e.sets}`) : ''}</option>)}</select></label>
         <h2>{ex.name}</h2>
-        <p className="last-history" data-testid="last-set">{lastSet ? <>Last recorded set ({lastSet.date}): {lastSet.kind==='cardio' ? `${lastSet.durationMinutes} min · ${lastSet.speedMph ?? '?'} mph · ${lastSet.inclinePercent ?? '?'}%` : <>{lastSet.bodyweight ? 'Bodyweight' : `${lastSet.weight ?? 'Unknown'} ${lastSet.unit || 'lb'}${lastSet.loadSemantics?.includes('per hand') ? ' per hand' : ''}`} × {lastSet.reps} · RIR {lastSet.rir ?? 'unknown'}</>}</> : 'Last recorded set: no previous record available'}</p>
+        <p className="last-history" data-testid="last-set">{lastSet ? <>Last recorded set ({lastSet.date}): {lastSet.kind==='cardio' ? `${lastSet.durationMinutes} min · ${formatSpeed(lastSet.speedMph)} mph · ${lastSet.inclinePercent ?? '?'}%` : <>{lastSet.bodyweight ? 'Bodyweight' : `${lastSet.weight ?? 'Unknown'} ${lastSet.unit || 'lb'}${lastSet.loadSemantics?.includes('per hand') ? ' per hand' : ''}`} × {lastSet.reps} · RIR {lastSet.rir ?? 'unknown'}</>}</> : 'Last recorded set: no previous record available'}</p>
         <p className="workout-target" data-testid="target">{cardio ? `Cardio: ${cardioTarget(ex)} · conversational pace` : <>Target: {ex.sets} × {repRange(ex)} reps · {bodyweight ? 'Bodyweight' : `${targetWeight ?? 'Unspecified'} lb${ex.weightText.includes('per hand') ? ' per hand' : ''}`} · <span className="target-effort">RIR {ex.rirMin ?? 'unspecified'}{ex.rirMax !== ex.rirMin ? '–'+ex.rirMax : ''}</span></>}</p>
         <p className="extra">Program range: {ex.minReps}–{ex.maxReps} reps · Original load: {ex.weightText || 'Unspecified'} · Rest {REST_SECONDS} seconds</p>
         {lastSet?.userComment && <p className="last-history" data-testid="user-machine-note"><strong>Exercise notes ({lastSet.userComment.date}):</strong> {lastSet.userComment.text}</p>}
@@ -261,7 +261,7 @@ export default function Home() {
         </fieldset>}
         {session && !cardio && <div className="timer" role="timer">{restEnd && clock>=restEnd ? 'Rest complete · ' : 'Rest '}{Math.floor(Math.max(0,Math.ceil(((restEnd||clock)-clock)/1000))/60)}:{String(Math.max(0,Math.ceil(((restEnd||clock)-clock)/1000))%60).padStart(2,'0')} <button className="secondary" onClick={startRest}>Restart</button><button className="secondary" onClick={()=>{setRestEnd(null);stopAlarm();}}>Clear</button><button className="secondary" aria-pressed={sound} onClick={toggleSound}>Sound {sound ? 'on' : 'off'}</button></div>}
         <p className="sets-count">{session?.skipped?.[ex.id] && <strong>Skipped: machine unavailable · </strong>}<span>{done.length}/{ex.sets} sets logged</span>{session && done.length < ex.sets && !session.skipped?.[ex.id] ? ` · ${ex.sets-done.length} sets remaining` : ''}</p><div className="logged-sets">
-        {done.map((s,i)=><p key={s.id}>{s.kind==='cardio' ? `${s.durationMinutes} min · ${s.speedMph ?? '?'} mph · ${s.inclinePercent ?? '?'}% incline` : <>Set {i+1}: {s.bodyweight ? 'Bodyweight' : `${s.weight ?? 'Unspecified'} lb`} × {s.reps} · RIR {s.rir ?? 'unknown'}</>} {s.notes}
+        {done.map((s,i)=><p key={s.id}>{s.kind==='cardio' ? `${s.durationMinutes} min · ${formatSpeed(s.speedMph)} mph · ${s.inclinePercent ?? '?'}% incline` : <>Set {i+1}: {s.bodyweight ? 'Bodyweight' : `${s.weight ?? 'Unspecified'} lb`} × {s.reps} · RIR {s.rir ?? 'unknown'}</>} {s.notes}
           <button className="secondary" disabled={busy || !!pending.current} onClick={()=>change(st=>({...st,sessions:st.sessions.map(x=>x.id===session.id ? {...x,sets:x.sets.filter(row=>row.id!==s.id)} : x)}))}>Remove set {i+1}</button>
         </p>)}
         </div>
@@ -272,7 +272,7 @@ export default function Home() {
       {session && <details className="workout-timing"><summary>Workout time {durationLabel(elapsedSeconds(session,clock))}</summary><fieldset disabled={busy || !!pending.current}><div className="row"><button className="secondary" onClick={()=>updateTiming(s=>s.timerStartedAt ? stopWorkoutTimer(s) : {...s,elapsedSeconds:s.elapsedSeconds||0,timerStartedAt:new Date().toISOString()})}>{session.timerStartedAt ? 'Stop workout timer' : 'Resume workout timer'}</button><label>Total minutes<input aria-label="Workout total minutes" type="number" min="0" step="0.1" value={Math.round(elapsedSeconds(session,clock)/60*10)/10} onChange={e=>{if(e.target.value!=='')updateTiming(s=>({...s,elapsedSeconds:+e.target.value*60,timerStartedAt:null}));}}/></label></div><small>Editing total minutes stops the timer. Resume to continue timing.</small></fieldset></details>}
       {session && <details className="optional-treadmill" data-testid="optional-treadmill">
         <summary>Optional treadmill {bonus ? '· logged' : '· add if time allows'}</summary>
-        {bonus ? <div className="optional-treadmill-record"><p>{bonus.durationMinutes} min · {bonus.speedMph} mph · {bonus.inclinePercent}% incline</p>
+        {bonus ? <div className="optional-treadmill-record"><p>{bonus.durationMinutes} min · {formatSpeed(bonus.speedMph)} mph · {bonus.inclinePercent}% incline</p>
           <p>About {treadmillMetrics(bonus.durationMinutes,bonus.speedMph)?.distanceMiles.toFixed(2)} mi · {treadmillMetrics(bonus.durationMinutes,bonus.speedMph)?.stepsLow.toLocaleString()}–{treadmillMetrics(bonus.durationMinutes,bonus.speedMph)?.stepsHigh.toLocaleString()} estimated steps</p>
           {bonus.notes && <p>{bonus.notes}</p>}
           <button className="secondary" disabled={busy || !!pending.current} onClick={()=>change(st=>({...st,sessions:st.sessions.map(s=>s.id===session.id?{...s,sets:s.sets.filter(x=>x.id!==bonus.id)}:s)}))}>Remove optional treadmill</button></div>
@@ -292,7 +292,7 @@ export default function Home() {
         <h2>Awaiting processing ({remote.queue.sessions.length})</h2>
         <p>Completed sessions stay queued until the scheduled processor verifies Sheets and publishes upcoming targets. The combined Outlook/workout task checks every two hours while the computer and app are running.</p>
         {remote.queue.sessions.map(s=><details key={s.id}><summary>{s.date} · W{s.week} D{s.day} · {s.sets.length} sets</summary>
-          {s.sets.map(set=><p key={set.id}>{set.exerciseId===OPTIONAL_TREADMILL_ID ? 'Optional Treadmill Walk' : program.find(e=>e.id===set.exerciseId)?.name} · {set.kind==='cardio' ? `${set.durationMinutes} min · ${set.speedMph ?? '?'} mph · ${set.inclinePercent ?? '?'}% incline` : `${set.bodyweight ? 'Bodyweight' : `${set.weight ?? 'unknown'} lb`} × ${set.reps} · RIR ${set.rir ?? 'unknown'}`}</p>)}
+          {s.sets.map(set=><p key={set.id}>{set.exerciseId===OPTIONAL_TREADMILL_ID ? 'Optional Treadmill Walk' : program.find(e=>e.id===set.exerciseId)?.name} · {set.kind==='cardio' ? `${set.durationMinutes} min · ${formatSpeed(set.speedMph)} mph · ${set.inclinePercent ?? '?'}% incline` : `${set.bodyweight ? 'Bodyweight' : `${set.weight ?? 'unknown'} lb`} × ${set.reps} · RIR ${set.rir ?? 'unknown'}`}</p>)}
         </details>)}
       </section>
       <section className="card overview"><h2>Next six workouts</h2><p>Plan updated {new Date(remote.plan.updatedAt).toLocaleString()}</p>

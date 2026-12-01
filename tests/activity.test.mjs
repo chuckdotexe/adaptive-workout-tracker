@@ -6,7 +6,7 @@ import {makeSubmission,seedPlan,validateQueue} from '../lib/online-workflow.mjs'
 import {sheetRows} from '../lib/processing.mjs';
 import {GitHubStore} from '../lib/github-store.mjs';
 import {GitHubFixture} from './helpers/github-fixture.mjs';
-import {isBodyweight} from '../lib/activity.mjs';
+import {isBodyweight,roundSpeed,formatSpeed} from '../lib/activity.mjs';
 const program=JSON.parse(fs.readFileSync(new URL('../data/ironledger-program.json',import.meta.url)));
 const exercises=program.filter(e=>e.week===1&&e.day===5),cardio=exercises.at(-1);
 function partial(){let state=start(empty(),1,5,'cardio-test','2026-10-22');state.sessions[0].skipped=Object.fromEntries(exercises.slice(0,-1).map(e=>[e.id,'Machine unavailable']));return state;}
@@ -57,3 +57,5 @@ test('bodyweight exercises use JSON load semantics rather than a hard-coded exer
  const row=sheetRows({id:'bodyweight-test',date:'2026-10-23',week:1,day:3,sets:[set],prescriptions:[{exerciseId:ex.id,name:ex.name,loadSemantics:set.loadSemantics}]})[0];
  assert.equal(row[6],12);assert.equal(row[7],'');assert.equal(row[8],'');assert.equal(row[9],'');assert.match(row[17],/Bodyweight/);assert.equal(row[19],2);
 });
+
+test('treadmill speed rounds floating point artifacts to tenths',()=>{assert.equal(roundSpeed(2.6+0.1+0.1+0.1+0.1),3);assert.equal(formatSpeed(3.0000000000000004),'3.0');assert.equal(formatSpeed(2.7),'2.7');assert.equal(roundSpeed(null),null);});
