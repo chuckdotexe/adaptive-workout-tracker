@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "stratum-abs-2026-12-02",
-  "updatedAt": "2026-12-01T20:46:23.066Z",
+  "revision": "stratum-abs-first-2026-12-02",
+  "updatedAt": "2026-12-01T21:14:35.656Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -151,26 +151,6 @@
       "dayLabel": "Wednesday - Cardio + Core",
       "exercises": [
         {
-          "exerciseId": "w7d3e1",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "Nov 25: 30 min at 2.6 mph/11%; Nov 27: 20 min at 2.7 mph/12%; Dec 1: 10 min at 3 mph/10%. Retain 30 min at 2.7 mph/11% only if conversational; reduce speed to 2.6 if needed. Shorter faster bouts do not establish 30-minute tolerance.",
-          "lastSet": {
-            "date": "2026-12-01",
-            "weight": null,
-            "unit": "",
-            "reps": 0,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "kind": "cardio",
-            "durationMinutes": 10,
-            "speedMph": 3.0000000000000004,
-            "inclinePercent": 10
-          }
-        },
-        {
           "exerciseId": "w7d3new1",
           "weight": null,
           "targetReps": 10,
@@ -191,6 +171,26 @@
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w7d3e1",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Nov 25: 30 min at 2.6 mph/11%; Nov 27: 20 min at 2.7 mph/12%; Dec 1: 10 min at 3 mph/10%. Retain 30 min at 2.7 mph/11% only if conversational; reduce speed to 2.6 if needed. Shorter faster bouts do not establish 30-minute tolerance.",
+          "lastSet": {
+            "date": "2026-12-01",
+            "weight": null,
+            "unit": "",
+            "reps": 0,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "kind": "cardio",
+            "durationMinutes": 10,
+            "speedMph": 3.0000000000000004,
+            "inclinePercent": 10
           }
         }
       ]

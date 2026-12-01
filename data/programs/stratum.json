@@ -4560,25 +4560,6 @@
     "loadSemantics": "total"
   },
   {
-    "id": "w7d3e1",
-    "week": 7,
-    "day": 3,
-    "dayLabel": "Wednesday - Cardio + Core",
-    "name": "Incline Treadmill Walk",
-    "weight": null,
-    "weightText": "",
-    "sets": 1,
-    "minReps": 1,
-    "maxReps": 1,
-    "rirMin": null,
-    "rirMax": null,
-    "restSeconds": null,
-    "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 293,
-    "registryId": "incline-treadmill-walk",
-    "loadSemantics": "cardio"
-  },
-  {
     "id": "w7d3new1",
     "week": 7,
     "day": 3,
@@ -4615,6 +4596,25 @@
     "sourceCsvRow": 295,
     "registryId": "cable-woodchop",
     "loadSemantics": "total"
+  },
+  {
+    "id": "w7d3e1",
+    "week": 7,
+    "day": 3,
+    "dayLabel": "Wednesday - Cardio + Core",
+    "name": "Incline Treadmill Walk",
+    "weight": null,
+    "weightText": "",
+    "sets": 1,
+    "minReps": 1,
+    "maxReps": 1,
+    "rirMin": null,
+    "rirMax": null,
+    "restSeconds": null,
+    "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
+    "sourceCsvRow": 293,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w7d4e1",
@@ -5206,25 +5206,6 @@
     "loadSemantics": "total"
   },
   {
-    "id": "w8d3e1",
-    "week": 8,
-    "day": 3,
-    "dayLabel": "Wednesday - Cardio + Core",
-    "name": "Incline Treadmill Walk",
-    "weight": null,
-    "weightText": "",
-    "sets": 1,
-    "minReps": 1,
-    "maxReps": 1,
-    "rirMin": null,
-    "rirMax": null,
-    "restSeconds": null,
-    "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 337,
-    "registryId": "incline-treadmill-walk",
-    "loadSemantics": "cardio"
-  },
-  {
     "id": "w8d3new1",
     "week": 8,
     "day": 3,
@@ -5261,6 +5242,25 @@
     "sourceCsvRow": 339,
     "registryId": "cable-woodchop",
     "loadSemantics": "total"
+  },
+  {
+    "id": "w8d3e1",
+    "week": 8,
+    "day": 3,
+    "dayLabel": "Wednesday - Cardio + Core",
+    "name": "Incline Treadmill Walk",
+    "weight": null,
+    "weightText": "",
+    "sets": 1,
+    "minReps": 1,
+    "maxReps": 1,
+    "rirMin": null,
+    "rirMax": null,
+    "restSeconds": null,
+    "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
+    "sourceCsvRow": 337,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w8d4e1",
