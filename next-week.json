@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "processed-2026-11-30-w7d1",
-  "updatedAt": "2026-11-30T18:26:00Z",
+  "revision": "processed-2026-12-01-w7d2",
+  "updatedAt": "2026-12-01T14:24:55.022Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86"
@@ -104,96 +104,12 @@
     },
     {
       "id": "6c0b3129-90ee-47b9-b15f-e415f0bd700d"
+    },
+    {
+      "id": "0f25c2a1-d231-4246-9e58-cc0d855ba0cb"
     }
   ],
   "workouts": [
-    {
-      "week": 7,
-      "day": 2,
-      "dayLabel": "Tuesday - Lower A — Quad Focus + Delts",
-      "exercises": [
-        {
-          "exerciseId": "w7d2e1",
-          "weight": 320,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "Nov 27: 320 x 10/10/10 at RIR 2, following Nov 10 ramp to 320 x 10/10 at RIR 2. Consolidate four sets at 320 (6–10 reps, RIR 2); if all four reach 10, trial next available small increment at 6–8 reps.",
-          "lastSet": {
-            "date": "2026-11-27",
-            "weight": 320,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d2e2",
-          "weight": 225,
-          "targetReps": 9,
-          "increment": null,
-          "reason": "Nov 27: 225 x 8/8/8 at RIR 2; earlier 205 x 10/10/10 at RIR 2. Build toward nine reps at 225, stop at RIR 2; eight is acceptable.",
-          "lastSet": {
-            "date": "2026-11-27",
-            "weight": 225,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d2e3",
-          "weight": 145,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Nov 24 and 27: 145 x 11 on every set at RIR 2, improved from Nov 10 x 10/10. Trial 12 at 145; stop at RIR 2 even if 11.",
-          "lastSet": {
-            "date": "2026-11-27",
-            "weight": 145,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d2e4",
-          "weight": 185,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "Nov 24: 185 x 12/13/13 at RIR 2 after Nov 10 175 x 15/15/15 at RIR 2. Build consistent 13 at 185; retain RIR 2.",
-          "lastSet": {
-            "date": "2026-11-24",
-            "weight": 185,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d2e6",
-          "weight": 100,
-          "targetReps": 18,
-          "increment": null,
-          "reason": "Nov 26: 90 x 20/20/20 at RIR 2; Oct 21 demonstrated 100 x 20 and Nov 10 110 x 16/16/16 at RIR 3 on confirmed comparable machine. Trial 100 x 18 at RIR 2; return to 90 if minimum reps cannot be achieved.",
-          "lastSet": {
-            "date": "2026-11-26",
-            "weight": 90,
-            "unit": "lb",
-            "reps": 20,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 7,
       "day": 3,
@@ -204,9 +120,9 @@
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "After core work: 30 min at 2.7 mph and 11% incline, conversational pace.",
+          "reason": "Nov 25: 30 min at 2.6 mph/11%; Nov 27: 20 min at 2.7 mph/12%; Dec 1: 10 min at 3 mph/10%. Retain 30 min at 2.7 mph/11% only if conversational; reduce speed to 2.6 if needed. Shorter faster bouts do not establish 30-minute tolerance.",
           "lastSet": {
-            "date": "2026-11-27",
+            "date": "2026-12-01",
             "weight": null,
             "unit": "",
             "reps": 0,
@@ -214,33 +130,33 @@
             "bodyweight": false,
             "loadSemantics": "total",
             "kind": "cardio",
-            "durationMinutes": 20,
-            "speedMph": 2.7,
-            "inclinePercent": 12
+            "durationMinutes": 10,
+            "speedMph": 3.0000000000000004,
+            "inclinePercent": 10
           }
         },
         {
           "exerciseId": "w7d3e2",
           "weight": null,
-          "targetReps": 12,
+          "targetReps": 13,
           "increment": null,
-          "reason": "2026-11-25: bodyweight x 12/12/12 at final 2 RIR; consolidate at 12 reps.",
+          "reason": "Nov 25: bodyweight 12/12/12 at RIR 2, improved from Nov 10 13/13/10 with final RIR 1. Trial 13 strict reps, stop at RIR 2; 12 acceptable. Ignore week 5 deload.",
           "lastSet": {
             "date": "2026-11-25",
             "weight": null,
             "unit": "",
             "reps": 12,
             "rir": 2,
-            "bodyweight": false,
+            "bodyweight": true,
             "loadSemantics": "total"
           }
         },
         {
           "exerciseId": "w7d3e3",
           "weight": 50,
-          "targetReps": 13,
+          "targetReps": 14,
           "increment": null,
-          "reason": "2026-11-25: 50 x 13/13 at final 2 RIR; consolidate at 13 reps.",
+          "reason": "Nov 25: 50 lb x 13/13 at RIR 2 after Nov 10 45 x 15/15 at RIR 2. Build to 14 per side at 50 lb, stop at RIR 2; 13 acceptable. Ignore week 5 deload.",
           "lastSet": {
             "date": "2026-11-25",
             "weight": 50,
@@ -597,14 +513,56 @@
           "reason": "Original program target; awaiting processed workout history."
         }
       ]
+    },
+    {
+      "week": 8,
+      "day": 2,
+      "dayLabel": "Tuesday - Lower A — Quad Focus + Delts",
+      "exercises": [
+        {
+          "exerciseId": "w8d2e1",
+          "weight": 280,
+          "targetReps": 6,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w8d2e2",
+          "weight": 185,
+          "targetReps": 6,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w8d2e3",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w8d2e4",
+          "weight": 165,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w8d2e6",
+          "weight": null,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1485:V1506",
-    "verifiedAt": "2026-11-30T18:26:00Z",
+    "range": "'Workout Log'!A1507:V1522",
+    "verifiedAt": "2026-12-01T14:24:55.022Z",
     "sessionIds": [
-      "6c0b3129-90ee-47b9-b15f-e415f0bd700d"
+      "0f25c2a1-d231-4246-9e58-cc0d855ba0cb"
     ]
   }
 }
