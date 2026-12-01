@@ -209,12 +209,6 @@
       "loadSemantics": "per hand"
     },
     {
-      "id": "straight-bar-cable-triceps-extension",
-      "name": "Straight-Bar Cable Triceps Extension",
-      "aliases": [],
-      "loadSemantics": "total"
-    },
-    {
       "id": "db-bulgarian-split-squat",
       "name": "DB Bulgarian Split Squat",
       "aliases": [],
@@ -223,12 +217,6 @@
     {
       "id": "dual-cable-rear-delt-fly",
       "name": "Dual-Cable Rear Delt Fly",
-      "aliases": [],
-      "loadSemantics": "total"
-    },
-    {
-      "id": "seated-row-cable",
-      "name": "Seated Row (Cable)",
       "aliases": [],
       "loadSemantics": "total"
     },
