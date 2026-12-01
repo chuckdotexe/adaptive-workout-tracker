@@ -1,4 +1,5 @@
 'use client';
+import {applyAppUpdate} from '../../lib/app-update.mjs';
 import {useEffect,useState} from 'react';
 import Link from 'next/link';
 import program from '../../data/ironledger-program.json';
@@ -13,6 +14,7 @@ export default function Upcoming(){
  async function refresh(){
   setBusy(true);setError('');
   try{
+   if(await applyAppUpdate())return;
    let token='';try{token=localStorage.getItem('awt-github-token')||'';}catch{}
    const latest=await new GitHubStore({token}).snapshot(program);
    setSnapshot(latest);setCached(false);

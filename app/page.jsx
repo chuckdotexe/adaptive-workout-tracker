@@ -1,4 +1,5 @@
 'use client';
+import {applyAppUpdate} from '../lib/app-update.mjs';
 import {useEffect, useRef, useState} from 'react';
 import Link from 'next/link';
 import {isCardio, cardioTarget,isBodyweight,OPTIONAL_TREADMILL_ID,treadmillMetrics} from '../lib/activity.mjs';
@@ -155,6 +156,16 @@ export default function Home() {
       speedMph:bonusSpeed===''?0:+bonusSpeed,inclinePercent:bonusIncline===''?null:+bonusIncline,
       notes:bonusNotes,created:new Date().toISOString()}));
   }
+  async function refreshApp() {
+    setBusy(true);setError('');
+    try {
+      // Persist recovery before allowing a user-requested navigation.
+      localStorage.setItem(RECOVERY,JSON.stringify({draft,remote,sessionPlan,idx,restEnd,pending:pending.current}));
+      const updated=await applyAppUpdate();
+      if(!updated)await load();
+    } catch(e){setError('Could not refresh app: '+e.message);}
+    finally{setBusy(false);}
+  }
   async function connect(event) {
     event.preventDefault();
     const value = credential.trim();
@@ -195,6 +206,7 @@ export default function Home() {
       localStorage.setItem(RECOVERY,JSON.stringify({draft:empty(),remote:result}));recovered.current=false;setRestEnd(null);setRemote(result); setDraft(empty()); setSessionPlan(null); pending.current = null;
       const next = currentDay(result.plan, result.queue); if (next) choose(next.week, next.day, result.plan.revision);
       setMessage('Workout saved to Git. Awaiting target processing; refresh from Git to check for an updated plan.');
+      try {await applyAppUpdate();} catch(e){setMessage('Workout saved to Git. App update deferred: '+e.message);}
     } catch (e) {setError('Workout not confirmed saved: ' + e.message + ' Your workout is retained on this device.');}
     finally {setBusy(false); submitting.current = false;}
   }
@@ -213,7 +225,7 @@ export default function Home() {
         <small>Use a fine-grained token for {DEFAULT_REPOSITORY} with Contents read/write. It is remembered in this browser on this device and sent only to GitHub. Disconnect removes it.</small>
         <button disabled={!ready || busy || !credential}>Connect GitHub</button>
       </form> : <p>{online ? (token ? 'Token saved · sync on Finish' : 'Connect to sync') : 'Offline · logging on device'}. <button className="secondary" disabled={busy} onClick={() => {localStorage.removeItem(AUTH);setToken(''); setMessage('GitHub disconnected.');}}>Disconnect</button></p>}
-      <button className="secondary" disabled={!ready || busy} onClick={() => load()}>{busy ? 'Refreshing…' : 'Refresh Git'}</button>
+      <button className="secondary" disabled={!ready || busy} onClick={refreshApp}>{busy ? 'Refreshing…' : 'Refresh Git'}</button>
       <small>Sets save on this device immediately. Internet is required to submit to GitHub.</small>
     </section>
     {!remote ? <p>{busy ? 'Loading workouts from Git…' : 'Connect or refresh to load the workout files.'}</p> : <>

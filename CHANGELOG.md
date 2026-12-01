@@ -1,3 +1,8 @@
+# 2026-12-01 — Explicit application update control
+
+- Refresh Git and confirmed Finish now check for and activate waiting app updates; persist workout recovery before navigation. No foreground or timer-triggered reloads.
+- Validation: source review only at publication; browser and CI results not yet verified.
+
 # 2026-12-01 — ID-only acknowledgement and manual refresh
 
 - Removed workout SHA-256 receipts; compare queued session snapshots directly and retain ID-based deduplication and verified Sheets receipts.
