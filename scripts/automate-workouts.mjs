@@ -6,7 +6,7 @@ import {reconcileRows,decisionContext,applyDecisions,publicReviewContext} from '
 import {attachSheetHistory} from '../lib/session-details.mjs';
 
 const read=async path=>JSON.parse(await fs.readFile(new URL('../'+path,import.meta.url),'utf8'));
-const program=await read('data/ironledger-program.json');
+let program;
 const config=await read('.github/workout-automation.json');
 const requireValue=(value,message)=>{if(!value)throw Error(message);};
 async function output(name,value){
@@ -22,7 +22,8 @@ try{
   requireValue(config.spreadsheetId!=='1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4'||Number.isFinite(Date.parse(config.productionMigrationVerifiedAt)),'Production workbook migration must be verified before use.');
   requireValue(process.env.GITHUB_TOKEN,'Missing GitHub runner token.');
   const store=new GitHubStore({token:process.env.GITHUB_TOKEN});
-  const snapshot=await store.snapshot(program);
+  const snapshot=await store.snapshot();
+  program=snapshot.program;
   if(process.argv[2]==='prepare'){
     if(!snapshot.queue.sessions.length){await output('needed',false);console.log('No queued workouts.');process.exit(0);}
     const batch=await prepareBatch(snapshot,program),sheets=await GoogleSheetStore.connect(config);

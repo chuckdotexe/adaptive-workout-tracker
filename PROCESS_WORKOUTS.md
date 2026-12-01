@@ -42,7 +42,7 @@ Read available comparable history only for exercises in the first upcoming sessi
 
 For each exercise in the first upcoming session, include `lastSet` from its latest comparable recorded set: `date`, `weight` (null for unknown/bodyweight), `reps`, `rir`, `bodyweight`, and `loadSemantics`; include cardio measurements when applicable. Preserve actual values and dates. This supports the app's history display above the target, separate from the prescription. The finalizer also carries forward last-set data from newly processed sessions. Do not invent history where none exists. Session `durationMinutes` is the total workout time; preserve it in processing/export notes rather than treating it as exercise/cardio time.
 
-Modify the prepared nextPlan exercise targets with concise reasons. Preserve the original program exercise order, sets, rep ranges, RIR and rest in data/ironledger-program.json. Do not move program days or add/remove exercises. Keep six consecutive upcoming training sessions (fewer only at the end of week eight). Preserve existing targets for unaffected exercises; brand-new days begin with the original program target.
+Modify the prepared nextPlan exercise targets with concise reasons. Preserve the original program exercise order, sets, rep ranges, RIR and rest in the programPath resolved from data/current-program.json. Do not move program days or add/remove exercises. Keep six consecutive upcoming training sessions (fewer only at the end of week eight). Preserve existing targets for unaffected exercises; brand-new days begin with the original program target.
 
 ### Effort-aware review for the next session
 

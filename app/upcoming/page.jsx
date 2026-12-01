@@ -2,8 +2,8 @@
 import {applyAppUpdate} from '../../lib/app-update.mjs';
 import {useEffect,useState} from 'react';
 import Link from 'next/link';
-import program from '../../data/ironledger-program.json';
-import programInfo from '../../data/program.json';
+import recoveryProgram from '../../data/recovery-program.json';
+import defaultProgramInfo from '../../data/program.json';
 import {GitHubStore} from '../../lib/github-store.mjs';
 import {currentDay,ordinal,validatePlan,validateQueue} from '../../lib/online-workflow.mjs';
 import {isBodyweight,isCardio,cardioTarget} from '../../lib/activity.mjs';
@@ -11,12 +11,13 @@ import {isBodyweight,isCardio,cardioTarget} from '../../lib/activity.mjs';
 const range=(min,max)=>min===max?`${min}`:`${min}–${max}`;
 export default function Upcoming(){
  const [snapshot,setSnapshot]=useState(null),[busy,setBusy]=useState(true),[error,setError]=useState(''),[cached,setCached]=useState(false);
+ const program=snapshot?.program ?? recoveryProgram, programInfo=snapshot?.programInfo ?? defaultProgramInfo;
  async function refresh(){
   setBusy(true);setError('');
   try{
    if(await applyAppUpdate())return;
    let token='';try{token=localStorage.getItem('awt-github-token')||'';}catch{}
-   const latest=await new GitHubStore({token}).snapshot(program);
+   const latest=await new GitHubStore({token}).snapshot();
    setSnapshot(latest);setCached(false);
   }catch(e){setError('Could not refresh upcoming workouts: '+e.message);}
   finally{setBusy(false);}
@@ -24,7 +25,7 @@ export default function Upcoming(){
  useEffect(()=>{
   try{
    const saved=JSON.parse(localStorage.getItem('awt-recovery-v1')||'null')?.remote;
-   if(saved){validatePlan(saved.plan,program);validateQueue(saved.queue,program);setSnapshot(saved);setCached(true);setBusy(false);return;}
+   if(saved){validatePlan(saved.plan,saved.program ?? recoveryProgram);validateQueue(saved.queue,saved.program ?? recoveryProgram);setSnapshot(saved);setCached(true);setBusy(false);return;}
   }catch{}
   setBusy(false);
  },[]);

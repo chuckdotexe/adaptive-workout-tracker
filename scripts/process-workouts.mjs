@@ -15,9 +15,9 @@ function credential() {
     return result.split(/\r?\n/).find(line => line.startsWith('password='))?.slice(9) ?? '';
   } catch { return ''; }
 }
-const program = JSON.parse(await fs.readFile(new URL('../data/ironledger-program.json', import.meta.url)));
 const store = new GitHubStore({token: credential(), repository: process.env.WORKOUT_REPOSITORY, branch: process.env.WORKOUT_BRANCH || 'main'});
 try {
+  const {program}=await store.snapshot();
   if (process.argv[2] === 'prepare') {
     console.log(JSON.stringify(await prepareBatch(await store.snapshot(program), program), null, 2));
   } else if (process.argv[2] === 'history') {
