@@ -240,7 +240,7 @@ export default function Home() {
         <button disabled={busy} onClick={begin}>Start workout</button>
       </section>}
       {session && <p>{programInfo.name} · Workout {session.date} · Week {session.week}, day {session.day} · {pending.current ? 'Submission pending; retry to confirm save' : 'Saved on device'}</p>}
-      <section className="card">
+      {session && <section className="card">
         <label className="exercise-picker">Exercise<select aria-label="Exercise" value={Math.min(idx,exercises.length-1)} onChange={e=>navigate(+e.target.value)}>{exercises.map((e,i)=><option key={e.id} value={i}>{e.name}{session ? (session.skipped?.[e.id] ? ' · skipped' : ` · ${session.sets.filter(s=>s.exerciseId===e.id).length}/${e.sets}`) : ''}</option>)}</select></label>
         <h2>{ex.name}</h2>
         <p className="last-history" data-testid="last-set">{lastSet ? <>Last recorded set ({lastSet.date}): {lastSet.kind==='cardio' ? `${lastSet.durationMinutes} min · ${formatSpeed(lastSet.speedMph)} mph · ${lastSet.inclinePercent ?? '?'}%` : <>{lastSet.bodyweight ? 'Bodyweight' : `${lastSet.weight ?? 'Unknown'} ${lastSet.unit || 'lb'}${lastSet.loadSemantics?.includes('per hand') ? ' per hand' : ''}`} × {lastSet.reps} · RIR {lastSet.rir ?? 'unknown'}</>}</> : 'Last recorded set: no previous record available'}</p>
@@ -267,7 +267,7 @@ export default function Home() {
         </div>
         {target && <details className="target-rationale" key={ex.id} data-testid="exercise-target-reason"><summary>Why this target?</summary><p>{target.reason}</p></details>}
         <details className="extra"><summary>Original program notes</summary><p>{ex.notes}</p></details>
-      </section>
+      </section>}
       {session && <div className="next-up">Next up: {nextExercise?.name || 'Finish workout'}</div>}
       {session && <details className="workout-timing"><summary>Workout time {durationLabel(elapsedSeconds(session,clock))}</summary><fieldset disabled={busy || !!pending.current}><div className="row"><button className="secondary" onClick={()=>updateTiming(s=>s.timerStartedAt ? stopWorkoutTimer(s) : {...s,elapsedSeconds:s.elapsedSeconds||0,timerStartedAt:new Date().toISOString()})}>{session.timerStartedAt ? 'Stop workout timer' : 'Resume workout timer'}</button><label>Total minutes<input aria-label="Workout total minutes" type="number" min="0" step="0.1" value={Math.round(elapsedSeconds(session,clock)/60*10)/10} onChange={e=>{if(e.target.value!=='')updateTiming(s=>({...s,elapsedSeconds:+e.target.value*60,timerStartedAt:null}));}}/></label></div><small>Editing total minutes stops the timer. Resume to continue timing.</small></fieldset></details>}
       {session && <details className="optional-treadmill" data-testid="optional-treadmill">
@@ -284,7 +284,7 @@ export default function Home() {
             <button className="wide" onClick={logBonus}>Log optional treadmill</button>
           </fieldset>}
       </details>}
-      <div className="row"><button disabled={idx>=exercises.length-1} onClick={()=>navigate(idx+1)}>Next exercise</button></div>
+      {session && <div className="row"><button disabled={idx>=exercises.length-1} onClick={()=>navigate(idx+1)}>Next exercise</button></div>}
       {session && <button className="wide" disabled={busy} onClick={()=>finishWorkout()}>{busy ? 'Saving to Git…' : 'Finish workout'}</button>}
        {session && <button className="secondary wide" disabled={busy || !!pending.current} onClick={cancelWorkout}>Cancel workout</button>}
        {session && pending.current && <small>Cancellation is unavailable after a submission attempt until GitHub confirms whether it was saved.</small>}
