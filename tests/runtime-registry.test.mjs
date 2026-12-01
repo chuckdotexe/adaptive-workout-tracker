@@ -14,3 +14,14 @@ test('snapshot loads registry from same commit and replaces aliases on refresh',
  await store.snapshot();assert.equal(historyName('Old'),'New');
  setExerciseRegistry({exercises:[]});
 });
+
+test('production registry has unambiguous aliases and covers every active prescription',()=>{
+ const registry=JSON.parse(fs.readFileSync(new URL('../data/exercise-registry.json',import.meta.url)));
+ const pointer=JSON.parse(fs.readFileSync(new URL('../data/current-program.json',import.meta.url)));
+ const program=JSON.parse(fs.readFileSync(new URL('../'+pointer.programPath,import.meta.url)));
+ assert.doesNotThrow(()=>setExerciseRegistry(registry));
+ assert.equal(historyName('Straight-Bar Cable Triceps Extension'),'Cable Triceps Pushdown — Bar');
+ assert.equal(historyName('Seated Row (Cable)'),'Seated Cable Row');
+ for(const row of program)assert.ok(registry.exercises.some(e=>e.id===row.registryId));
+ setExerciseRegistry({exercises:[]});
+});
