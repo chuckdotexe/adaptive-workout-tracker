@@ -1,7 +1,6 @@
 'use client';
 import {applyAppUpdate} from '../lib/app-update.mjs';
 import {useEffect, useRef, useState} from 'react';
-import Link from 'next/link';
 import {isCardio, cardioTarget,isBodyweight,OPTIONAL_TREADMILL_ID,treadmillMetrics,roundSpeed,formatSpeed} from '../lib/activity.mjs';
 import program from '../data/ironledger-program.json';
 import initialHistory from '../data/last-sets.json';
@@ -213,13 +212,12 @@ export default function Home() {
 
   return <main className={session ? "active-workout" : ""}>
     <h1>{programInfo.name}</h1>
-    <p className="preview-navigation"><Link href="/upcoming/" target="_blank" rel="noopener noreferrer">Next five workouts →</Link></p>
     <p className="intro">Workouts recover on this device after reload.</p>
     {error && <p role="alert">{error}</p>}
     {showMissing && missing.length > 0 && <div className="missing-sets"><strong>Missing sets</strong>{missing.map(e=><button key={e.id} className="secondary" onClick={()=>{setIdx(e.index);setError('');}}>{e.name} · {e.logged}/{e.sets}</button>)}</div>}
     {message && <p role="status">{message}</p>}
-    <section className={session ? "card connection compact-connection" : "card connection"}>
-      <h2>{token ? 'GitHub connected' : 'Connect GitHub'}</h2>
+    <details className={session ? "card connection compact-connection" : "card connection"} open={!token}>
+      <summary>{token ? 'GitHub connected' : 'Connect GitHub'}</summary>
       {!token ? <form onSubmit={connect}>
         <label>GitHub repository token<input aria-label="GitHub repository token" type="password" autoComplete="off" value={credential} onChange={e => setCredential(e.target.value)}/></label>
         <small>Use a fine-grained token for {DEFAULT_REPOSITORY} with Contents read/write. It is remembered in this browser on this device and sent only to GitHub. Disconnect removes it.</small>
@@ -227,7 +225,7 @@ export default function Home() {
       </form> : <p>{online ? (token ? 'Token saved · sync on Finish' : 'Connect to sync') : 'Offline · logging on device'}. <button className="secondary" disabled={busy} onClick={() => {localStorage.removeItem(AUTH);setToken(''); setMessage('GitHub disconnected.');}}>Disconnect</button></p>}
       <button className="secondary" disabled={!ready || busy} onClick={refreshApp}>{busy ? 'Refreshing…' : 'Refresh Git'}</button>
       <small>Sets save on this device immediately. Internet is required to submit to GitHub.</small>
-    </section>
+    </details>
     {!remote ? <p>{busy ? 'Loading workouts from Git…' : 'Connect or refresh to load the workout files.'}</p> : <>
       {!session && <section className="card">
         <div className="row">
@@ -288,13 +286,13 @@ export default function Home() {
       {session && <button className="wide" disabled={busy} onClick={()=>finishWorkout()}>{busy ? 'Saving to Git…' : 'Finish workout'}</button>}
        {session && <button className="secondary wide" disabled={busy || !!pending.current} onClick={cancelWorkout}>Cancel workout</button>}
        {session && pending.current && <small>Cancellation is unavailable after a submission attempt until GitHub confirms whether it was saved.</small>}
-      <section className="card overview">
-        <h2>Awaiting processing ({remote.queue.sessions.length})</h2>
+      <details className="card overview">
+        <summary>Awaiting processing ({remote.queue.sessions.length})</summary>
         <p>Completed sessions stay queued until the scheduled processor verifies Sheets and publishes upcoming targets. The combined Outlook/workout task checks every two hours while the computer and app are running.</p>
         {remote.queue.sessions.map(s=><details key={s.id}><summary>{s.date} · W{s.week} D{s.day} · {s.sets.length} sets</summary>
           {s.sets.map(set=><p key={set.id}>{set.exerciseId===OPTIONAL_TREADMILL_ID ? 'Optional Treadmill Walk' : program.find(e=>e.id===set.exerciseId)?.name} · {set.kind==='cardio' ? `${set.durationMinutes} min · ${formatSpeed(set.speedMph)} mph · ${set.inclinePercent ?? '?'}% incline` : `${set.bodyweight ? 'Bodyweight' : `${set.weight ?? 'unknown'} lb`} × ${set.reps} · RIR ${set.rir ?? 'unknown'}`}</p>)}
         </details>)}
-      </section>
+      </details>
       <section className="card overview"><h2>Next six workouts</h2><p>Plan updated {new Date(remote.plan.updatedAt).toLocaleString()}</p>
         {remote.plan.workouts.map(w=><details key={`${w.week}-${w.day}`}><summary>Week {w.week}, day {w.day} · {w.dayLabel}</summary>
           {w.exercises.map(t=>{const exercise=program.find(e=>e.id===t.exerciseId);return <p key={t.exerciseId}>{exercise.name}: {isCardio(exercise) ? cardioTarget(exercise) : <>{isBodyweight(exercise) ? 'Bodyweight' : `${t.weight ?? 'Unspecified'} lb`} × {repRange(exercise)} reps</>} · {t.reason}</p>;})}
