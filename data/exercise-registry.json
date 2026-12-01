@@ -285,7 +285,9 @@
     {
       "id": "chest-supported-t-bar-row",
       "name": "Chest-Supported T-Bar Row",
-      "aliases": [],
+      "aliases": [
+        "T-Bar Row"
+      ],
       "loadSemantics": "total"
     },
     {
