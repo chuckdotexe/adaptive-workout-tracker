@@ -1,0 +1,298 @@
+{
+  "version": 1,
+  "exercises": [
+    {
+      "id": "bench-press",
+      "name": "Bench Press",
+      "aliases": [
+        "Bench Press (Barbell)"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "db-chest-supported-row",
+      "name": "DB Chest Supported Row",
+      "aliases": [
+        "Chest Supported Row",
+        "Chest Supported Row (Dumbbell)"
+      ],
+      "loadSemantics": "per hand"
+    },
+    {
+      "id": "low-incline-machine-chest-press",
+      "name": "Low-Incline Machine Chest Press",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "neutral-grip-lat-pulldown",
+      "name": "Neutral Grip Lat Pulldown",
+      "aliases": [
+        "Lat Pulldown (Neutral Grip)"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "single-arm-cable-lateral-raise",
+      "name": "Single-Arm Cable Lateral Raise",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "ez-bar-curl",
+      "name": "EZ Bar Curl",
+      "aliases": [
+        "Bicep Curl (EZ Bar)"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "single-arm-overhead-cable-triceps-extension",
+      "name": "Single-Arm Overhead Cable Triceps Extension",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "cable-crunch",
+      "name": "Cable Crunch",
+      "aliases": [
+        "Kneeling Cable Crunch"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "leg-press",
+      "name": "Leg Press",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift",
+      "aliases": [
+        "Romanian Deadlift (Barbell)"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "db-lateral-raise",
+      "name": "DB Lateral Raise",
+      "aliases": [
+        "Lateral Raise",
+        "Lat Raise",
+        "Lateral Raise (Dumbbell)"
+      ],
+      "loadSemantics": "per hand"
+    },
+    {
+      "id": "reverse-pec-deck",
+      "name": "Reverse Pec Deck",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "incline-treadmill-walk",
+      "name": "Incline Treadmill Walk",
+      "aliases": [
+        "Incline treadmill walk"
+      ],
+      "loadSemantics": "cardio"
+    },
+    {
+      "id": "captain-s-chair-straight-leg-raise-hip-curl",
+      "name": "Captain's Chair Straight-Leg Raise + Hip Curl",
+      "aliases": [],
+      "loadSemantics": "bodyweight"
+    },
+    {
+      "id": "cable-woodchop",
+      "name": "Cable Woodchop",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "medium-grip-pronated-lat-pulldown",
+      "name": "Medium-Grip Pronated Lat Pulldown",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "single-arm-cable-lat-pulldown",
+      "name": "Single-Arm Cable Lat Pulldown",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "cable-lateral-raise",
+      "name": "Cable Lateral Raise",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "bayesian-curl",
+      "name": "Bayesian Curl",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "overhead-cable-extension",
+      "name": "Overhead Cable Extension",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "hack-squat",
+      "name": "Hack Squat",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "leg-extension",
+      "name": "Leg Extension",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "45-degree-back-extension",
+      "name": "45-Degree Back Extension",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "standing-calf-raise",
+      "name": "Standing Calf Raise",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "dumbbell-incline-press",
+      "name": "Dumbbell Incline Press",
+      "aliases": [
+        "Incline Bench Press (Dumbbell)"
+      ],
+      "loadSemantics": "per hand"
+    },
+    {
+      "id": "low-to-high-cable-fly",
+      "name": "Low to High Cable Fly",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Preacher Curl",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "cross-body-cable-triceps-extension",
+      "name": "Cross-Body Cable Triceps Extension",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "hammer-curl",
+      "name": "Hammer Curl",
+      "aliases": [],
+      "loadSemantics": "per hand"
+    },
+    {
+      "id": "straight-bar-cable-triceps-extension",
+      "name": "Straight-Bar Cable Triceps Extension",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "db-bulgarian-split-squat",
+      "name": "DB Bulgarian Split Squat",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "dual-cable-rear-delt-fly",
+      "name": "Dual-Cable Rear Delt Fly",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "seated-row-cable",
+      "name": "Seated Row (Cable)",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "hip-thrust-machine",
+      "name": "Hip Thrust (Machine)",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated Cable Row",
+      "aliases": [
+        "Seated Row (Cable)"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "machine-chest-fly-pec-deck",
+      "name": "Machine Chest Fly (Pec Deck)",
+      "aliases": [
+        "Chest Fly (Machine)"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "cable-triceps-pushdown-bar",
+      "name": "Cable Triceps Pushdown — Bar",
+      "aliases": [
+        "Straight-Bar Cable Triceps Extension"
+      ],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "glute-builder-dual-45-bent-knee",
+      "name": "Glute Builder Dual 45 — Bent Knee",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "single-leg-extension",
+      "name": "Single-Leg Extension",
+      "aliases": [],
+      "loadSemantics": "per leg"
+    },
+    {
+      "id": "seated-db-shoulder-press",
+      "name": "Seated DB Shoulder Press",
+      "aliases": [
+        "Seated Shoulder Press (Dumbbell)"
+      ],
+      "loadSemantics": "per hand"
+    },
+    {
+      "id": "chest-supported-t-bar-row",
+      "name": "Chest-Supported T-Bar Row",
+      "aliases": [],
+      "loadSemantics": "total"
+    },
+    {
+      "id": "plate-loaded-hip-sled",
+      "name": "Plate-Loaded Hip Sled",
+      "aliases": [],
+      "loadSemantics": "total"
+    }
+  ]
+}

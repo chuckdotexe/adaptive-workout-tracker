@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "stratum-2026-12-02",
-  "updatedAt": "2026-12-01T16:00:00Z",
+  "revision": "stratum-registry-2026-12-01",
+  "updatedAt": "2026-12-01T19:00:00Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -230,21 +230,48 @@
           "weight": 85,
           "targetReps": 8,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Original program target; awaiting processed workout history.",
+          "lastSet": {
+            "date": "2026-11-28",
+            "weight": 85,
+            "unit": "lb",
+            "reps": 8,
+            "rir": 1,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
         },
         {
           "exerciseId": "w7d4new2",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 205,
+          "targetReps": 8,
           "increment": null,
-          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
+          "reason": "Comparable Workout Log: 2026-11-26, 205 lb × 8, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-11-26",
+            "weight": 205,
+            "unit": "lb",
+            "reps": 8,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w7d4new3",
-          "weight": null,
-          "targetReps": 13,
+          "weight": 190,
+          "targetReps": 15,
           "increment": null,
-          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
+          "reason": "Comparable Workout Log: 2026-10-31, 190 lb × 15, RIR 4. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-10-31",
+            "weight": 190,
+            "unit": "lb",
+            "reps": 15,
+            "rir": 4,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w7d4e5",
@@ -253,10 +280,10 @@
           "increment": null,
           "reason": "2026-11-26: 90 x 20/20/20 at final 2 RIR; consolidate at 20 reps.",
           "lastSet": {
-            "date": "2026-11-26",
-            "weight": 90,
+            "date": "2026-12-01",
+            "weight": 110,
             "unit": "lb",
-            "reps": 20,
+            "reps": 15,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -280,10 +307,19 @@
         },
         {
           "exerciseId": "w7d4new4",
-          "weight": null,
-          "targetReps": 13,
+          "weight": 70,
+          "targetReps": 14,
           "increment": null,
-          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
+          "reason": "Comparable Workout Log: 2026-10-31, 70 lb × 14, RIR 1. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-10-31",
+            "weight": 70,
+            "unit": "lb",
+            "reps": 14,
+            "rir": 1,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         }
       ]
     },
@@ -329,7 +365,7 @@
           "increment": null,
           "reason": "Approved STRATUM starting target based on comparable historical performance.",
           "lastSet": {
-            "date": "2026-11-27",
+            "date": "2026-12-01",
             "weight": 145,
             "unit": "lb",
             "reps": 11,
@@ -383,45 +419,99 @@
       "exercises": [
         {
           "exerciseId": "w7d6new1",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 65,
+          "targetReps": 8,
           "increment": null,
-          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
+          "reason": "Comparable Workout Log: 2026-10-12, 65 lb × 8, RIR unrecorded. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-10-12",
+            "weight": 65,
+            "unit": "lb",
+            "reps": 8,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
         },
         {
           "exerciseId": "w7d6e11",
           "weight": 25,
           "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Original program target; awaiting processed workout history.",
+          "lastSet": {
+            "date": "2026-11-28",
+            "weight": 25,
+            "unit": "lb",
+            "reps": 17,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
         },
         {
           "exerciseId": "w7d6e4",
           "weight": 70,
           "targetReps": 8,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Original program target; awaiting processed workout history.",
+          "lastSet": {
+            "date": "2026-11-28",
+            "weight": 70,
+            "unit": "lb",
+            "reps": 10,
+            "rir": 3,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w7d6e7",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 25,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Comparable Workout Log: 2026-11-28, 25 lb × 12, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-11-28",
+            "weight": 25,
+            "unit": "lb",
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w7d6e8",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 30,
+          "targetReps": 13,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Comparable Workout Log: 2026-11-28, 30 lb × 13, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-11-28",
+            "weight": 30,
+            "unit": "lb",
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
         },
         {
           "exerciseId": "w7d6e10",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 80,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Comparable Workout Log: 2026-11-28, 80 lb × 15, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-11-28",
+            "weight": 80,
+            "unit": "lb",
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         }
       ]
     },
@@ -435,7 +525,16 @@
           "weight": 255,
           "targetReps": 4,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Original program target; awaiting processed workout history.",
+          "lastSet": {
+            "date": "2026-11-30",
+            "weight": 255,
+            "unit": "lb",
+            "reps": 4,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d1new1",
@@ -446,38 +545,83 @@
         },
         {
           "exerciseId": "w8d1e3",
-          "weight": null,
+          "weight": 200,
           "targetReps": 8,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Comparable Workout Log: 2026-11-30, 200 lb × 8, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-11-30",
+            "weight": 200,
+            "unit": "lb",
+            "reps": 8,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d1e4",
           "weight": 160,
           "targetReps": 8,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Original program target; awaiting processed workout history.",
+          "lastSet": {
+            "date": "2026-11-30",
+            "weight": 170,
+            "unit": "lb",
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d1e5",
-          "weight": null,
-          "targetReps": 12,
+          "weight": 20,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Comparable Workout Log: 2026-11-30, 20 lb × 14, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-11-30",
+            "weight": 20,
+            "unit": "lb",
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d1e6",
           "weight": 70,
           "targetReps": 8,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Original program target; awaiting processed workout history.",
+          "lastSet": {
+            "date": "2026-11-30",
+            "weight": 70,
+            "unit": "lb",
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d1e7",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 35,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history."
+          "reason": "Comparable Workout Log: 2026-11-30, 35 lb × 15, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "lastSet": {
+            "date": "2026-11-30",
+            "weight": 35,
+            "unit": "lb",
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         }
       ]
     },
@@ -498,28 +642,64 @@
           "weight": 165,
           "targetReps": 8,
           "increment": null,
-          "reason": "Approved ROM reset to 165 lb; establish controlled depth at 2 RIR."
+          "reason": "Approved ROM reset to 165 lb; establish controlled depth at 2 RIR.",
+          "lastSet": {
+            "date": "2026-12-01",
+            "weight": 225,
+            "unit": "lb",
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d2new2",
           "weight": 200,
           "targetReps": 9,
           "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance."
+          "reason": "Approved STRATUM starting target based on comparable historical performance.",
+          "lastSet": {
+            "date": "2026-11-27",
+            "weight": 200,
+            "unit": "lb",
+            "reps": 8,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d2e3",
           "weight": 145,
           "targetReps": 12,
           "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance."
+          "reason": "Approved STRATUM starting target based on comparable historical performance.",
+          "lastSet": {
+            "date": "2026-12-01",
+            "weight": 145,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         },
         {
           "exerciseId": "w8d2e4",
           "weight": 185,
           "targetReps": 14,
           "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance."
+          "reason": "Approved STRATUM starting target based on comparable historical performance.",
+          "lastSet": {
+            "date": "2026-12-01",
+            "weight": 185,
+            "unit": "lb",
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
         }
       ]
     }

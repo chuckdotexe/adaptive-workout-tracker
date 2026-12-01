@@ -14,7 +14,9 @@
     "rirMax": 3,
     "restSeconds": 180,
     "notes": "Target RPE 7.5; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 4
+    "sourceCsvRow": 4,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d1e2",
@@ -31,7 +33,9 @@
     "rirMax": 3,
     "restSeconds": 120,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 7.5; rest 120 sec. Controlled eccentric; full supported range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 5
+    "sourceCsvRow": 5,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w1d1e3",
@@ -48,7 +52,9 @@
     "rirMax": 3,
     "restSeconds": 120,
     "notes": "Target RPE 7.5; rest 120 sec. Low incline; maintain upper-chest tension. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 6
+    "sourceCsvRow": 6,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d1e4",
@@ -65,7 +71,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "Target RPE 7.5; rest 90 sec. Drive elbows down; control stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 7
+    "sourceCsvRow": 7,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d1e5",
@@ -82,7 +90,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Per arm; no body swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 8
+    "sourceCsvRow": 8,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d1e6",
@@ -99,7 +109,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Controlled lowering; elbow-friendly grip. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 9
+    "sourceCsvRow": 9,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d1e7",
@@ -116,7 +128,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Per arm; use pain-free depth. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 10
+    "sourceCsvRow": 10,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d1e8",
@@ -133,7 +147,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Progress load while maintaining controlled spinal flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 11
+    "sourceCsvRow": 11,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d2e1",
@@ -150,7 +166,9 @@
     "rirMax": 3,
     "restSeconds": 150,
     "notes": "Target RPE 7.5; rest 150 sec. Choose leg press or hip sled; consistent machine and depth for progression. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 13
+    "sourceCsvRow": 13,
+    "registryId": "leg-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d2e2",
@@ -167,7 +185,9 @@
     "rirMax": 3,
     "restSeconds": 150,
     "notes": "Target RPE 7.5; rest 150 sec. Neutral spine; 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 14
+    "sourceCsvRow": 14,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d2e3",
@@ -184,7 +204,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Full comfortable knee flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 15
+    "sourceCsvRow": 15,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d2e4",
@@ -201,7 +223,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Pause at stretched position. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 16
+    "sourceCsvRow": 16,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d2e5",
@@ -218,7 +242,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Smooth controlled reps. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 17
+    "sourceCsvRow": 17,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w1d2e6",
@@ -235,7 +261,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Rear delts; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 18
+    "sourceCsvRow": 18,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d3e1",
@@ -252,7 +280,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 20
+    "sourceCsvRow": 20,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w1d3e2",
@@ -269,7 +299,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 21
+    "sourceCsvRow": 21,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w1d3e3",
@@ -286,7 +318,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 22
+    "sourceCsvRow": 22,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d4e1",
@@ -303,7 +337,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "Target RPE 7.5; rest 90 sec. Controlled vertical pull; grip for comfort. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 24
+    "sourceCsvRow": 24,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d4e2",
@@ -320,7 +356,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 7.5; rest 90 sec. Upper-back emphasis; controlled scapular movement. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 25
+    "sourceCsvRow": 25,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w1d4e3",
@@ -337,7 +375,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Elbow toward hip; full comfortable stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 26
+    "sourceCsvRow": 26,
+    "registryId": "single-arm-cable-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d4e4",
@@ -354,7 +394,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Keep tension on lateral delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 27
+    "sourceCsvRow": 27,
+    "registryId": "cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d4e5",
@@ -371,7 +413,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Rear delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 28
+    "sourceCsvRow": 28,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d4e6",
@@ -388,7 +432,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 29
+    "sourceCsvRow": 29,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d4e7",
@@ -405,7 +451,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Controlled long-head stretch; pain-free range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 30
+    "sourceCsvRow": 30,
+    "registryId": "overhead-cable-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d5e1",
@@ -422,7 +470,9 @@
     "rirMax": 3,
     "restSeconds": 120,
     "notes": "Target RPE 7.5; rest 120 sec. Choose one machine and track consistently. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 32
+    "sourceCsvRow": 32,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d5e2",
@@ -439,7 +489,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Controlled squeeze and descent. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 33
+    "sourceCsvRow": 33,
+    "registryId": "leg-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d5e3",
@@ -456,7 +508,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Keep pelvis planted. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 34
+    "sourceCsvRow": 34,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d5e4",
@@ -473,7 +527,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "Target RPE 7.5; rest 90 sec. Hip hinge; no lumbar hyperextension; substitute comfortable hip thrust if back objects. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 35
+    "sourceCsvRow": 35,
+    "registryId": "45-degree-back-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d5e5",
@@ -490,7 +546,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 36
+    "sourceCsvRow": 36,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d5e6",
@@ -507,7 +565,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Leave 1-2 reps in reserve for Saturday pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 37
+    "sourceCsvRow": 37,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w1d5e7",
@@ -524,7 +584,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15-20 min; Moderate pace. Moderate conversational pace. Keep cardio easy.",
-    "sourceCsvRow": 38
+    "sourceCsvRow": 38,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w1d6e1",
@@ -541,7 +603,9 @@
     "rirMax": 3,
     "restSeconds": 150,
     "notes": "ORIGINAL EXERCISE: Incline Dumbbell Bench Press. Perform INCLINE DUMBBELL BENCH PRESS; load stated PER HAND, not barbell. Target RPE 7.5; rest 150 sec. Low-to-moderate incline; progress with clean form. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 40
+    "sourceCsvRow": 40,
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w1d6e2",
@@ -558,7 +622,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: Low-to-High Cable Chest Fly. IMPORTANT: Perform LOW-TO-HIGH cable fly (upward direction), NOT high-to-low. IronLedger library label is reversed only to match library. Target RPE 7.5; rest 75 sec. Bring hands upward/inward; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 41
+    "sourceCsvRow": 41,
+    "registryId": "low-to-high-cable-fly",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d6e4",
@@ -575,7 +641,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 7.5; rest 75 sec. Controlled full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 43
+    "sourceCsvRow": 43,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d6e5",
@@ -592,7 +660,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Per arm; pain-free elbow path. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 44
+    "sourceCsvRow": 44,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d6e6",
@@ -609,7 +679,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Controlled stretch; arm behind torso. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 45
+    "sourceCsvRow": 45,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d6e7",
@@ -626,7 +698,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Per arm; stable elbow position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 46
+    "sourceCsvRow": 46,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d6e8",
@@ -635,7 +709,7 @@
     "dayLabel": "Saturday - Upper C — Chest + Arms",
     "name": "Hammer Curl",
     "weight": null,
-    "weightText": "",
+    "weightText": "per hand",
     "sets": 2,
     "minReps": 10,
     "maxReps": 15,
@@ -643,7 +717,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Neutral grip; avoid torso swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 47
+    "sourceCsvRow": 47,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w1d6e9",
@@ -660,7 +736,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Non-rope variation; substitute single-handle cross-body if uncomfortable. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 48
+    "sourceCsvRow": 48,
+    "registryId": "cable-triceps-pushdown-bar",
+    "loadSemantics": "total"
   },
   {
     "id": "w1d6e10",
@@ -677,7 +755,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 49
+    "sourceCsvRow": 49,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d1e1",
@@ -694,7 +774,9 @@
     "rirMax": 3,
     "restSeconds": 180,
     "notes": "Target RPE 7.5; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 52
+    "sourceCsvRow": 52,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d1e2",
@@ -711,7 +793,9 @@
     "rirMax": 3,
     "restSeconds": 120,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 7.5; rest 120 sec. Controlled eccentric; full supported range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 53
+    "sourceCsvRow": 53,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w2d1e3",
@@ -728,7 +812,9 @@
     "rirMax": 3,
     "restSeconds": 120,
     "notes": "Target RPE 7.5; rest 120 sec. Low incline; maintain upper-chest tension. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 54
+    "sourceCsvRow": 54,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d1e4",
@@ -745,7 +831,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "Target RPE 7.5; rest 90 sec. Drive elbows down; control stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 55
+    "sourceCsvRow": 55,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d1e5",
@@ -762,7 +850,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Per arm; no body swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 56
+    "sourceCsvRow": 56,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d1e6",
@@ -779,7 +869,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Controlled lowering; elbow-friendly grip. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 57
+    "sourceCsvRow": 57,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d1e7",
@@ -796,7 +888,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Per arm; use pain-free depth. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 58
+    "sourceCsvRow": 58,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d1e8",
@@ -813,7 +907,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Progress load while maintaining controlled spinal flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 59
+    "sourceCsvRow": 59,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d2e1",
@@ -830,7 +926,9 @@
     "rirMax": 3,
     "restSeconds": 150,
     "notes": "Target RPE 7.5; rest 150 sec. Choose leg press or hip sled; consistent machine and depth for progression. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 61
+    "sourceCsvRow": 61,
+    "registryId": "leg-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d2e2",
@@ -847,7 +945,9 @@
     "rirMax": 3,
     "restSeconds": 150,
     "notes": "Target RPE 7.5; rest 150 sec. Neutral spine; 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 62
+    "sourceCsvRow": 62,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d2e3",
@@ -864,7 +964,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Full comfortable knee flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 63
+    "sourceCsvRow": 63,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d2e4",
@@ -881,7 +983,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Pause at stretched position. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 64
+    "sourceCsvRow": 64,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d2e5",
@@ -898,7 +1002,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Smooth controlled reps. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 65
+    "sourceCsvRow": 65,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w2d2e6",
@@ -915,7 +1021,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Rear delts; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 66
+    "sourceCsvRow": 66,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d3e1",
@@ -932,7 +1040,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 68
+    "sourceCsvRow": 68,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w2d3e2",
@@ -949,7 +1059,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 69
+    "sourceCsvRow": 69,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w2d3e3",
@@ -966,7 +1078,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 70
+    "sourceCsvRow": 70,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d4e1",
@@ -983,7 +1097,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "Target RPE 7.5; rest 90 sec. Controlled vertical pull; grip for comfort. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 72
+    "sourceCsvRow": 72,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d4e2",
@@ -1000,7 +1116,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 7.5; rest 90 sec. Upper-back emphasis; controlled scapular movement. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 73
+    "sourceCsvRow": 73,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w2d4e3",
@@ -1017,7 +1135,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Elbow toward hip; full comfortable stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 74
+    "sourceCsvRow": 74,
+    "registryId": "single-arm-cable-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d4e4",
@@ -1034,7 +1154,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Keep tension on lateral delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 75
+    "sourceCsvRow": 75,
+    "registryId": "cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d4e5",
@@ -1051,7 +1173,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Rear delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 76
+    "sourceCsvRow": 76,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d4e6",
@@ -1068,7 +1192,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 77
+    "sourceCsvRow": 77,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d4e7",
@@ -1085,7 +1211,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Controlled long-head stretch; pain-free range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 78
+    "sourceCsvRow": 78,
+    "registryId": "overhead-cable-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d5e1",
@@ -1102,7 +1230,9 @@
     "rirMax": 3,
     "restSeconds": 120,
     "notes": "Target RPE 7.5; rest 120 sec. Choose one machine and track consistently. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 80
+    "sourceCsvRow": 80,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d5e2",
@@ -1119,7 +1249,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Controlled squeeze and descent. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 81
+    "sourceCsvRow": 81,
+    "registryId": "leg-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d5e3",
@@ -1136,7 +1268,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Keep pelvis planted. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 82
+    "sourceCsvRow": 82,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d5e4",
@@ -1153,7 +1287,9 @@
     "rirMax": 3,
     "restSeconds": 90,
     "notes": "Target RPE 7.5; rest 90 sec. Hip hinge; no lumbar hyperextension; substitute comfortable hip thrust if back objects. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 83
+    "sourceCsvRow": 83,
+    "registryId": "45-degree-back-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d5e5",
@@ -1170,7 +1306,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 84
+    "sourceCsvRow": 84,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d5e6",
@@ -1187,7 +1325,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Leave 1-2 reps in reserve for Saturday pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 85
+    "sourceCsvRow": 85,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w2d5e7",
@@ -1204,7 +1344,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15-20 min; Moderate pace. Moderate conversational pace. Keep cardio easy.",
-    "sourceCsvRow": 86
+    "sourceCsvRow": 86,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w2d6e1",
@@ -1221,7 +1363,9 @@
     "rirMax": 3,
     "restSeconds": 150,
     "notes": "ORIGINAL EXERCISE: Incline Dumbbell Bench Press. Perform INCLINE DUMBBELL BENCH PRESS; load stated PER HAND, not barbell. Target RPE 7.5; rest 150 sec. Low-to-moderate incline; progress with clean form. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 88
+    "sourceCsvRow": 88,
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w2d6e2",
@@ -1238,7 +1382,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: Low-to-High Cable Chest Fly. IMPORTANT: Perform LOW-TO-HIGH cable fly (upward direction), NOT high-to-low. IronLedger library label is reversed only to match library. Target RPE 7.5; rest 75 sec. Bring hands upward/inward; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 89
+    "sourceCsvRow": 89,
+    "registryId": "low-to-high-cable-fly",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d6e4",
@@ -1255,7 +1401,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 7.5; rest 75 sec. Controlled full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 91
+    "sourceCsvRow": 91,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d6e5",
@@ -1272,7 +1420,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Per arm; pain-free elbow path. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 92
+    "sourceCsvRow": 92,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d6e6",
@@ -1289,7 +1439,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Controlled stretch; arm behind torso. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 93
+    "sourceCsvRow": 93,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d6e7",
@@ -1306,7 +1458,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Target RPE 7.5; rest 75 sec. Reps per side. Per arm; stable elbow position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 94
+    "sourceCsvRow": 94,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d6e8",
@@ -1315,7 +1469,7 @@
     "dayLabel": "Saturday - Upper C — Chest + Arms",
     "name": "Hammer Curl",
     "weight": null,
-    "weightText": "",
+    "weightText": "per hand",
     "sets": 2,
     "minReps": 10,
     "maxReps": 15,
@@ -1323,7 +1477,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Neutral grip; avoid torso swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 95
+    "sourceCsvRow": 95,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w2d6e9",
@@ -1340,7 +1496,9 @@
     "rirMax": 3,
     "restSeconds": 60,
     "notes": "Target RPE 7.5; rest 60 sec. Non-rope variation; substitute single-handle cross-body if uncomfortable. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 96
+    "sourceCsvRow": 96,
+    "registryId": "cable-triceps-pushdown-bar",
+    "loadSemantics": "total"
   },
   {
     "id": "w2d6e10",
@@ -1357,7 +1515,9 @@
     "rirMax": 3,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 97
+    "sourceCsvRow": 97,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d1e1",
@@ -1374,7 +1534,9 @@
     "rirMax": 2,
     "restSeconds": 180,
     "notes": "Target RPE 8.0; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 100
+    "sourceCsvRow": 100,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d1e2",
@@ -1391,7 +1553,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 8.0; rest 120 sec. Controlled eccentric; full supported range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 101
+    "sourceCsvRow": 101,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w3d1e3",
@@ -1408,7 +1572,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Low incline; maintain upper-chest tension. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 102
+    "sourceCsvRow": 102,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d1e4",
@@ -1425,7 +1591,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Drive elbows down; control stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 103
+    "sourceCsvRow": 103,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d1e5",
@@ -1442,7 +1610,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Per arm; no body swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 104
+    "sourceCsvRow": 104,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d1e6",
@@ -1459,7 +1629,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled lowering; elbow-friendly grip. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 105
+    "sourceCsvRow": 105,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d1e7",
@@ -1476,7 +1648,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; use pain-free depth. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 106
+    "sourceCsvRow": 106,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d1e8",
@@ -1493,7 +1667,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Progress load while maintaining controlled spinal flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 107
+    "sourceCsvRow": 107,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d2e1",
@@ -1510,7 +1686,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Choose leg press or hip sled; consistent machine and depth for progression. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 109
+    "sourceCsvRow": 109,
+    "registryId": "leg-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d2e2",
@@ -1527,7 +1705,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Neutral spine; 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 110
+    "sourceCsvRow": 110,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d2e3",
@@ -1544,7 +1724,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable knee flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 111
+    "sourceCsvRow": 111,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d2e4",
@@ -1561,7 +1743,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Pause at stretched position. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 112
+    "sourceCsvRow": 112,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d2e5",
@@ -1578,7 +1762,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Smooth controlled reps. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 113
+    "sourceCsvRow": 113,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w3d2e6",
@@ -1595,7 +1781,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 114
+    "sourceCsvRow": 114,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d3e1",
@@ -1612,7 +1800,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 116
+    "sourceCsvRow": 116,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w3d3e2",
@@ -1629,7 +1819,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 117
+    "sourceCsvRow": 117,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w3d3e3",
@@ -1646,7 +1838,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 118
+    "sourceCsvRow": 118,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d4e1",
@@ -1663,7 +1857,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Controlled vertical pull; grip for comfort. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 120
+    "sourceCsvRow": 120,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d4e2",
@@ -1680,7 +1876,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 8.0; rest 90 sec. Upper-back emphasis; controlled scapular movement. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 121
+    "sourceCsvRow": 121,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w3d4e3",
@@ -1697,7 +1895,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Elbow toward hip; full comfortable stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 122
+    "sourceCsvRow": 122,
+    "registryId": "single-arm-cable-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d4e4",
@@ -1714,7 +1914,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Keep tension on lateral delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 123
+    "sourceCsvRow": 123,
+    "registryId": "cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d4e5",
@@ -1731,7 +1933,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 124
+    "sourceCsvRow": 124,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d4e6",
@@ -1748,7 +1952,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 125
+    "sourceCsvRow": 125,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d4e7",
@@ -1765,7 +1971,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled long-head stretch; pain-free range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 126
+    "sourceCsvRow": 126,
+    "registryId": "overhead-cable-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d5e1",
@@ -1782,7 +1990,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Choose one machine and track consistently. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 128
+    "sourceCsvRow": 128,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d5e2",
@@ -1799,7 +2009,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled squeeze and descent. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 129
+    "sourceCsvRow": 129,
+    "registryId": "leg-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d5e3",
@@ -1816,7 +2028,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Keep pelvis planted. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 130
+    "sourceCsvRow": 130,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d5e4",
@@ -1833,7 +2047,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Hip hinge; no lumbar hyperextension; substitute comfortable hip thrust if back objects. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 131
+    "sourceCsvRow": 131,
+    "registryId": "45-degree-back-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d5e5",
@@ -1850,7 +2066,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 132
+    "sourceCsvRow": 132,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d5e6",
@@ -1867,7 +2085,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Leave 1-2 reps in reserve for Saturday pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 133
+    "sourceCsvRow": 133,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w3d5e7",
@@ -1884,7 +2104,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15-20 min; Moderate pace. Moderate conversational pace. Keep cardio easy.",
-    "sourceCsvRow": 134
+    "sourceCsvRow": 134,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w3d6e1",
@@ -1901,7 +2123,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "ORIGINAL EXERCISE: Incline Dumbbell Bench Press. Perform INCLINE DUMBBELL BENCH PRESS; load stated PER HAND, not barbell. Target RPE 8.0; rest 150 sec. Low-to-moderate incline; progress with clean form. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 136
+    "sourceCsvRow": 136,
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w3d6e2",
@@ -1918,7 +2142,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: Low-to-High Cable Chest Fly. IMPORTANT: Perform LOW-TO-HIGH cable fly (upward direction), NOT high-to-low. IronLedger library label is reversed only to match library. Target RPE 8.0; rest 75 sec. Bring hands upward/inward; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 137
+    "sourceCsvRow": 137,
+    "registryId": "low-to-high-cable-fly",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d6e4",
@@ -1935,7 +2161,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 8.0; rest 75 sec. Controlled full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 139
+    "sourceCsvRow": 139,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d6e5",
@@ -1952,7 +2180,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; pain-free elbow path. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 140
+    "sourceCsvRow": 140,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d6e7",
@@ -1969,7 +2199,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Per arm; stable elbow position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 141
+    "sourceCsvRow": 141,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d6e8",
@@ -1978,7 +2210,7 @@
     "dayLabel": "Saturday - Upper C — Chest + Arms + Delts",
     "name": "Hammer Curl",
     "weight": null,
-    "weightText": "",
+    "weightText": "per hand",
     "sets": 3,
     "minReps": 10,
     "maxReps": 15,
@@ -1986,7 +2218,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Neutral grip; avoid torso swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 142
+    "sourceCsvRow": 142,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w3d6e10",
@@ -2003,7 +2237,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 143
+    "sourceCsvRow": 143,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w3d6e11",
@@ -2020,7 +2256,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Smooth controlled reps, avoid shrugging and body swing. Keep 2 reps in reserve after chest pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 144
+    "sourceCsvRow": 144,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w4d1e1",
@@ -2037,7 +2275,9 @@
     "rirMax": 2,
     "restSeconds": 180,
     "notes": "Target RPE 8.0; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 147
+    "sourceCsvRow": 147,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d1e2",
@@ -2054,7 +2294,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 8.0; rest 120 sec. Controlled eccentric; full supported range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 148
+    "sourceCsvRow": 148,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w4d1e3",
@@ -2071,7 +2313,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Low incline; maintain upper-chest tension. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 149
+    "sourceCsvRow": 149,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d1e4",
@@ -2088,7 +2332,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Drive elbows down; control stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 150
+    "sourceCsvRow": 150,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d1e5",
@@ -2105,7 +2351,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Per arm; no body swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 151
+    "sourceCsvRow": 151,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d1e6",
@@ -2122,7 +2370,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled lowering; elbow-friendly grip. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 152
+    "sourceCsvRow": 152,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d1e7",
@@ -2139,7 +2389,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; use pain-free depth. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 153
+    "sourceCsvRow": 153,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d2e1",
@@ -2156,7 +2408,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Choose leg press or hip sled; consistent machine and depth for progression. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 155
+    "sourceCsvRow": 155,
+    "registryId": "leg-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d2e2",
@@ -2173,7 +2427,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Neutral spine; 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 156
+    "sourceCsvRow": 156,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d2e3",
@@ -2190,7 +2446,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable knee flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 157
+    "sourceCsvRow": 157,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d2e4",
@@ -2207,7 +2465,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Pause at stretched position. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 158
+    "sourceCsvRow": 158,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d2e6",
@@ -2224,7 +2484,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 159
+    "sourceCsvRow": 159,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d3e1",
@@ -2241,7 +2503,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 161
+    "sourceCsvRow": 161,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w4d3e2",
@@ -2258,7 +2522,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 162
+    "sourceCsvRow": 162,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w4d3e3",
@@ -2275,7 +2541,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 163
+    "sourceCsvRow": 163,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d4e1",
@@ -2292,7 +2560,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Controlled vertical pull; grip for comfort. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 165
+    "sourceCsvRow": 165,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d4e2",
@@ -2309,7 +2579,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 8.0; rest 90 sec. Upper-back emphasis; controlled scapular movement. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 166
+    "sourceCsvRow": 166,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w4d4e3",
@@ -2326,7 +2598,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Elbow toward hip; full comfortable stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 167
+    "sourceCsvRow": 167,
+    "registryId": "single-arm-cable-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d4e4",
@@ -2343,7 +2617,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Keep tension on lateral delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 168
+    "sourceCsvRow": 168,
+    "registryId": "cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d4e5",
@@ -2360,7 +2636,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 169
+    "sourceCsvRow": 169,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d4e6",
@@ -2377,7 +2655,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 170
+    "sourceCsvRow": 170,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d4e7",
@@ -2394,7 +2674,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled long-head stretch; pain-free range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 171
+    "sourceCsvRow": 171,
+    "registryId": "overhead-cable-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d5e1",
@@ -2411,7 +2693,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Choose one machine and track consistently. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 173
+    "sourceCsvRow": 173,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d5e2",
@@ -2428,7 +2712,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled squeeze and descent. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 174
+    "sourceCsvRow": 174,
+    "registryId": "leg-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d5e3",
@@ -2445,7 +2731,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Keep pelvis planted. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 175
+    "sourceCsvRow": 175,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d5e4",
@@ -2462,7 +2750,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Hip hinge; no lumbar hyperextension; substitute comfortable hip thrust if back objects. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 176
+    "sourceCsvRow": 176,
+    "registryId": "45-degree-back-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d5e5",
@@ -2479,7 +2769,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 177
+    "sourceCsvRow": 177,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d5e7",
@@ -2496,7 +2788,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15-20 min; Moderate pace. Moderate conversational pace. Keep cardio easy.",
-    "sourceCsvRow": 178
+    "sourceCsvRow": 178,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w4d6e1",
@@ -2513,7 +2807,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "ORIGINAL EXERCISE: Incline Dumbbell Bench Press. Perform INCLINE DUMBBELL BENCH PRESS; load stated PER HAND, not barbell. Target RPE 8.0; rest 150 sec. Low-to-moderate incline; progress with clean form. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 180
+    "sourceCsvRow": 180,
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w4d6e2",
@@ -2530,7 +2826,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: Low-to-High Cable Chest Fly. IMPORTANT: Perform LOW-TO-HIGH cable fly (upward direction), NOT high-to-low. IronLedger library label is reversed only to match library. Target RPE 8.0; rest 75 sec. Bring hands upward/inward; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 181
+    "sourceCsvRow": 181,
+    "registryId": "low-to-high-cable-fly",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d6e4",
@@ -2547,7 +2845,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 8.0; rest 75 sec. Controlled full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 183
+    "sourceCsvRow": 183,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d6e5",
@@ -2564,7 +2864,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; pain-free elbow path. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 184
+    "sourceCsvRow": 184,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d6e7",
@@ -2581,7 +2883,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Per arm; stable elbow position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 185
+    "sourceCsvRow": 185,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d6e8",
@@ -2590,7 +2894,7 @@
     "dayLabel": "Saturday - Upper C — Chest + Arms + Delts",
     "name": "Hammer Curl",
     "weight": null,
-    "weightText": "",
+    "weightText": "per hand",
     "sets": 3,
     "minReps": 10,
     "maxReps": 15,
@@ -2598,7 +2902,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Neutral grip; avoid torso swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 186
+    "sourceCsvRow": 186,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w4d6e10",
@@ -2615,7 +2921,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 187
+    "sourceCsvRow": 187,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w4d6e11",
@@ -2632,7 +2940,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Smooth controlled reps, avoid shrugging and body swing. Keep 2 reps in reserve after chest pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 188
+    "sourceCsvRow": 188,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w5d1e1",
@@ -2649,7 +2959,9 @@
     "rirMax": 4,
     "restSeconds": 180,
     "notes": "Target RPE 6.5; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 191
+    "sourceCsvRow": 191,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d1e2",
@@ -2666,7 +2978,9 @@
     "rirMax": 4,
     "restSeconds": 120,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 6.5; rest 120 sec. Controlled eccentric; full supported range. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 192
+    "sourceCsvRow": 192,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w5d1e3",
@@ -2683,7 +2997,9 @@
     "rirMax": 4,
     "restSeconds": 120,
     "notes": "Target RPE 6.5; rest 120 sec. Low incline; maintain upper-chest tension. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 193
+    "sourceCsvRow": 193,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d1e4",
@@ -2700,7 +3016,9 @@
     "rirMax": 4,
     "restSeconds": 90,
     "notes": "Target RPE 6.5; rest 90 sec. Drive elbows down; control stretch. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 194
+    "sourceCsvRow": 194,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d1e5",
@@ -2717,7 +3035,9 @@
     "rirMax": 4,
     "restSeconds": 60,
     "notes": "Target RPE 6.5; rest 60 sec. Per arm; no body swing. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 195
+    "sourceCsvRow": 195,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d1e6",
@@ -2734,7 +3054,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Controlled lowering; elbow-friendly grip. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 196
+    "sourceCsvRow": 196,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d1e7",
@@ -2751,7 +3073,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Per arm; use pain-free depth. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 197
+    "sourceCsvRow": 197,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d2e1",
@@ -2768,7 +3092,9 @@
     "rirMax": 4,
     "restSeconds": 150,
     "notes": "Target RPE 6.5; rest 150 sec. Choose leg press or hip sled; consistent machine and depth for progression. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 199
+    "sourceCsvRow": 199,
+    "registryId": "leg-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d2e2",
@@ -2785,7 +3111,9 @@
     "rirMax": 4,
     "restSeconds": 150,
     "notes": "Target RPE 6.5; rest 150 sec. Neutral spine; 1-3 reps in reserve. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 200
+    "sourceCsvRow": 200,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d2e3",
@@ -2802,7 +3130,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Full comfortable knee flexion. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 201
+    "sourceCsvRow": 201,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d2e4",
@@ -2819,7 +3149,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Pause at stretched position. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 202
+    "sourceCsvRow": 202,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d2e6",
@@ -2836,7 +3168,9 @@
     "rirMax": 4,
     "restSeconds": 60,
     "notes": "Target RPE 6.5; rest 60 sec. Rear delts; avoid shrugging. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 203
+    "sourceCsvRow": 203,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d3e1",
@@ -2853,7 +3187,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 205
+    "sourceCsvRow": 205,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w5d3e2",
@@ -2870,7 +3206,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 206
+    "sourceCsvRow": 206,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w5d3e3",
@@ -2887,7 +3225,9 @@
     "rirMax": 4,
     "restSeconds": 60,
     "notes": "Target RPE 6.5; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 207
+    "sourceCsvRow": 207,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d4e1",
@@ -2904,7 +3244,9 @@
     "rirMax": 4,
     "restSeconds": 90,
     "notes": "Target RPE 6.5; rest 90 sec. Controlled vertical pull; grip for comfort. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 209
+    "sourceCsvRow": 209,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d4e2",
@@ -2921,7 +3263,9 @@
     "rirMax": 4,
     "restSeconds": 90,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 6.5; rest 90 sec. Upper-back emphasis; controlled scapular movement. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 210
+    "sourceCsvRow": 210,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w5d4e3",
@@ -2938,7 +3282,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Reps per side. Elbow toward hip; full comfortable stretch. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 211
+    "sourceCsvRow": 211,
+    "registryId": "single-arm-cable-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d4e4",
@@ -2955,7 +3301,9 @@
     "rirMax": 4,
     "restSeconds": 60,
     "notes": "Target RPE 6.5; rest 60 sec. Keep tension on lateral delts. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 212
+    "sourceCsvRow": 212,
+    "registryId": "cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d4e5",
@@ -2972,7 +3320,9 @@
     "rirMax": 4,
     "restSeconds": 60,
     "notes": "Target RPE 6.5; rest 60 sec. Rear delts. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 213
+    "sourceCsvRow": 213,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d4e6",
@@ -2989,7 +3339,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 214
+    "sourceCsvRow": 214,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d4e7",
@@ -3006,7 +3358,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Controlled long-head stretch; pain-free range. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 215
+    "sourceCsvRow": 215,
+    "registryId": "overhead-cable-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d5e1",
@@ -3023,7 +3377,9 @@
     "rirMax": 4,
     "restSeconds": 120,
     "notes": "Target RPE 6.5; rest 120 sec. Choose one machine and track consistently. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 217
+    "sourceCsvRow": 217,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d5e2",
@@ -3040,7 +3396,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Controlled squeeze and descent. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 218
+    "sourceCsvRow": 218,
+    "registryId": "leg-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d5e3",
@@ -3057,7 +3415,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Keep pelvis planted. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 219
+    "sourceCsvRow": 219,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d5e4",
@@ -3074,7 +3434,9 @@
     "rirMax": 4,
     "restSeconds": 90,
     "notes": "Target RPE 6.5; rest 90 sec. Hip hinge; no lumbar hyperextension; substitute comfortable hip thrust if back objects. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 220
+    "sourceCsvRow": 220,
+    "registryId": "45-degree-back-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d5e5",
@@ -3091,7 +3453,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Full comfortable range. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 221
+    "sourceCsvRow": 221,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d5e7",
@@ -3108,7 +3472,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15-20 min; Moderate pace. Moderate conversational pace. Keep cardio easy.",
-    "sourceCsvRow": 222
+    "sourceCsvRow": 222,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w5d6e1",
@@ -3125,7 +3491,9 @@
     "rirMax": 4,
     "restSeconds": 150,
     "notes": "ORIGINAL EXERCISE: Incline Dumbbell Bench Press. Perform INCLINE DUMBBELL BENCH PRESS; load stated PER HAND, not barbell. Target RPE 6.5; rest 150 sec. Low-to-moderate incline; progress with clean form. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 224
+    "sourceCsvRow": 224,
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w5d6e2",
@@ -3142,7 +3510,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: Low-to-High Cable Chest Fly. IMPORTANT: Perform LOW-TO-HIGH cable fly (upward direction), NOT high-to-low. IronLedger library label is reversed only to match library. Target RPE 6.5; rest 75 sec. Bring hands upward/inward; avoid shrugging. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 225
+    "sourceCsvRow": 225,
+    "registryId": "low-to-high-cable-fly",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d6e4",
@@ -3159,7 +3529,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 6.5; rest 75 sec. Controlled full comfortable range. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 227
+    "sourceCsvRow": 227,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d6e5",
@@ -3176,7 +3548,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Per arm; pain-free elbow path. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 228
+    "sourceCsvRow": 228,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d6e7",
@@ -3193,7 +3567,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Target RPE 6.5; rest 75 sec. Reps per side. Per arm; stable elbow position. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 229
+    "sourceCsvRow": 229,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d6e8",
@@ -3202,7 +3578,7 @@
     "dayLabel": "Saturday - Upper C — Chest + Arms + Delts",
     "name": "Hammer Curl",
     "weight": null,
-    "weightText": "",
+    "weightText": "per hand",
     "sets": 1,
     "minReps": 10,
     "maxReps": 15,
@@ -3210,7 +3586,9 @@
     "rirMax": 4,
     "restSeconds": 60,
     "notes": "Target RPE 6.5; rest 60 sec. Neutral grip; avoid torso swing. Deload: about half sets; 3-4 reps in reserve. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 230
+    "sourceCsvRow": 230,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w5d6e10",
@@ -3227,7 +3605,9 @@
     "rirMax": 4,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 231
+    "sourceCsvRow": 231,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w5d6e11",
@@ -3244,7 +3624,9 @@
     "rirMax": 4,
     "restSeconds": 60,
     "notes": "Target RPE 6.5; rest 60 sec. Smooth controlled reps; avoid shrugging and body swing. Deload: about half sets; 3-4 reps in reserve.",
-    "sourceCsvRow": 232
+    "sourceCsvRow": 232,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w6d1e1",
@@ -3261,7 +3643,9 @@
     "rirMax": 2,
     "restSeconds": 180,
     "notes": "Target RPE 8.0; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 235
+    "sourceCsvRow": 235,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d1e2",
@@ -3278,7 +3662,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 8.0; rest 120 sec. Controlled eccentric; full supported range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 236
+    "sourceCsvRow": 236,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w6d1e3",
@@ -3295,7 +3681,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Low incline; maintain upper-chest tension. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 237
+    "sourceCsvRow": 237,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d1e4",
@@ -3312,7 +3700,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Drive elbows down; control stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 238
+    "sourceCsvRow": 238,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d1e5",
@@ -3329,7 +3719,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Per arm; no body swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 239
+    "sourceCsvRow": 239,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d1e6",
@@ -3346,7 +3738,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled lowering; elbow-friendly grip. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 240
+    "sourceCsvRow": 240,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d1e7",
@@ -3363,7 +3757,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; use pain-free depth. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 241
+    "sourceCsvRow": 241,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d2e1",
@@ -3380,7 +3776,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Consistent machine and depth. Double progression: increase reps within range, then load; target 2 RIR.",
-    "sourceCsvRow": 261
+    "sourceCsvRow": 261,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d2e2",
@@ -3397,7 +3795,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Rear foot elevated; weight per dumbbell; reps per leg; rest after both legs. Double progression: increase reps within range, then load; target 2 RIR.",
-    "sourceCsvRow": 244
+    "sourceCsvRow": 244,
+    "registryId": "db-bulgarian-split-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d2e3",
@@ -3414,7 +3814,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable knee flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 245
+    "sourceCsvRow": 245,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d2e5",
@@ -3431,7 +3833,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled squeeze and descent. Double progression: increase reps within range, then load; target 2 RIR.",
-    "sourceCsvRow": 262
+    "sourceCsvRow": 262,
+    "registryId": "leg-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d2e4",
@@ -3448,7 +3852,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Pause at stretched position. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 246
+    "sourceCsvRow": 246,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d2e6",
@@ -3465,7 +3871,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Bilateral cross-body; weight per cable. Double progression: increase reps within range, then load; target 2 RIR.",
-    "sourceCsvRow": 247
+    "sourceCsvRow": 247,
+    "registryId": "dual-cable-rear-delt-fly",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d3e2",
@@ -3482,7 +3890,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 250
+    "sourceCsvRow": 250,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w6d3e3",
@@ -3499,7 +3909,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 251
+    "sourceCsvRow": 251,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d3e1",
@@ -3516,7 +3928,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout after core work. Cardio target: 30 min; 2.7 mph; 11% incline; conversational pace as tolerated.",
-    "sourceCsvRow": 249
+    "sourceCsvRow": 249,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w6d4e2",
@@ -3533,7 +3947,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Medium-width neutral grip; upper and mid-back emphasis. Controlled horizontal pull. Target 2 RIR; rest 90 sec. Double progression within rep range.",
-    "sourceCsvRow": 254
+    "sourceCsvRow": 254,
+    "registryId": "seated-cable-row",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d4e1",
@@ -3550,7 +3966,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Controlled vertical pull; grip for comfort. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 253
+    "sourceCsvRow": 253,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d4e4",
@@ -3567,7 +3985,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Keep tension on lateral delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 256
+    "sourceCsvRow": 256,
+    "registryId": "cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d4e3",
@@ -3584,7 +4004,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Elbow toward hip; full comfortable stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 255
+    "sourceCsvRow": 255,
+    "registryId": "single-arm-cable-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d4e5",
@@ -3601,7 +4023,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 257
+    "sourceCsvRow": 257,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d4e7",
@@ -3618,7 +4042,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled long-head stretch; pain-free range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 259
+    "sourceCsvRow": 259,
+    "registryId": "overhead-cable-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d4e6",
@@ -3635,7 +4061,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 258
+    "sourceCsvRow": 258,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d5e2",
@@ -3652,7 +4080,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Choose leg press or hip sled; consistent machine and depth for progression. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 243
+    "sourceCsvRow": 243,
+    "registryId": "leg-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d5e1",
@@ -3669,7 +4099,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Neutral spine; 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 244
+    "sourceCsvRow": 244,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d5e4",
@@ -3686,7 +4118,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Machine hip thrust; controlled hip extension without lumbar hyperextension. Target 2 RIR; rest 90 sec. Double progression within rep range.",
-    "sourceCsvRow": 264
+    "sourceCsvRow": 264,
+    "registryId": "hip-thrust-machine",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d5e3",
@@ -3703,7 +4137,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Keep pelvis planted. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 263
+    "sourceCsvRow": 263,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d5e5",
@@ -3720,7 +4156,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 265
+    "sourceCsvRow": 265,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d5e7",
@@ -3737,7 +4175,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15–20 min at 2.7 mph and 11–12% incline; conversational pace.",
-    "sourceCsvRow": 266
+    "sourceCsvRow": 266,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w6d6e1",
@@ -3754,7 +4194,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "ORIGINAL EXERCISE: Incline Dumbbell Bench Press. Perform INCLINE DUMBBELL BENCH PRESS; load stated PER HAND, not barbell. Target RPE 8.0; rest 150 sec. Low-to-moderate incline; progress with clean form. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 268
+    "sourceCsvRow": 268,
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w6d6e2",
@@ -3771,7 +4213,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: Low-to-High Cable Chest Fly. IMPORTANT: Perform LOW-TO-HIGH cable fly (upward direction), NOT high-to-low. IronLedger library label is reversed only to match library. Target RPE 8.0; rest 75 sec. Bring hands upward/inward; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 269
+    "sourceCsvRow": 269,
+    "registryId": "low-to-high-cable-fly",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d6e11",
@@ -3788,7 +4232,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Smooth controlled reps, avoid shrugging and body swing. Keep 2 reps in reserve after chest pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 276
+    "sourceCsvRow": 276,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w6d6e4",
@@ -3805,7 +4251,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 8.0; rest 75 sec. Controlled full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 271
+    "sourceCsvRow": 271,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d6e5",
@@ -3822,7 +4270,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; pain-free elbow path. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 272
+    "sourceCsvRow": 272,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d6e8",
@@ -3831,7 +4281,7 @@
     "dayLabel": "Saturday - Upper C — Chest + Arms + Delts",
     "name": "Hammer Curl",
     "weight": 30,
-    "weightText": "30 lb",
+    "weightText": "30 lb per hand",
     "sets": 3,
     "minReps": 10,
     "maxReps": 15,
@@ -3839,7 +4289,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Neutral grip; avoid torso swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 274
+    "sourceCsvRow": 274,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w6d6e7",
@@ -3856,7 +4308,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Per arm; stable elbow position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 273
+    "sourceCsvRow": 273,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w6d6e10",
@@ -3873,7 +4327,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 275
+    "sourceCsvRow": 275,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d1e1",
@@ -3890,7 +4346,9 @@
     "rirMax": 2,
     "restSeconds": 180,
     "notes": "Target RPE 8.0; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 279
+    "sourceCsvRow": 279,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d1e2",
@@ -3907,7 +4365,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine weight. Target RPE 8.0; rest 120 sec. Controlled eccentric; full supported range. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 280
+    "sourceCsvRow": 280,
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w7d1e3",
@@ -3924,7 +4384,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Low incline; maintain upper-chest tension. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 281
+    "sourceCsvRow": 281,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d1e4",
@@ -3941,7 +4403,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Drive elbows down; control stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 282
+    "sourceCsvRow": 282,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d1e5",
@@ -3958,7 +4422,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Per arm; no body swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 283
+    "sourceCsvRow": 283,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d1e6",
@@ -3975,7 +4441,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled lowering; elbow-friendly grip. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 284
+    "sourceCsvRow": 284,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d1e7",
@@ -3992,7 +4460,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; use pain-free depth. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 285
+    "sourceCsvRow": 285,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d2e1",
@@ -4009,7 +4479,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Choose leg press or hip sled; consistent machine and depth for progression. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 287
+    "sourceCsvRow": 287,
+    "registryId": "leg-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d2e2",
@@ -4026,7 +4498,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "Target RPE 8.0; rest 150 sec. Neutral spine; 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 288
+    "sourceCsvRow": 288,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d2e3",
@@ -4043,7 +4517,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable knee flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 289
+    "sourceCsvRow": 289,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d2e4",
@@ -4060,7 +4536,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Pause at stretched position. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 290
+    "sourceCsvRow": 290,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d2e6",
@@ -4077,7 +4555,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts; avoid shrugging. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 291
+    "sourceCsvRow": 291,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d3e1",
@@ -4094,7 +4574,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 293
+    "sourceCsvRow": 293,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w7d3e2",
@@ -4111,7 +4593,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 294
+    "sourceCsvRow": 294,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w7d3e3",
@@ -4119,8 +4603,8 @@
     "day": 3,
     "dayLabel": "Wednesday - Cardio + Core",
     "name": "Cable Woodchop",
-    "weight": null,
-    "weightText": "",
+    "weight": 50,
+    "weightText": "50 lb",
     "sets": 2,
     "minReps": 12,
     "maxReps": 15,
@@ -4128,7 +4612,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 295
+    "sourceCsvRow": 295,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d4e1",
@@ -4136,8 +4622,8 @@
     "day": 4,
     "dayLabel": "Thursday - Upper B — Back and Chest",
     "name": "Medium-Grip Pronated Lat Pulldown",
-    "weight": null,
-    "weightText": "",
+    "weight": 150,
+    "weightText": "150 lb",
     "sets": 3,
     "minReps": 8,
     "maxReps": 12,
@@ -4145,7 +4631,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Controlled vertical pull; grip for comfort. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 297
+    "sourceCsvRow": 297,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d4new1",
@@ -4159,10 +4647,12 @@
     "maxReps": 12,
     "restSeconds": 150,
     "weight": 85,
-    "weightText": "85 lb",
+    "weightText": "85 lb per hand",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Load per hand. Double progression; stop at 2 RIR."
+    "notes": "Load per hand. Double progression; stop at 2 RIR.",
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w7d4new2",
@@ -4175,11 +4665,13 @@
     "minReps": 8,
     "maxReps": 12,
     "restSeconds": 120,
-    "weight": null,
-    "weightText": "",
+    "weight": 205,
+    "weightText": "205 lb",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Medium pronated grip; moderately flared elbows; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Medium pronated grip; moderately flared elbows; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "seated-cable-row",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d4new3",
@@ -4192,11 +4684,13 @@
     "minReps": 10,
     "maxReps": 15,
     "restSeconds": 75,
-    "weight": null,
-    "weightText": "",
+    "weight": 190,
+    "weightText": "190 lb",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "machine-chest-fly-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d4e5",
@@ -4204,8 +4698,8 @@
     "day": 4,
     "dayLabel": "Thursday - Upper B — Back and Chest",
     "name": "Reverse Pec Deck",
-    "weight": null,
-    "weightText": "",
+    "weight": 90,
+    "weightText": "90 lb",
     "sets": 3,
     "minReps": 12,
     "maxReps": 20,
@@ -4213,7 +4707,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 301
+    "sourceCsvRow": 301,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d4e6",
@@ -4230,7 +4726,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 302
+    "sourceCsvRow": 302,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d4new4",
@@ -4243,11 +4741,13 @@
     "minReps": 10,
     "maxReps": 15,
     "restSeconds": 75,
-    "weight": null,
-    "weightText": "",
+    "weight": 70,
+    "weightText": "70 lb",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Pronated straight or EZ bar; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Pronated straight or EZ bar; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "cable-triceps-pushdown-bar",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d5new1",
@@ -4264,7 +4764,9 @@
     "weightText": "",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Establish baseline at 2 RIR. Double progression; stop at 2 RIR."
+    "notes": "Establish baseline at 2 RIR. Double progression; stop at 2 RIR.",
+    "registryId": "glute-builder-dual-45-bent-knee",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d5e1",
@@ -4281,7 +4783,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Choose one machine and track consistently. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 305
+    "sourceCsvRow": 305,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d5new2",
@@ -4295,10 +4799,12 @@
     "maxReps": 15,
     "restSeconds": 75,
     "weight": null,
-    "weightText": "",
+    "weightText": "per leg",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Per leg; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Per leg; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "single-leg-extension",
+    "loadSemantics": "per leg"
   },
   {
     "id": "w7d5e3",
@@ -4315,7 +4821,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Keep pelvis planted. Double progression: increase reps within range, then load; stay 1-3 reps from failure. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 307
+    "sourceCsvRow": 307,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d5e5",
@@ -4332,7 +4840,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 309
+    "sourceCsvRow": 309,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d5e7",
@@ -4349,7 +4859,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15-20 min; Moderate pace. Moderate conversational pace. Keep cardio easy.",
-    "sourceCsvRow": 310
+    "sourceCsvRow": 310,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w7d6new1",
@@ -4362,11 +4874,13 @@
     "minReps": 8,
     "maxReps": 12,
     "restSeconds": 150,
-    "weight": null,
-    "weightText": "",
+    "weight": 65,
+    "weightText": "65 lb per hand",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Per hand; supported bench 80–85 degrees; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Per hand; supported bench 80–85 degrees; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "seated-db-shoulder-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w7d6e11",
@@ -4383,7 +4897,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Smooth controlled reps, avoid shrugging and body swing. Keep 2 reps in reserve after chest pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 320
+    "sourceCsvRow": 320,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w7d6e4",
@@ -4400,7 +4916,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 8.0; rest 75 sec. Controlled full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 315
+    "sourceCsvRow": 315,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d6e7",
@@ -4408,8 +4926,8 @@
     "day": 6,
     "dayLabel": "Saturday - Upper C — Shoulders and Arms",
     "name": "Cross-Body Cable Triceps Extension",
-    "weight": null,
-    "weightText": "",
+    "weight": 25,
+    "weightText": "25 lb",
     "sets": 3,
     "minReps": 10,
     "maxReps": 15,
@@ -4417,7 +4935,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Per arm; stable elbow position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 317
+    "sourceCsvRow": 317,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w7d6e8",
@@ -4425,8 +4945,8 @@
     "day": 6,
     "dayLabel": "Saturday - Upper C — Shoulders and Arms",
     "name": "Hammer Curl",
-    "weight": null,
-    "weightText": "",
+    "weight": 30,
+    "weightText": "30 lb per hand",
     "sets": 2,
     "minReps": 10,
     "maxReps": 15,
@@ -4434,7 +4954,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Neutral grip; avoid torso swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 318
+    "sourceCsvRow": 318,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w7d6e10",
@@ -4442,8 +4964,8 @@
     "day": 6,
     "dayLabel": "Saturday - Upper C — Shoulders and Arms",
     "name": "Cable Crunch",
-    "weight": null,
-    "weightText": "",
+    "weight": 80,
+    "weightText": "80 lb",
     "sets": 2,
     "minReps": 10,
     "maxReps": 15,
@@ -4451,7 +4973,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 319
+    "sourceCsvRow": 319,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d1e1",
@@ -4468,7 +4992,9 @@
     "rirMax": 2,
     "restSeconds": 180,
     "notes": "Target RPE 8.0; rest 180 sec. Heavy compound; leave 1-3 reps in reserve. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 323
+    "sourceCsvRow": 323,
+    "registryId": "bench-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d1new1",
@@ -4485,7 +5011,9 @@
     "weightText": "",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Neutral grip; tucked elbows; establish load at 2 RIR. Double progression; stop at 2 RIR."
+    "notes": "Neutral grip; tucked elbows; establish load at 2 RIR. Double progression; stop at 2 RIR.",
+    "registryId": "chest-supported-t-bar-row",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d1e3",
@@ -4493,8 +5021,8 @@
     "day": 1,
     "dayLabel": "Monday - Upper A — Chest",
     "name": "Low-Incline Machine Chest Press",
-    "weight": null,
-    "weightText": "",
+    "weight": 200,
+    "weightText": "200 lb",
     "sets": 3,
     "minReps": 8,
     "maxReps": 12,
@@ -4502,7 +5030,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Low incline; maintain upper-chest tension. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 325
+    "sourceCsvRow": 325,
+    "registryId": "low-incline-machine-chest-press",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d1e4",
@@ -4519,7 +5049,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Drive elbows down; control stretch. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 326
+    "sourceCsvRow": 326,
+    "registryId": "neutral-grip-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d1e5",
@@ -4527,8 +5059,8 @@
     "day": 1,
     "dayLabel": "Monday - Upper A — Chest",
     "name": "Single-Arm Cable Lateral Raise",
-    "weight": null,
-    "weightText": "",
+    "weight": 20,
+    "weightText": "20 lb",
     "sets": 3,
     "minReps": 12,
     "maxReps": 20,
@@ -4536,7 +5068,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Per arm; no body swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 327
+    "sourceCsvRow": 327,
+    "registryId": "single-arm-cable-lateral-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d1e6",
@@ -4553,7 +5087,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Controlled lowering; elbow-friendly grip. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 328
+    "sourceCsvRow": 328,
+    "registryId": "ez-bar-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d1e7",
@@ -4561,8 +5097,8 @@
     "day": 1,
     "dayLabel": "Monday - Upper A — Chest",
     "name": "Single-Arm Overhead Cable Triceps Extension",
-    "weight": null,
-    "weightText": "",
+    "weight": 35,
+    "weightText": "35 lb",
     "sets": 2,
     "minReps": 10,
     "maxReps": 15,
@@ -4570,7 +5106,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Per arm; use pain-free depth. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 329
+    "sourceCsvRow": 329,
+    "registryId": "single-arm-overhead-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d2new1",
@@ -4587,7 +5125,9 @@
     "weightText": "",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Establish load at 2 RIR; do not equate to leg press. Double progression; stop at 2 RIR."
+    "notes": "Establish load at 2 RIR; do not equate to leg press. Double progression; stop at 2 RIR.",
+    "registryId": "plate-loaded-hip-sled",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d2e2",
@@ -4604,7 +5144,9 @@
     "rirMax": 2,
     "restSeconds": 150,
     "notes": "3-second eccentric; deepest controlled hip flexion with neutral spine; progress only after 3x10 at consistent ROM and 2 RIR. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 332
+    "sourceCsvRow": 332,
+    "registryId": "romanian-deadlift",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d2new2",
@@ -4621,7 +5163,9 @@
     "weightText": "200 lb",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Controlled hip extension. Double progression; stop at 2 RIR."
+    "notes": "Controlled hip extension. Double progression; stop at 2 RIR.",
+    "registryId": "hip-thrust-machine",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d2e3",
@@ -4629,8 +5173,8 @@
     "day": 2,
     "dayLabel": "Tuesday - Lower A — Quad Emphasis",
     "name": "Seated Leg Curl",
-    "weight": null,
-    "weightText": "",
+    "weight": 145,
+    "weightText": "145 lb",
     "sets": 2,
     "minReps": 10,
     "maxReps": 12,
@@ -4638,7 +5182,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable knee flexion. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 333
+    "sourceCsvRow": 333,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d2e4",
@@ -4655,7 +5201,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Pause at stretched position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 334
+    "sourceCsvRow": 334,
+    "registryId": "seated-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d3e1",
@@ -4672,7 +5220,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 30 min; Moderate pace. Conversational pace; incline and speed as tolerated. Keep cardio easy.",
-    "sourceCsvRow": 337
+    "sourceCsvRow": 337,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w8d3e2",
@@ -4689,7 +5239,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Forearms supported on captain's chair pads, back stable. Raise straight legs under control, then actively posteriorly tilt pelvis to curl tailbone upward; avoid swinging or a shoulder hang. Descend slowly. Stop at 2 RIR in the abdominal movement; if chair support prevents pelvic curl, use floor straight-leg reverse crunch. No prior comparable load; progress strict reps before difficulty.",
-    "sourceCsvRow": 338
+    "sourceCsvRow": 338,
+    "registryId": "captain-s-chair-straight-leg-raise-hip-curl",
+    "loadSemantics": "bodyweight"
   },
   {
     "id": "w8d3e3",
@@ -4706,7 +5258,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Reps per side. Two sets per side; use controlled trunk rotation. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 339
+    "sourceCsvRow": 339,
+    "registryId": "cable-woodchop",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d4e1",
@@ -4723,7 +5277,9 @@
     "rirMax": 2,
     "restSeconds": 90,
     "notes": "Target RPE 8.0; rest 90 sec. Controlled vertical pull; grip for comfort. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 341
+    "sourceCsvRow": 341,
+    "registryId": "medium-grip-pronated-lat-pulldown",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d4new1",
@@ -4737,10 +5293,12 @@
     "maxReps": 12,
     "restSeconds": 150,
     "weight": 85,
-    "weightText": "85 lb",
+    "weightText": "85 lb per hand",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Load per hand. Double progression; stop at 2 RIR."
+    "notes": "Load per hand. Double progression; stop at 2 RIR.",
+    "registryId": "dumbbell-incline-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w8d4new2",
@@ -4757,7 +5315,9 @@
     "weightText": "",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Medium pronated grip; moderately flared elbows; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Medium pronated grip; moderately flared elbows; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "seated-cable-row",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d4new3",
@@ -4774,7 +5334,9 @@
     "weightText": "",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "machine-chest-fly-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d4e5",
@@ -4791,7 +5353,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Rear delts. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 345
+    "sourceCsvRow": 345,
+    "registryId": "reverse-pec-deck",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d4e6",
@@ -4808,7 +5372,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Arm slightly behind torso; steady upper arm. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 346
+    "sourceCsvRow": 346,
+    "registryId": "bayesian-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d4new4",
@@ -4825,7 +5391,9 @@
     "weightText": "",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Pronated straight or EZ bar; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Pronated straight or EZ bar; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "cable-triceps-pushdown-bar",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d5new1",
@@ -4842,7 +5410,9 @@
     "weightText": "",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Establish baseline at 2 RIR. Double progression; stop at 2 RIR."
+    "notes": "Establish baseline at 2 RIR. Double progression; stop at 2 RIR.",
+    "registryId": "glute-builder-dual-45-bent-knee",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d5e1",
@@ -4859,7 +5429,9 @@
     "rirMax": 2,
     "restSeconds": 120,
     "notes": "Target RPE 8.0; rest 120 sec. Choose one machine and track consistently. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 349
+    "sourceCsvRow": 349,
+    "registryId": "hack-squat",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d5new2",
@@ -4873,10 +5445,12 @@
     "maxReps": 15,
     "restSeconds": 75,
     "weight": null,
-    "weightText": "",
+    "weightText": "per leg",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Per leg; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Per leg; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "single-leg-extension",
+    "loadSemantics": "per leg"
   },
   {
     "id": "w8d5e3",
@@ -4893,7 +5467,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Keep pelvis planted. Double progression: increase reps within range, then load; stay 1-3 reps from failure. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 351
+    "sourceCsvRow": 351,
+    "registryId": "seated-leg-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d5e5",
@@ -4910,7 +5486,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 353
+    "sourceCsvRow": 353,
+    "registryId": "standing-calf-raise",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d5e7",
@@ -4927,7 +5505,9 @@
     "rirMax": null,
     "restSeconds": null,
     "notes": "CARDIO ONLY: One timed cardio bout (not a resistance set). Cardio target: 15-20 min; Moderate pace. Moderate conversational pace. Keep cardio easy.",
-    "sourceCsvRow": 354
+    "sourceCsvRow": 354,
+    "registryId": "incline-treadmill-walk",
+    "loadSemantics": "cardio"
   },
   {
     "id": "w8d6new1",
@@ -4941,10 +5521,12 @@
     "maxReps": 12,
     "restSeconds": 150,
     "weight": null,
-    "weightText": "",
+    "weightText": "per hand",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Per hand; supported bench 80–85 degrees; establish baseline. Double progression; stop at 2 RIR."
+    "notes": "Per hand; supported bench 80–85 degrees; establish baseline. Double progression; stop at 2 RIR.",
+    "registryId": "seated-db-shoulder-press",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w8d6e11",
@@ -4961,7 +5543,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Smooth controlled reps, avoid shrugging and body swing. Keep 2 reps in reserve after chest pressing. Double progression: increase reps within range, then load; stay 1-3 reps from failure.",
-    "sourceCsvRow": 364
+    "sourceCsvRow": 364,
+    "registryId": "db-lateral-raise",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w8d6e4",
@@ -4978,7 +5562,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "ORIGINAL EXERCISE: EZ-Bar Preacher Curl. Perform EZ-BAR PREACHER CURL using preacher bench, NOT a standing EZ bar curl. Target RPE 8.0; rest 75 sec. Controlled full comfortable range. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 359
+    "sourceCsvRow": 359,
+    "registryId": "preacher-curl",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d6e7",
@@ -4995,7 +5581,9 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Target RPE 8.0; rest 75 sec. Reps per side. Per arm; stable elbow position. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights.",
-    "sourceCsvRow": 361
+    "sourceCsvRow": 361,
+    "registryId": "cross-body-cable-triceps-extension",
+    "loadSemantics": "total"
   },
   {
     "id": "w8d6e8",
@@ -5004,7 +5592,7 @@
     "dayLabel": "Saturday - Upper C — Shoulders and Arms",
     "name": "Hammer Curl",
     "weight": null,
-    "weightText": "",
+    "weightText": "per hand",
     "sets": 2,
     "minReps": 10,
     "maxReps": 15,
@@ -5012,7 +5600,9 @@
     "rirMax": 2,
     "restSeconds": 60,
     "notes": "Target RPE 8.0; rest 60 sec. Neutral grip; avoid torso swing. Double progression: increase reps within range, then load; stay 1-3 reps from failure. If blank, obtain load from most recent comparable logged set; do not infer machine-equivalent weights. Double progression; stop at 2 RIR.",
-    "sourceCsvRow": 362
+    "sourceCsvRow": 362,
+    "registryId": "hammer-curl",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w8d6e10",
@@ -5029,6 +5619,8 @@
     "rirMax": 2,
     "restSeconds": 75,
     "notes": "Kneel at high cable with rope held near temples; curl rib cage toward pelvis through spinal flexion, keep hips relatively still, avoid simply hinging at hips. Controlled return and 2 RIR. Use the most recent comparable Cable Crunch sets to select a starting load; adjust for equipment and form.",
-    "sourceCsvRow": 363
+    "sourceCsvRow": 363,
+    "registryId": "cable-crunch",
+    "loadSemantics": "total"
   }
 ]
