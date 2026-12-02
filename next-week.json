@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "stratum-abs-first-2026-12-02",
-  "updatedAt": "2026-12-01T21:14:35.656Z",
+  "revision": "ack-60e7744c-663a-4bde-9e6d-c57663868e29",
+  "updatedAt": "2026-12-02T20:38:56.455Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -142,59 +142,12 @@
     {
       "id": "0f25c2a1-d231-4246-9e58-cc0d855ba0cb",
       "digest": "0e48756836bf140b65bc49dce0f56753bcaa1d1411e5554b8a07a50a8fab3cc7"
+    },
+    {
+      "id": "af82ed50-7de9-428b-959d-f7402efdb9b6"
     }
   ],
   "workouts": [
-    {
-      "week": 7,
-      "day": 3,
-      "dayLabel": "Wednesday - Cardio + Core",
-      "exercises": [
-        {
-          "exerciseId": "w7d3new1",
-          "weight": null,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "New machine exercise; no comparable machine load established. Select resistance for 10 controlled reps at 2 RIR."
-        },
-        {
-          "exerciseId": "w7d3e3",
-          "weight": 50,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "Nov 25: 50 lb x 13/13 at RIR 2 after Nov 10 45 x 15/15 at RIR 2. Build to 14 per side at 50 lb, stop at RIR 2; 13 acceptable. Ignore week 5 deload.",
-          "lastSet": {
-            "date": "2026-11-25",
-            "weight": 50,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d3e1",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "Nov 25: 30 min at 2.6 mph/11%; Nov 27: 20 min at 2.7 mph/12%; Dec 1: 10 min at 3 mph/10%. Retain 30 min at 2.7 mph/11% only if conversational; reduce speed to 2.6 if needed. Shorter faster bouts do not establish 30-minute tolerance.",
-          "lastSet": {
-            "date": "2026-12-01",
-            "weight": null,
-            "unit": "",
-            "reps": 0,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "kind": "cardio",
-            "durationMinutes": 10,
-            "speedMph": 3.0000000000000004,
-            "inclinePercent": 10
-          }
-        }
-      ]
-    },
     {
       "week": 7,
       "day": 4,
@@ -702,14 +655,42 @@
           }
         }
       ]
+    },
+    {
+      "week": 8,
+      "day": 3,
+      "dayLabel": "Wednesday - Cardio + Core",
+      "exercises": [
+        {
+          "exerciseId": "w8d3new1",
+          "weight": null,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d3e3",
+          "weight": null,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d3e1",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1507:V1522",
-    "verifiedAt": "2026-12-01T14:24:55.022Z",
+    "range": "'Workout Log'!A1523:V1528",
+    "verifiedAt": "2026-12-02T20:38:56.455Z",
     "sessionIds": [
-      "0f25c2a1-d231-4246-9e58-cc0d855ba0cb"
+      "af82ed50-7de9-428b-959d-f7402efdb9b6"
     ]
   }
 }
