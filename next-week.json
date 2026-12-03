@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-60e7744c-663a-4bde-9e6d-c57663868e29",
-  "updatedAt": "2026-12-02T20:38:56.455Z",
+  "revision": "ack-a70cd887-6c02-4adb-9ebb-b7270b624025",
+  "updatedAt": "2026-12-03T13:14:07.808Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -145,128 +145,12 @@
     },
     {
       "id": "af82ed50-7de9-428b-959d-f7402efdb9b6"
+    },
+    {
+      "id": "a13dd42f-2dea-4ebc-af34-3ba38aa29ed7"
     }
   ],
   "workouts": [
-    {
-      "week": 7,
-      "day": 4,
-      "dayLabel": "Thursday - Upper B — Back and Chest",
-      "exercises": [
-        {
-          "exerciseId": "w7d4e1",
-          "weight": 150,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "2026-11-26: 150 x 11/11/11 at final 2 RIR; consolidate at 11 reps.",
-          "lastSet": {
-            "date": "2026-11-26",
-            "weight": 150,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d4new1",
-          "weight": 85,
-          "targetReps": 8,
-          "increment": null,
-          "reason": "Original program target; awaiting processed workout history.",
-          "lastSet": {
-            "date": "2026-11-28",
-            "weight": 85,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 1,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w7d4new2",
-          "weight": 205,
-          "targetReps": 8,
-          "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-26, 205 lb × 8, RIR 2. Start at recorded load; adjust to 2 RIR.",
-          "lastSet": {
-            "date": "2026-11-26",
-            "weight": 205,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d4new3",
-          "weight": 190,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Comparable Workout Log: 2026-10-31, 190 lb × 15, RIR 4. Start at recorded load; adjust to 2 RIR.",
-          "lastSet": {
-            "date": "2026-10-31",
-            "weight": 190,
-            "unit": "lb",
-            "reps": 15,
-            "rir": 4,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d4e5",
-          "weight": 90,
-          "targetReps": 20,
-          "increment": null,
-          "reason": "2026-11-26: 90 x 20/20/20 at final 2 RIR; consolidate at 20 reps.",
-          "lastSet": {
-            "date": "2026-12-01",
-            "weight": 110,
-            "unit": "lb",
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d4e6",
-          "weight": 90,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "2026-11-26: 90 x 13/13/12 at final 2 RIR; consolidate at 12 reps.",
-          "lastSet": {
-            "date": "2026-11-26",
-            "weight": 90,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d4new4",
-          "weight": 70,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "Comparable Workout Log: 2026-10-31, 70 lb × 14, RIR 1. Start at recorded load; adjust to 2 RIR.",
-          "lastSet": {
-            "date": "2026-10-31",
-            "weight": 70,
-            "unit": "lb",
-            "reps": 14,
-            "rir": 1,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 7,
       "day": 5,
@@ -683,14 +567,70 @@
           "reason": "Original program target; awaiting weekly review."
         }
       ]
+    },
+    {
+      "week": 8,
+      "day": 4,
+      "dayLabel": "Thursday - Upper B — Back and Chest",
+      "exercises": [
+        {
+          "exerciseId": "w8d4e1",
+          "weight": null,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d4new1",
+          "weight": 85,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d4new2",
+          "weight": null,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d4new3",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d4e5",
+          "weight": null,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d4e6",
+          "weight": 90,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d4new4",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1523:V1528",
-    "verifiedAt": "2026-12-02T20:38:56.455Z",
+    "range": "'Workout Log'!A1529:V1548",
+    "verifiedAt": "2026-12-03T13:14:07.808Z",
     "sessionIds": [
-      "af82ed50-7de9-428b-959d-f7402efdb9b6"
+      "a13dd42f-2dea-4ebc-af34-3ba38aa29ed7"
     ]
   }
 }
