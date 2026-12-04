@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-a70cd887-6c02-4adb-9ebb-b7270b624025",
-  "updatedAt": "2026-12-03T13:14:07.808Z",
+  "revision": "ack-40755b48-cd4e-4a05-bede-502cffcb0d84",
+  "updatedAt": "2026-12-04T12:35:57.511Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -148,98 +148,12 @@
     },
     {
       "id": "a13dd42f-2dea-4ebc-af34-3ba38aa29ed7"
+    },
+    {
+      "id": "9ee03bf2-1b62-43cb-a6d2-c385ad020a2c"
     }
   ],
   "workouts": [
-    {
-      "week": 7,
-      "day": 5,
-      "dayLabel": "Friday - Lower B — Glute Emphasis",
-      "exercises": [
-        {
-          "exerciseId": "w7d5new1",
-          "weight": null,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
-        },
-        {
-          "exerciseId": "w7d5e1",
-          "weight": 200,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance.",
-          "lastSet": {
-            "date": "2026-11-24",
-            "weight": 200,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d5new2",
-          "weight": null,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
-        },
-        {
-          "exerciseId": "w7d5e3",
-          "weight": 145,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance.",
-          "lastSet": {
-            "date": "2026-12-01",
-            "weight": 145,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d5e5",
-          "weight": 320,
-          "targetReps": 16,
-          "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance.",
-          "lastSet": {
-            "date": "2026-11-27",
-            "weight": 320,
-            "unit": "lb",
-            "reps": 20,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d5e7",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "Nov 27: 20 min at 2.7 mph, 12% incline; repeat if conversational effort.",
-          "lastSet": {
-            "date": "2026-11-27",
-            "weight": null,
-            "unit": "",
-            "reps": 0,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "kind": "cardio",
-            "durationMinutes": 20,
-            "speedMph": 2.7,
-            "inclinePercent": 12
-          }
-        }
-      ]
-    },
     {
       "week": 7,
       "day": 6,
@@ -623,14 +537,63 @@
           "reason": "Original program target; awaiting weekly review."
         }
       ]
+    },
+    {
+      "week": 8,
+      "day": 5,
+      "dayLabel": "Friday - Lower B — Glute Emphasis",
+      "exercises": [
+        {
+          "exerciseId": "w8d5new1",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d5e1",
+          "weight": 200,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d5new2",
+          "weight": null,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d5e3",
+          "weight": 145,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d5e5",
+          "weight": 320,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d5e7",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1529:V1548",
-    "verifiedAt": "2026-12-03T13:14:07.808Z",
+    "range": "'Workout Log'!A1549:V1560",
+    "verifiedAt": "2026-12-04T12:35:57.511Z",
     "sessionIds": [
-      "a13dd42f-2dea-4ebc-af34-3ba38aa29ed7"
+      "9ee03bf2-1b62-43cb-a6d2-c385ad020a2c"
     ]
   }
 }
