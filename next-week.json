@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-40755b48-cd4e-4a05-bede-502cffcb0d84",
-  "updatedAt": "2026-12-04T12:35:57.511Z",
+  "revision": "ack-964c94a8-2309-459c-9c54-f0b83d81205f",
+  "updatedAt": "2026-12-05T17:04:01.504Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -151,112 +151,12 @@
     },
     {
       "id": "9ee03bf2-1b62-43cb-a6d2-c385ad020a2c"
+    },
+    {
+      "id": "c2869032-46ec-49be-a0f3-9dc1e930dfe7"
     }
   ],
   "workouts": [
-    {
-      "week": 7,
-      "day": 6,
-      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
-      "exercises": [
-        {
-          "exerciseId": "w7d6new1",
-          "weight": 65,
-          "targetReps": 8,
-          "increment": null,
-          "reason": "Comparable Workout Log: 2026-10-12, 65 lb × 8, RIR unrecorded. Start at recorded load; adjust to 2 RIR.",
-          "lastSet": {
-            "date": "2026-10-12",
-            "weight": 65,
-            "unit": "lb",
-            "reps": 8,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w7d6e11",
-          "weight": 25,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Original program target; awaiting processed workout history.",
-          "lastSet": {
-            "date": "2026-11-28",
-            "weight": 25,
-            "unit": "lb",
-            "reps": 17,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w7d6e4",
-          "weight": 70,
-          "targetReps": 8,
-          "increment": null,
-          "reason": "Original program target; awaiting processed workout history.",
-          "lastSet": {
-            "date": "2026-11-28",
-            "weight": 70,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 3,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d6e7",
-          "weight": 25,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-28, 25 lb × 12, RIR 2. Start at recorded load; adjust to 2 RIR.",
-          "lastSet": {
-            "date": "2026-11-28",
-            "weight": 25,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w7d6e8",
-          "weight": 30,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-28, 30 lb × 13, RIR 2. Start at recorded load; adjust to 2 RIR.",
-          "lastSet": {
-            "date": "2026-11-28",
-            "weight": 30,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w7d6e10",
-          "weight": 80,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-28, 80 lb × 15, RIR 2. Start at recorded load; adjust to 2 RIR. Three sets; retain 80 lb and target 15 reps at 2 RIR; adjust if needed.",
-          "lastSet": {
-            "date": "2026-11-28",
-            "weight": 80,
-            "unit": "lb",
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 8,
       "day": 1,
@@ -586,14 +486,63 @@
           "reason": "Original program target; awaiting weekly review."
         }
       ]
+    },
+    {
+      "week": 8,
+      "day": 6,
+      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
+      "exercises": [
+        {
+          "exerciseId": "w8d6new1",
+          "weight": null,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d6e11",
+          "weight": 25,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d6e4",
+          "weight": 70,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d6e7",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d6e8",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        },
+        {
+          "exerciseId": "w8d6e10",
+          "weight": null,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting weekly review."
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1549:V1560",
-    "verifiedAt": "2026-12-04T12:35:57.511Z",
+    "range": "'Workout Log'!A1561:V1578",
+    "verifiedAt": "2026-12-05T17:04:01.504Z",
     "sessionIds": [
-      "9ee03bf2-1b62-43cb-a6d2-c385ad020a2c"
+      "c2869032-46ec-49be-a0f3-9dc1e930dfe7"
     ]
   }
 }
