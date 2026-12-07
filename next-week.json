@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-964c94a8-2309-459c-9c54-f0b83d81205f",
-  "updatedAt": "2026-12-05T17:04:01.504Z",
+  "revision": "weekly-stratum-w8-2026-12-07",
+  "updatedAt": "2026-12-07T12:27:00.000Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -165,9 +165,9 @@
         {
           "exerciseId": "w8d1e1",
           "weight": 255,
-          "targetReps": 4,
+          "targetReps": 5,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history.",
+          "reason": "11/30 255 × 6/6/5/4 at 2 RIR; 11/23 6/6/6/5. Hold load; aim for 5 per set while stopping at 2 RIR.",
           "lastSet": {
             "date": "2026-11-30",
             "weight": 255,
@@ -181,9 +181,9 @@
         {
           "exerciseId": "w8d1new1",
           "weight": 70,
-          "targetReps": 8,
+          "targetReps": 9,
           "increment": null,
-          "reason": "Confirmed same chest-supported T-bar machine: 70 lb total × 8 at 2 RIR on 2026-11-30; retain load and build reps.",
+          "reason": "11/30 confirmed same T-bar machine: 4 × 8 at 70, 2 RIR. Build toward 9, then 10.",
           "lastSet": {
             "date": "2026-11-30",
             "weight": 70,
@@ -197,9 +197,9 @@
         {
           "exerciseId": "w8d1e3",
           "weight": 200,
-          "targetReps": 8,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-30, 200 lb × 8, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "reason": "11/23 and 11/30: 200 × 10/10/8 at 2 RIR. Hold load; aim for 10 on all sets, accept 8–9 at 2 RIR.",
           "lastSet": {
             "date": "2026-11-30",
             "weight": 200,
@@ -212,10 +212,10 @@
         },
         {
           "exerciseId": "w8d1e4",
-          "weight": 160,
-          "targetReps": 8,
+          "weight": 170,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history.",
+          "reason": "11/30 170 × 10/10/9 at 2 RIR, improving on 11/23 10/10/8. Adopt demonstrated 170; build reps.",
           "lastSet": {
             "date": "2026-11-30",
             "weight": 170,
@@ -229,9 +229,9 @@
         {
           "exerciseId": "w8d1e5",
           "weight": 20,
-          "targetReps": 14,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-30, 20 lb × 14, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "reason": "11/30 20 × 14/14/14 at 2 RIR; build one rep per set if available.",
           "lastSet": {
             "date": "2026-11-30",
             "weight": 20,
@@ -245,9 +245,9 @@
         {
           "exerciseId": "w8d1e6",
           "weight": 70,
-          "targetReps": 8,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting processed workout history.",
+          "reason": "11/30 70 × 12/12 at 2 RIR, up from 11/23 11/11. Try smallest available increase if 8–10 reps at 2 RIR is realistic; 80 × 8 reached 0 RIR on 10/26, so retain 70 if no smaller increment.",
           "lastSet": {
             "date": "2026-11-30",
             "weight": 70,
@@ -263,7 +263,7 @@
           "weight": 35,
           "targetReps": 15,
           "increment": null,
-          "reason": "Comparable Workout Log: 2026-11-30, 35 lb × 15, RIR 2. Start at recorded load; adjust to 2 RIR.",
+          "reason": "11/30 35 × 15/15 at 3/2 RIR. Rep ceiling reached; trial smallest available increase for 10–12 at 2 RIR, otherwise retain 35.",
           "lastSet": {
             "date": "2026-11-30",
             "weight": 35,
@@ -286,14 +286,14 @@
           "weight": null,
           "targetReps": 10,
           "increment": null,
-          "reason": "New STRATUM movement; establish comparable load at 2 RIR."
+          "reason": "No comparable plate-loaded hip sled history found; leg press is not equivalent. Establish controlled baseline for 8–12 at 2 RIR."
         },
         {
           "exerciseId": "w8d2e2",
           "weight": 165,
           "targetReps": 8,
           "increment": null,
-          "reason": "Approved ROM reset to 165 lb; establish controlled depth at 2 RIR.",
+          "reason": "Preserve approved ROM reset: 12/1 225 × 9/9/9 at 2 RIR does not establish new depth/tempo baseline. Start 165 with 3-second eccentric; progress only after 3 × 10 at consistent ROM and 2 RIR.",
           "lastSet": {
             "date": "2026-12-01",
             "weight": 225,
@@ -309,7 +309,7 @@
           "weight": 200,
           "targetReps": 9,
           "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance.",
+          "reason": "11/27 machine hip thrust 200 × 8/8/8 at 2 RIR; retain approved 200 and build to 9.",
           "lastSet": {
             "date": "2026-11-27",
             "weight": 200,
@@ -325,12 +325,12 @@
           "weight": 145,
           "targetReps": 12,
           "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance.",
+          "reason": "12/1 145 × 11/11; 12/4 12/12, both at 2 RIR. Aim 12 on Tuesday; if both sets at 2 RIR again, trial smallest available increment for 10 reps.",
           "lastSet": {
-            "date": "2026-12-01",
+            "date": "2026-12-04",
             "weight": 145,
             "unit": "lb",
-            "reps": 11,
+            "reps": 12,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -339,9 +339,9 @@
         {
           "exerciseId": "w8d2e4",
           "weight": 185,
-          "targetReps": 14,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Approved STRATUM starting target based on comparable historical performance.",
+          "reason": "12/1 185 × 13/13/14 at 3/3/2 RIR. With two prescribed sets aim for 15 at 2 RIR before increasing.",
           "lastSet": {
             "date": "2026-12-01",
             "weight": 185,
@@ -361,24 +361,54 @@
       "exercises": [
         {
           "exerciseId": "w8d3new1",
-          "weight": null,
-          "targetReps": 8,
+          "weight": 180,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/2 ramp 120 × 12 @6 RIR, 170 × 12 @3, 180 × 12 @2. Adopt demonstrated 180 for 10–12 across three sets; fall back to 170 if needed.",
+          "lastSet": {
+            "date": "2026-12-02",
+            "weight": 180,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d3e3",
-          "weight": null,
-          "targetReps": 12,
+          "weight": 50,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/2 50 × 15/15 at 2 RIR, up from 13/13. At ceiling; trial smallest available increment for 12 reps at 2 RIR, otherwise retain 50.",
+          "lastSet": {
+            "date": "2026-12-02",
+            "weight": 50,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d3e1",
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/2 completed 30 min at 2.7 mph, 10.5% incline. Repeat 30 minutes at conversational effort; reduce speed/incline as needed.",
+          "lastSet": {
+            "date": "2026-12-02",
+            "weight": null,
+            "reps": null,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "cardio",
+            "kind": "cardio",
+            "durationMinutes": 30,
+            "speedMph": 2.7,
+            "inclinePercent": 10.5
+          }
         }
       ]
     },
@@ -389,52 +419,115 @@
       "exercises": [
         {
           "exerciseId": "w8d4e1",
-          "weight": null,
-          "targetReps": 8,
+          "weight": 150,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/3 150 × 11/11/12 at 3/3/2 RIR, up from 11/11/11. Aim 12 across sets before increasing.",
+          "lastSet": {
+            "date": "2026-12-03",
+            "weight": 150,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d4new1",
           "weight": 85,
-          "targetReps": 8,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/3 85 per hand × 10/10/9/9 at 2 RIR; better than 11/28 final 8 @1. Retain 85 and build toward 10 across sets.",
+          "lastSet": {
+            "date": "2026-12-03",
+            "weight": 85,
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d4new2",
-          "weight": null,
-          "targetReps": 8,
+          "weight": 205,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/3 seated cable row 205 × 9/9/9 at 2 RIR. Establish 205 baseline and build to 10; no machine equivalence assumed.",
+          "lastSet": {
+            "date": "2026-12-03",
+            "weight": 205,
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d4new3",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 200,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/3 pec deck 185 × 15 and 200 × 13, both 2 RIR. Adopt 200 for 12–13; fall back to 185 if needed.",
+          "lastSet": {
+            "date": "2026-12-03",
+            "weight": 200,
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d4e5",
-          "weight": null,
-          "targetReps": 12,
+          "weight": 100,
+          "targetReps": 18,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/3 reverse pec deck 90 × 20/20 at 2/3 RIR, then 100 × 20 at 2 RIR. Adopt 100 for 18–20 across sets; prior 110 × 13/15/15 on 12/1 supports headroom but avoid overshooting.",
+          "lastSet": {
+            "date": "2026-12-03",
+            "weight": 100,
+            "reps": 20,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d4e6",
           "weight": 90,
-          "targetReps": 10,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/3 90 machine setting × 14/14 at 2 RIR, up from 13/13/12. Aim 15 before increasing; retain confirmed load convention.",
+          "lastSet": {
+            "date": "2026-12-03",
+            "weight": 90,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d4new4",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 70,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/3 bar pushdown 70 × 14/13 at 2 RIR. Build toward 14–15 before increasing.",
+          "lastSet": {
+            "date": "2026-12-03",
+            "weight": 70,
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         }
       ]
     },
@@ -445,45 +538,102 @@
       "exercises": [
         {
           "exerciseId": "w8d5new1",
-          "weight": null,
+          "weight": 90,
           "targetReps": 10,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/4 glute builder ramp 45 × 10 @5, then 90 × 10/10 @2. Adopt demonstrated 90 for three controlled sets; reduce if 2 RIR cannot be maintained.",
+          "lastSet": {
+            "date": "2026-12-04",
+            "weight": 90,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d5e1",
           "weight": 200,
-          "targetReps": 10,
+          "targetReps": 11,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/4 hack squat 200 × 10/10 at 2 RIR; 11/24 four sets of 10 at 2 RIR. Hold 200 and aim for 11 if available.",
+          "lastSet": {
+            "date": "2026-12-04",
+            "weight": 200,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d5new2",
-          "weight": null,
-          "targetReps": 12,
+          "weight": 80,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/4 single-leg extension 80 per leg × 14/14 at 3/2 RIR. Adopt 80 and aim for 15 at 2 RIR.",
+          "lastSet": {
+            "date": "2026-12-04",
+            "weight": 80,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per leg",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d5e3",
           "weight": 145,
-          "targetReps": 10,
+          "targetReps": 13,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/4 145 × 12/12 at 2 RIR, up from 11/11 on 12/1. Build to 13 within Friday's 10–15 range.",
+          "lastSet": {
+            "date": "2026-12-04",
+            "weight": 145,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d5e5",
           "weight": 320,
-          "targetReps": 12,
+          "targetReps": 17,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/4 320 × 16/16 at 2 RIR; build to 17 with full comfortable ROM.",
+          "lastSet": {
+            "date": "2026-12-04",
+            "weight": 320,
+            "reps": 16,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d5e7",
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/4 completed 10 min at 2.7 mph, 12% incline. Build toward prescribed 15–20 minutes at moderate conversational effort, reducing incline/speed if necessary.",
+          "lastSet": {
+            "date": "2026-12-04",
+            "weight": null,
+            "reps": null,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "cardio",
+            "kind": "cardio",
+            "durationMinutes": 10,
+            "speedMph": 2.7,
+            "inclinePercent": 12
+          }
         }
       ]
     },
@@ -494,45 +644,99 @@
       "exercises": [
         {
           "exerciseId": "w8d6new1",
-          "weight": null,
-          "targetReps": 8,
+          "weight": 65,
+          "targetReps": 9,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/5 seated DB shoulder press 65 per hand × 8/8/8 at 2 RIR. Adopt 65 and aim for 9 if available.",
+          "lastSet": {
+            "date": "2026-12-05",
+            "weight": 65,
+            "reps": 8,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d6e11",
-          "weight": 25,
+          "weight": 35,
           "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/5 actual Weight column 35 × 12/12/12 at 2 RIR; notes still list original 25 lb per hand prescription. Treat actual column as recorded load; confirm 35 per hand and strict form, otherwise return to 25 and build reps.",
+          "lastSet": {
+            "date": "2026-12-05",
+            "weight": 35,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d6e4",
           "weight": 70,
-          "targetReps": 8,
+          "targetReps": 11,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/5 preacher curl 70 × 12/10/10 at 2 RIR, up from 10/10/10 at 3 RIR on 11/28. Aim for 11 across sets.",
+          "lastSet": {
+            "date": "2026-12-05",
+            "weight": 70,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d6e7",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 25,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/5 cross-body extension 25 × 12/12/11 at 2 RIR; build to 12 across sets.",
+          "lastSet": {
+            "date": "2026-12-05",
+            "weight": 25,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d6e8",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 30,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/5 hammer curl 30 per hand × 15/15 at 2 RIR. Ceiling reached; smallest available increase trial only if 10 reps at 2 RIR; prior 35 × 10 at 0 RIR on 10/23 supports retaining 30 if no intermediate load.",
+          "lastSet": {
+            "date": "2026-12-05",
+            "weight": 30,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand",
+            "unit": "lb"
+          }
         },
         {
           "exerciseId": "w8d6e10",
-          "weight": null,
-          "targetReps": 10,
+          "weight": 80,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Original program target; awaiting weekly review."
+          "reason": "12/5 cable crunch 80 × 15/15/15 at 2 RIR, ceiling reached. Try smallest available increment for 10–12 at 2 RIR with strict spinal flexion; otherwise retain 80.",
+          "lastSet": {
+            "date": "2026-12-05",
+            "weight": 80,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total",
+            "unit": "lb"
+          }
         }
       ]
     }
