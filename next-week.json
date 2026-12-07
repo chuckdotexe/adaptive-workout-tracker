@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "weekly-stratum-w8-2026-12-07",
-  "updatedAt": "2026-12-07T12:27:00.000Z",
+  "revision": "ack-ff963e0c-4f5d-4994-8a9d-f2894675b685",
+  "updatedAt": "2026-12-07T13:20:04.982Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -154,128 +154,12 @@
     },
     {
       "id": "c2869032-46ec-49be-a0f3-9dc1e930dfe7"
+    },
+    {
+      "id": "6f4d9bb4-68b8-4090-9f05-5cdbfa4b292e"
     }
   ],
   "workouts": [
-    {
-      "week": 8,
-      "day": 1,
-      "dayLabel": "Monday - Upper A — Chest",
-      "exercises": [
-        {
-          "exerciseId": "w8d1e1",
-          "weight": 255,
-          "targetReps": 5,
-          "increment": null,
-          "reason": "11/30 255 × 6/6/5/4 at 2 RIR; 11/23 6/6/6/5. Hold load; aim for 5 per set while stopping at 2 RIR.",
-          "lastSet": {
-            "date": "2026-11-30",
-            "weight": 255,
-            "unit": "lb",
-            "reps": 4,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d1new1",
-          "weight": 70,
-          "targetReps": 9,
-          "increment": null,
-          "reason": "11/30 confirmed same T-bar machine: 4 × 8 at 70, 2 RIR. Build toward 9, then 10.",
-          "lastSet": {
-            "date": "2026-11-30",
-            "weight": 70,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d1e3",
-          "weight": 200,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "11/23 and 11/30: 200 × 10/10/8 at 2 RIR. Hold load; aim for 10 on all sets, accept 8–9 at 2 RIR.",
-          "lastSet": {
-            "date": "2026-11-30",
-            "weight": 200,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d1e4",
-          "weight": 170,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "11/30 170 × 10/10/9 at 2 RIR, improving on 11/23 10/10/8. Adopt demonstrated 170; build reps.",
-          "lastSet": {
-            "date": "2026-11-30",
-            "weight": 170,
-            "unit": "lb",
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d1e5",
-          "weight": 20,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "11/30 20 × 14/14/14 at 2 RIR; build one rep per set if available.",
-          "lastSet": {
-            "date": "2026-11-30",
-            "weight": 20,
-            "unit": "lb",
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d1e6",
-          "weight": 70,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "11/30 70 × 12/12 at 2 RIR, up from 11/23 11/11. Try smallest available increase if 8–10 reps at 2 RIR is realistic; 80 × 8 reached 0 RIR on 10/26, so retain 70 if no smaller increment.",
-          "lastSet": {
-            "date": "2026-11-30",
-            "weight": 70,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d1e7",
-          "weight": 35,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "11/30 35 × 15/15 at 3/2 RIR. Rep ceiling reached; trial smallest available increase for 10–12 at 2 RIR, otherwise retain 35.",
-          "lastSet": {
-            "date": "2026-11-30",
-            "weight": 35,
-            "unit": "lb",
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 8,
       "day": 2,
@@ -743,10 +627,10 @@
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1561:V1578",
-    "verifiedAt": "2026-12-05T17:04:01.504Z",
+    "range": "'Workout Log'!A1579:V1599",
+    "verifiedAt": "2026-12-07T13:20:04.982Z",
     "sessionIds": [
-      "c2869032-46ec-49be-a0f3-9dc1e930dfe7"
+      "6f4d9bb4-68b8-4090-9f05-5cdbfa4b292e"
     ]
   }
 }
