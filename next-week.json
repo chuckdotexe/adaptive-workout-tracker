@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-ff963e0c-4f5d-4994-8a9d-f2894675b685",
-  "updatedAt": "2026-12-07T13:20:04.982Z",
+  "revision": "ack-6d2332dc-f88f-4579-9a02-cc4d0c633646",
+  "updatedAt": "2026-12-08T13:08:58.930Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -157,87 +157,12 @@
     },
     {
       "id": "6f4d9bb4-68b8-4090-9f05-5cdbfa4b292e"
+    },
+    {
+      "id": "0739bbd8-7e76-482b-a14d-fc897f953947"
     }
   ],
   "workouts": [
-    {
-      "week": 8,
-      "day": 2,
-      "dayLabel": "Tuesday - Lower A — Quad Emphasis",
-      "exercises": [
-        {
-          "exerciseId": "w8d2new1",
-          "weight": null,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "No comparable plate-loaded hip sled history found; leg press is not equivalent. Establish controlled baseline for 8–12 at 2 RIR."
-        },
-        {
-          "exerciseId": "w8d2e2",
-          "weight": 165,
-          "targetReps": 8,
-          "increment": null,
-          "reason": "Preserve approved ROM reset: 12/1 225 × 9/9/9 at 2 RIR does not establish new depth/tempo baseline. Start 165 with 3-second eccentric; progress only after 3 × 10 at consistent ROM and 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-01",
-            "weight": 225,
-            "unit": "lb",
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d2new2",
-          "weight": 200,
-          "targetReps": 9,
-          "increment": null,
-          "reason": "11/27 machine hip thrust 200 × 8/8/8 at 2 RIR; retain approved 200 and build to 9.",
-          "lastSet": {
-            "date": "2026-11-27",
-            "weight": 200,
-            "unit": "lb",
-            "reps": 8,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d2e3",
-          "weight": 145,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "12/1 145 × 11/11; 12/4 12/12, both at 2 RIR. Aim 12 on Tuesday; if both sets at 2 RIR again, trial smallest available increment for 10 reps.",
-          "lastSet": {
-            "date": "2026-12-04",
-            "weight": 145,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w8d2e4",
-          "weight": 185,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "12/1 185 × 13/13/14 at 3/3/2 RIR. With two prescribed sets aim for 15 at 2 RIR before increasing.",
-          "lastSet": {
-            "date": "2026-12-01",
-            "weight": 185,
-            "unit": "lb",
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 8,
       "day": 3,
@@ -627,10 +552,10 @@
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1579:V1599",
-    "verifiedAt": "2026-12-07T13:20:04.982Z",
+    "range": "'Workout Log'!A1600:V1613",
+    "verifiedAt": "2026-12-08T13:08:58.930Z",
     "sessionIds": [
-      "6f4d9bb4-68b8-4090-9f05-5cdbfa4b292e"
+      "0739bbd8-7e76-482b-a14d-fc897f953947"
     ]
   }
 }
