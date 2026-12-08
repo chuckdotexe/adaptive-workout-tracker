@@ -5002,18 +5002,18 @@
     "day": 1,
     "sourceCsvRow": null,
     "dayLabel": "Monday - Upper A — Chest",
-    "name": "Chest-Supported T-Bar Row",
+    "name": "DB Chest Supported Row",
     "sets": 4,
     "minReps": 6,
     "maxReps": 10,
     "restSeconds": 120,
     "weight": 70,
-    "weightText": "70 lb total",
+    "weightText": "70 lb per hand",
     "rirMin": 2,
     "rirMax": 2,
-    "notes": "Neutral grip; tucked elbows; Use confirmed comparable 70 lb baseline at 2 RIR. Double progression; stop at 2 RIR.",
-    "registryId": "chest-supported-t-bar-row",
-    "loadSemantics": "total"
+    "notes": "ORIGINAL EXERCISE: Chest Supported Row (Dumbbell). Perform CHEST-SUPPORTED DUMBBELL ROW; 70 lb PER HAND, not machine or T-bar weight. Neutral grip; controlled eccentric and full supported range. Double progression; stop at 2 RIR.",
+    "registryId": "db-chest-supported-row",
+    "loadSemantics": "per hand"
   },
   {
     "id": "w8d1e3",
