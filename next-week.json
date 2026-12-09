@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-6d2332dc-f88f-4579-9a02-cc4d0c633646",
-  "updatedAt": "2026-12-08T13:08:58.930Z",
+  "revision": "ack-fe5311d4-7503-4813-ab50-b2554fa0e2ce",
+  "updatedAt": "2026-12-09T14:30:05.000Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -160,67 +160,12 @@
     },
     {
       "id": "0739bbd8-7e76-482b-a14d-fc897f953947"
+    },
+    {
+      "id": "fe5311d4-7503-4813-ab50-b2554fa0e2ce"
     }
   ],
   "workouts": [
-    {
-      "week": 8,
-      "day": 3,
-      "dayLabel": "Wednesday - Cardio + Core",
-      "exercises": [
-        {
-          "exerciseId": "w8d3new1",
-          "weight": 180,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "12/2 ramp 120 × 12 @6 RIR, 170 × 12 @3, 180 × 12 @2. Adopt demonstrated 180 for 10–12 across three sets; fall back to 170 if needed.",
-          "lastSet": {
-            "date": "2026-12-02",
-            "weight": 180,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d3e3",
-          "weight": 50,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "12/2 50 × 15/15 at 2 RIR, up from 13/13. At ceiling; trial smallest available increment for 12 reps at 2 RIR, otherwise retain 50.",
-          "lastSet": {
-            "date": "2026-12-02",
-            "weight": 50,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d3e1",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "12/2 completed 30 min at 2.7 mph, 10.5% incline. Repeat 30 minutes at conversational effort; reduce speed/incline as needed.",
-          "lastSet": {
-            "date": "2026-12-02",
-            "weight": null,
-            "reps": null,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "cardio",
-            "kind": "cardio",
-            "durationMinutes": 30,
-            "speedMph": 2.7,
-            "inclinePercent": 10.5
-          }
-        }
-      ]
-    },
     {
       "week": 8,
       "day": 4,
@@ -552,10 +497,10 @@
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1600:V1613",
-    "verifiedAt": "2026-12-08T13:08:58.930Z",
+    "range": "'Workout Log'!A1614:V1619",
+    "verifiedAt": "2026-12-09T14:30:05.000Z",
     "sessionIds": [
-      "0739bbd8-7e76-482b-a14d-fc897f953947"
+      "fe5311d4-7503-4813-ab50-b2554fa0e2ce"
     ]
   }
 }
