@@ -1,4 +1,144 @@
 {
   "version": 1,
-  "sessions": []
+  "sessions": [
+    {
+      "id": "fe5311d4-7503-4813-ab50-b2554fa0e2ce",
+      "week": 8,
+      "day": 3,
+      "date": "2026-12-09",
+      "status": "finished",
+      "sets": [
+        {
+          "id": "c332f6b8-d5c4-4396-babb-dca124be535c",
+          "notes": "",
+          "created": "2026-12-09T12:21:51.943Z",
+          "weight": 180,
+          "reps": 15,
+          "rir": 2,
+          "exerciseId": "w8d3new1",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "2ebdd678-859a-4f02-8974-a22067f6caa8",
+          "notes": "",
+          "created": "2026-12-09T12:24:17.921Z",
+          "weight": 200,
+          "reps": 11,
+          "rir": 2,
+          "exerciseId": "w8d3new1",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "1c260c15-1af7-4646-865c-8c7197c7df6c",
+          "notes": "",
+          "created": "2026-12-09T12:26:50.286Z",
+          "weight": 200,
+          "reps": 11,
+          "rir": 2,
+          "exerciseId": "w8d3new1",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "972d1989-baf2-4b2b-a533-44af81fdba8a",
+          "notes": "",
+          "created": "2026-12-09T12:31:02.187Z",
+          "weight": 55,
+          "reps": 15,
+          "rir": 2,
+          "exerciseId": "w8d3e3",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "9b6d019d-8682-4745-978a-7fb34f92323f",
+          "notes": "",
+          "created": "2026-12-09T13:14:49.463Z",
+          "kind": "cardio",
+          "durationMinutes": 30,
+          "speedMph": 2.6,
+          "inclinePercent": 11.3,
+          "reps": 0,
+          "weight": null,
+          "rir": null,
+          "exerciseId": "w8d3e1",
+          "unit": "",
+          "loadSemantics": "",
+          "rpe": null,
+          "rpeSource": "missing"
+        },
+        {
+          "id": "b073493f-1c09-44cb-8f17-24e426e5f413",
+          "notes": "",
+          "created": "2026-12-09T13:14:59.274Z",
+          "weight": 50,
+          "reps": 15,
+          "rir": 2,
+          "exerciseId": "w8d3e3",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        }
+      ],
+      "decisions": {},
+      "increments": {},
+      "elapsedSeconds": 3326.835,
+      "timerStartedAt": null,
+      "durationMinutes": 55.45,
+      "submittedAt": "2026-12-09T13:15:02.363Z",
+      "planRevision": "ack-6d2332dc-f88f-4579-9a02-cc4d0c633646",
+      "prescriptions": [
+        {
+          "exerciseId": "w8d3new1",
+          "name": "Machine Abdominal Crunch",
+          "sets": 3,
+          "minReps": 8,
+          "maxReps": 12,
+          "weight": 180,
+          "targetReps": 10,
+          "rirMin": 2,
+          "rirMax": 2,
+          "loadSemantics": "",
+          "increment": null
+        },
+        {
+          "exerciseId": "w8d3e3",
+          "name": "Cable Woodchop",
+          "sets": 2,
+          "minReps": 12,
+          "maxReps": 15,
+          "weight": 50,
+          "targetReps": 15,
+          "rirMin": 2,
+          "rirMax": 2,
+          "loadSemantics": "",
+          "increment": null
+        },
+        {
+          "exerciseId": "w8d3e1",
+          "name": "Incline Treadmill Walk",
+          "sets": 1,
+          "minReps": 1,
+          "maxReps": 1,
+          "weight": null,
+          "targetReps": 1,
+          "rirMin": null,
+          "rirMax": null,
+          "loadSemantics": "",
+          "increment": null
+        }
+      ]
+    }
+  ]
 }
