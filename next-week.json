@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-fe5311d4-7503-4813-ab50-b2554fa0e2ce",
-  "updatedAt": "2026-12-09T14:30:05.000Z",
+  "revision": "ack-99eb8ddf-6f75-46b5-84a7-db91b92577f4",
+  "updatedAt": "2026-12-10T13:21:13.914Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -163,128 +163,12 @@
     },
     {
       "id": "fe5311d4-7503-4813-ab50-b2554fa0e2ce"
+    },
+    {
+      "id": "99eb8ddf-6f75-46b5-84a7-db91b92577f4"
     }
   ],
   "workouts": [
-    {
-      "week": 8,
-      "day": 4,
-      "dayLabel": "Thursday - Upper B — Back and Chest",
-      "exercises": [
-        {
-          "exerciseId": "w8d4e1",
-          "weight": 150,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "12/3 150 × 11/11/12 at 3/3/2 RIR, up from 11/11/11. Aim 12 across sets before increasing.",
-          "lastSet": {
-            "date": "2026-12-03",
-            "weight": 150,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d4new1",
-          "weight": 85,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "12/3 85 per hand × 10/10/9/9 at 2 RIR; better than 11/28 final 8 @1. Retain 85 and build toward 10 across sets.",
-          "lastSet": {
-            "date": "2026-12-03",
-            "weight": 85,
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d4new2",
-          "weight": 205,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "12/3 seated cable row 205 × 9/9/9 at 2 RIR. Establish 205 baseline and build to 10; no machine equivalence assumed.",
-          "lastSet": {
-            "date": "2026-12-03",
-            "weight": 205,
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d4new3",
-          "weight": 200,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "12/3 pec deck 185 × 15 and 200 × 13, both 2 RIR. Adopt 200 for 12–13; fall back to 185 if needed.",
-          "lastSet": {
-            "date": "2026-12-03",
-            "weight": 200,
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d4e5",
-          "weight": 100,
-          "targetReps": 18,
-          "increment": null,
-          "reason": "12/3 reverse pec deck 90 × 20/20 at 2/3 RIR, then 100 × 20 at 2 RIR. Adopt 100 for 18–20 across sets; prior 110 × 13/15/15 on 12/1 supports headroom but avoid overshooting.",
-          "lastSet": {
-            "date": "2026-12-03",
-            "weight": 100,
-            "reps": 20,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d4e6",
-          "weight": 90,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "12/3 90 machine setting × 14/14 at 2 RIR, up from 13/13/12. Aim 15 before increasing; retain confirmed load convention.",
-          "lastSet": {
-            "date": "2026-12-03",
-            "weight": 90,
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d4new4",
-          "weight": 70,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "12/3 bar pushdown 70 × 14/13 at 2 RIR. Build toward 14–15 before increasing.",
-          "lastSet": {
-            "date": "2026-12-03",
-            "weight": 70,
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        }
-      ]
-    },
     {
       "week": 8,
       "day": 5,
@@ -343,9 +227,9 @@
           "weight": 145,
           "targetReps": 13,
           "increment": null,
-          "reason": "12/4 145 × 12/12 at 2 RIR, up from 11/11 on 12/1. Build to 13 within Friday's 10–15 range.",
+          "reason": "12/8 and 12/4 seated leg curl 145 × 12/12 at 2 RIR, up from 11/11 on 12/1; retain 145 and build to 13.",
           "lastSet": {
-            "date": "2026-12-04",
+            "date": "2026-12-08",
             "weight": 145,
             "reps": 12,
             "rir": 2,
@@ -375,18 +259,18 @@
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "12/4 completed 10 min at 2.7 mph, 12% incline. Build toward prescribed 15–20 minutes at moderate conversational effort, reducing incline/speed if necessary.",
+          "reason": "12/9 completed 30 min at 2.6 mph and 11.3% incline; retain Friday prescribed 15–20 min at conversational effort, adjusting speed or incline as needed.",
           "lastSet": {
-            "date": "2026-12-04",
+            "date": "2026-12-09",
             "weight": null,
             "reps": null,
             "rir": null,
             "bodyweight": false,
             "loadSemantics": "cardio",
             "kind": "cardio",
-            "durationMinutes": 10,
-            "speedMph": 2.7,
-            "inclinePercent": 12
+            "durationMinutes": 30,
+            "speedMph": 2.6,
+            "inclinePercent": 11.3
           }
         }
       ]
@@ -497,10 +381,10 @@
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1614:V1619",
-    "verifiedAt": "2026-12-09T14:30:05.000Z",
+    "range": "'Workout Log'!A1620:V1639",
+    "verifiedAt": "2026-12-10T13:21:13.914Z",
     "sessionIds": [
-      "fe5311d4-7503-4813-ab50-b2554fa0e2ce"
+      "99eb8ddf-6f75-46b5-84a7-db91b92577f4"
     ]
   }
 }
