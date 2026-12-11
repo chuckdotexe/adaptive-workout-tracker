@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-99eb8ddf-6f75-46b5-84a7-db91b92577f4",
-  "updatedAt": "2026-12-10T13:21:13.914Z",
+  "revision": "ack-01bb7ffb-f41a-457a-93af-e1ab69a66824",
+  "updatedAt": "2026-12-11T13:36:39.305Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -166,115 +166,12 @@
     },
     {
       "id": "99eb8ddf-6f75-46b5-84a7-db91b92577f4"
+    },
+    {
+      "id": "ab1f9088-b6ce-4052-a664-0a2e21a3ee24"
     }
   ],
   "workouts": [
-    {
-      "week": 8,
-      "day": 5,
-      "dayLabel": "Friday - Lower B — Glute Emphasis",
-      "exercises": [
-        {
-          "exerciseId": "w8d5new1",
-          "weight": 90,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "12/4 glute builder ramp 45 × 10 @5, then 90 × 10/10 @2. Adopt demonstrated 90 for three controlled sets; reduce if 2 RIR cannot be maintained.",
-          "lastSet": {
-            "date": "2026-12-04",
-            "weight": 90,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d5e1",
-          "weight": 200,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "12/4 hack squat 200 × 10/10 at 2 RIR; 11/24 four sets of 10 at 2 RIR. Hold 200 and aim for 11 if available.",
-          "lastSet": {
-            "date": "2026-12-04",
-            "weight": 200,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d5new2",
-          "weight": 80,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "12/4 single-leg extension 80 per leg × 14/14 at 3/2 RIR. Adopt 80 and aim for 15 at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-04",
-            "weight": 80,
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per leg",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d5e3",
-          "weight": 145,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "12/8 and 12/4 seated leg curl 145 × 12/12 at 2 RIR, up from 11/11 on 12/1; retain 145 and build to 13.",
-          "lastSet": {
-            "date": "2026-12-08",
-            "weight": 145,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d5e5",
-          "weight": 320,
-          "targetReps": 17,
-          "increment": null,
-          "reason": "12/4 320 × 16/16 at 2 RIR; build to 17 with full comfortable ROM.",
-          "lastSet": {
-            "date": "2026-12-04",
-            "weight": 320,
-            "reps": 16,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d5e7",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "12/9 completed 30 min at 2.6 mph and 11.3% incline; retain Friday prescribed 15–20 min at conversational effort, adjusting speed or incline as needed.",
-          "lastSet": {
-            "date": "2026-12-09",
-            "weight": null,
-            "reps": null,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "cardio",
-            "kind": "cardio",
-            "durationMinutes": 30,
-            "speedMph": 2.6,
-            "inclinePercent": 11.3
-          }
-        }
-      ]
-    },
     {
       "week": 8,
       "day": 6,
@@ -381,10 +278,10 @@
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1620:V1639",
-    "verifiedAt": "2026-12-10T13:21:13.914Z",
+    "range": "'Workout Log'!A1640:V1651",
+    "verifiedAt": "2026-12-11T13:36:39.305Z",
     "sessionIds": [
-      "99eb8ddf-6f75-46b5-84a7-db91b92577f4"
+      "ab1f9088-b6ce-4052-a664-0a2e21a3ee24"
     ]
   }
 }
