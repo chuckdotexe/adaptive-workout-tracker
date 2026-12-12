@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-01bb7ffb-f41a-457a-93af-e1ab69a66824",
-  "updatedAt": "2026-12-11T13:36:39.305Z",
+  "revision": "ack-aa4b363a-3331-4490-9e8d-4ae69aa0c1cb",
+  "updatedAt": "2026-12-12T13:02:19.269Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -169,119 +169,18 @@
     },
     {
       "id": "ab1f9088-b6ce-4052-a664-0a2e21a3ee24"
-    }
-  ],
-  "workouts": [
+    },
     {
-      "week": 8,
-      "day": 6,
-      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
-      "exercises": [
-        {
-          "exerciseId": "w8d6new1",
-          "weight": 65,
-          "targetReps": 9,
-          "increment": null,
-          "reason": "12/5 seated DB shoulder press 65 per hand × 8/8/8 at 2 RIR. Adopt 65 and aim for 9 if available.",
-          "lastSet": {
-            "date": "2026-12-05",
-            "weight": 65,
-            "reps": 8,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d6e11",
-          "weight": 35,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "12/5 actual Weight column 35 × 12/12/12 at 2 RIR; notes still list original 25 lb per hand prescription. Treat actual column as recorded load; confirm 35 per hand and strict form, otherwise return to 25 and build reps.",
-          "lastSet": {
-            "date": "2026-12-05",
-            "weight": 35,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d6e4",
-          "weight": 70,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "12/5 preacher curl 70 × 12/10/10 at 2 RIR, up from 10/10/10 at 3 RIR on 11/28. Aim for 11 across sets.",
-          "lastSet": {
-            "date": "2026-12-05",
-            "weight": 70,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d6e7",
-          "weight": 25,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "12/5 cross-body extension 25 × 12/12/11 at 2 RIR; build to 12 across sets.",
-          "lastSet": {
-            "date": "2026-12-05",
-            "weight": 25,
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d6e8",
-          "weight": 30,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "12/5 hammer curl 30 per hand × 15/15 at 2 RIR. Ceiling reached; smallest available increase trial only if 10 reps at 2 RIR; prior 35 × 10 at 0 RIR on 10/23 supports retaining 30 if no intermediate load.",
-          "lastSet": {
-            "date": "2026-12-05",
-            "weight": 30,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand",
-            "unit": "lb"
-          }
-        },
-        {
-          "exerciseId": "w8d6e10",
-          "weight": 80,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "12/5 cable crunch 80 × 15/15/15 at 2 RIR, ceiling reached. Try smallest available increment for 10–12 at 2 RIR with strict spinal flexion; otherwise retain 80.",
-          "lastSet": {
-            "date": "2026-12-05",
-            "weight": 80,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total",
-            "unit": "lb"
-          }
-        }
-      ]
+      "id": "0575a6d6-c343-41f1-99a4-99381dea6ccb"
     }
   ],
+  "workouts": [],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1640:V1651",
-    "verifiedAt": "2026-12-11T13:36:39.305Z",
+    "range": "'Workout Log'!A1652:V1668",
+    "verifiedAt": "2026-12-12T13:02:19.269Z",
     "sessionIds": [
-      "ab1f9088-b6ce-4052-a664-0a2e21a3ee24"
+      "0575a6d6-c343-41f1-99a4-99381dea6ccb"
     ]
   }
 }
