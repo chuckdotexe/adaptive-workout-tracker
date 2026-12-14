@@ -80,7 +80,7 @@ export default function Home() {
       const raw=localStorage.getItem(RECOVERY);
       if(raw) {const saved=JSON.parse(raw); const state=validate(saved.draft); recovered.current=!!state.activeId; setDraft(state);setSessionPlan(saved.sessionPlan);setIdx(saved.idx||0);setRestEnd(saved.restEnd||null);pending.current=saved.pending||null;
         if(saved.remote){validatePlan(saved.remote.plan,saved.remote.program ?? recoveryProgram);validateQueue(saved.remote.queue,saved.remote.program ?? recoveryProgram);cached=saved.remote;if(cached.registry)setExerciseRegistry(cached.registry);setRemote(cached);
-          if(!recovered.current){const next=currentDay(cached.plan,cached.queue);const cookie=document.cookie.match(/(?:^|; )awt-day=([1-8])-([1-6])(?:;|$)/);const samePlan=document.cookie.split('; ').includes('awt-plan='+encodeURIComponent(cached.plan.revision));if(cookie&&samePlan&&!cached.queue.sessions.length)choose(+cookie[1],+cookie[2],cached.plan.revision);else if(next)choose(next.week,next.day,cached.plan.revision);setIdx(saved.idx||0);}
+          if(!recovered.current){const next=currentDay(cached.plan,cached.queue);const cookie=document.cookie.match(/(?:^|; )awt-day=([1-9]\d*)-([1-6])(?:;|$)/);const samePlan=document.cookie.split('; ').includes('awt-plan='+encodeURIComponent(cached.plan.revision));if(cookie&&samePlan&&!cached.queue.sessions.length)choose(+cookie[1],+cookie[2],cached.plan.revision);else if(next)choose(next.week,next.day,cached.plan.revision);setIdx(saved.idx||0);}
         }
       }
     } catch(e) {setError('Device recovery unavailable: '+e.message);}
