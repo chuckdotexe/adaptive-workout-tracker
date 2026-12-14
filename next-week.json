@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-aa4b363a-3331-4490-9e8d-4ae69aa0c1cb",
-  "updatedAt": "2026-12-12T13:02:19.269Z",
+  "revision": "weekly-2026-12-14",
+  "updatedAt": "2026-12-14T10:30:00Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -174,7 +174,550 @@
       "id": "0575a6d6-c343-41f1-99a4-99381dea6ccb"
     }
   ],
-  "workouts": [],
+  "workouts": [
+    {
+      "week": 1,
+      "day": 1,
+      "dayLabel": "Monday - Upper A — Chest",
+      "exercises": [
+        {
+          "exerciseId": "w1d1e1",
+          "weight": 255,
+          "targetReps": 6,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-07",
+            "weight": 255,
+            "reps": 5,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d1new1",
+          "weight": 70,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-07",
+            "weight": 70,
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d1e3",
+          "weight": 200,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-07",
+            "weight": 200,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d1e4",
+          "weight": 170,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-07",
+            "weight": 170,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d1e5",
+          "weight": 20,
+          "targetReps": 16,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-07",
+            "weight": 20,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d1e6",
+          "weight": 80,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-07",
+            "weight": 80,
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d1e7",
+          "weight": 40,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-07",
+            "weight": 35,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
+    },
+    {
+      "week": 1,
+      "day": 2,
+      "dayLabel": "Tuesday - Lower A — Quad Emphasis",
+      "exercises": [
+        {
+          "exerciseId": "w1d2new1",
+          "weight": 360,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-08",
+            "weight": 360,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d2e2",
+          "weight": 165,
+          "targetReps": 9,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-08",
+            "weight": 165,
+            "reps": 8,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d2new2",
+          "weight": 200,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-08",
+            "weight": 200,
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d2e3",
+          "weight": 150,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-08",
+            "weight": 145,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d2e4",
+          "weight": 190,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-08",
+            "weight": 185,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
+    },
+    {
+      "week": 1,
+      "day": 3,
+      "dayLabel": "Wednesday - Cardio + Core",
+      "exercises": [
+        {
+          "exerciseId": "w1d3new1",
+          "weight": 200,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-09",
+            "weight": 200,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d3e3",
+          "weight": 55,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-09",
+            "weight": 50,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d3e1",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "durationMinutes": 30,
+          "speedMph": 2.6,
+          "inclinePercent": 11.3
+        }
+      ]
+    },
+    {
+      "week": 1,
+      "day": 4,
+      "dayLabel": "Thursday - Upper B — Back and Chest",
+      "exercises": [
+        {
+          "exerciseId": "w1d4e1",
+          "weight": 160,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 150,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d4new1",
+          "weight": 85,
+          "targetReps": 9,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 85,
+            "reps": 10,
+            "rir": 1,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w1d4new2",
+          "weight": 205,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 205,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d4new3",
+          "weight": 220,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 210,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d4e5",
+          "weight": 110,
+          "targetReps": 19,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 110,
+            "reps": 18,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d4e6",
+          "weight": 90,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 90,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d4new4",
+          "weight": 70,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 70,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
+    },
+    {
+      "week": 1,
+      "day": 5,
+      "dayLabel": "Friday - Lower B — Glute Emphasis",
+      "exercises": [
+        {
+          "exerciseId": "w1d5new1",
+          "weight": 90,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 90,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d5e1",
+          "weight": 200,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 200,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d5new2",
+          "weight": 85,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 80,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per leg"
+          }
+        },
+        {
+          "exerciseId": "w1d5e3",
+          "weight": 150,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 145,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d5e5",
+          "weight": 320,
+          "targetReps": 18,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 320,
+            "reps": 18,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d5e7",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "durationMinutes": 10,
+          "speedMph": 2.8,
+          "inclinePercent": 12
+        }
+      ]
+    },
+    {
+      "week": 1,
+      "day": 6,
+      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
+      "exercises": [
+        {
+          "exerciseId": "w1d6new1",
+          "weight": 65,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 65,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w1d6e11",
+          "weight": 35,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 35,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w1d6e4",
+          "weight": 70,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 70,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d6e7",
+          "weight": 30,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 25,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w1d6e8",
+          "weight": 32.5,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 32.5,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w1d6e10",
+          "weight": 85,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 85,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
+    }
+  ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
     "range": "'Workout Log'!A1652:V1668",
