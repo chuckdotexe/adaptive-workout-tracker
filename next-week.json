@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "week9-specific-rationale-2026-12-14",
-  "updatedAt": "2026-12-14T10:30:00Z",
+  "revision": "processed-27e72635-ddbf-4458-b881-36d7e326c2ce",
+  "updatedAt": "2026-12-14T11:28:05.722Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -172,121 +172,12 @@
     },
     {
       "id": "0575a6d6-c343-41f1-99a4-99381dea6ccb"
+    },
+    {
+      "id": "27e72635-ddbf-4458-b881-36d7e326c2ce"
     }
   ],
   "workouts": [
-    {
-      "week": 9,
-      "day": 1,
-      "dayLabel": "Monday - Upper A — Chest",
-      "exercises": [
-        {
-          "exerciseId": "w9d1e1",
-          "weight": 255,
-          "targetReps": 6,
-          "increment": null,
-          "reason": "All four sets reached 5 reps at 255 lb and 2 RIR; add one rep per set at the same barbell load.",
-          "lastSet": {
-            "date": "2026-12-07",
-            "weight": 255,
-            "reps": 5,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d1new1",
-          "weight": 70,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "Four sets of 9 at 70 lb and 2 RIR; target 10 at the same total plate load.",
-          "lastSet": {
-            "date": "2026-12-07",
-            "weight": 70,
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d1e3",
-          "weight": 200,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Three sets of 10 at 200 lb and 2 RIR; add one rep on comparable machine.",
-          "lastSet": {
-            "date": "2026-12-07",
-            "weight": 200,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d1e4",
-          "weight": 170,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Three sets of 10 at 170 lb and 2 RIR; add one rep on comparable pulley.",
-          "lastSet": {
-            "date": "2026-12-07",
-            "weight": 170,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d1e5",
-          "weight": 20,
-          "targetReps": 16,
-          "increment": null,
-          "reason": "Three sets of 15 at 20 lb and 2 RIR; add one rep per arm on comparable cable.",
-          "lastSet": {
-            "date": "2026-12-07",
-            "weight": 20,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d1e6",
-          "weight": 80,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "Two sets of 9 at 80 lb and 2 RIR; add one rep at the same EZ-bar total load.",
-          "lastSet": {
-            "date": "2026-12-07",
-            "weight": 80,
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d1e7",
-          "weight": 40,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Two sets of 15 at 35 lb and 2 RIR reached ceiling; try 40 for 12 if available, otherwise retain 35.",
-          "lastSet": {
-            "date": "2026-12-07",
-            "weight": 35,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 9,
       "day": 2,
@@ -716,14 +607,70 @@
           }
         }
       ]
+    },
+    {
+      "week": 10,
+      "day": 1,
+      "dayLabel": "Monday - Upper A — Chest",
+      "exercises": [
+        {
+          "exerciseId": "w10d1e1",
+          "weight": 255,
+          "targetReps": 4,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w10d1new1",
+          "weight": 70,
+          "targetReps": 6,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w10d1e3",
+          "weight": 200,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w10d1e4",
+          "weight": 170,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w10d1e5",
+          "weight": 20,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w10d1e6",
+          "weight": 80,
+          "targetReps": 8,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        },
+        {
+          "exerciseId": "w10d1e7",
+          "weight": 40,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Original program target; awaiting processed workout history."
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1652:V1668",
-    "verifiedAt": "2026-12-12T13:02:19.269Z",
+    "range": "Workout Log!A1669:V1689",
+    "verifiedAt": "2026-12-14T11:28:05.722Z",
     "sessionIds": [
-      "0575a6d6-c343-41f1-99a4-99381dea6ccb"
+      "27e72635-ddbf-4458-b881-36d7e326c2ce"
     ]
   }
 }
