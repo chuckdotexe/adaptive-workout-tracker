@@ -64,7 +64,7 @@ export default function Home() {
       setRemote(snapshot);
       if (!session && !recovered.current) {
         const next = currentDay(snapshot.plan, snapshot.queue);
-        const cookie = remember && document.cookie.match(/(?:^|; )awt-day=([1-8])-([1-6])(?:;|$)/);
+        const cookie = remember && document.cookie.match(/(?:^|; )awt-day=([1-9]\d*)-([1-6])(?:;|$)/);
         const samePlan = document.cookie.split('; ').includes('awt-plan=' + encodeURIComponent(snapshot.plan.revision));
         if (cookie && samePlan && !snapshot.queue.sessions.length) choose(+cookie[1], +cookie[2], snapshot.plan.revision);
         else if (next) choose(next.week, next.day, snapshot.plan.revision);
@@ -205,7 +205,7 @@ export default function Home() {
       localStorage.setItem(RECOVERY,JSON.stringify({draft,remote,sessionPlan,idx,restEnd,pending:pending.current}));
       const auth=localStorage.getItem(AUTH)||token;
       const result = await new GitHubStore({token:auth}).submit(pending.current, program);
-      localStorage.setItem(RECOVERY,JSON.stringify({draft:empty(),remote:{...result,program,programInfo,registry:remote?.registry}}));recovered.current=false;setRestEnd(null);setRemote({...result,program,programInfo,registry:remote?.registry}); setDraft(empty()); setSessionPlan(null); pending.current = null;
+      localStorage.setItem(RECOVERY,JSON.stringify({draft:empty(),remote:{...result,program:result.program ?? program,programInfo,registry:remote?.registry}}));recovered.current=false;setRestEnd(null);setRemote({...result,program:result.program ?? program,programInfo,registry:remote?.registry}); setDraft(empty()); setSessionPlan(null); pending.current = null;
       const next = currentDay(result.plan, result.queue); if (next) choose(next.week, next.day, result.plan.revision);
       setMessage('Workout saved to Git. Awaiting target processing; refresh from Git to check for an updated plan.');
       try {if(!await applyAppUpdate()){const latest=await new GitHubStore({token:auth}).snapshot();setRemote(latest);}} catch(e){setMessage('Workout saved to Git. App update deferred: '+e.message);}
@@ -232,10 +232,10 @@ export default function Home() {
     {!remote ? <p>{busy ? 'Loading workouts from Git…' : 'Connect or refresh to load the workout files.'}</p> : <>
       {!session && <section className="card">
         <div className="row">
-          <label>Week<select aria-label="Week" value={week} disabled={busy} onChange={e => choose(+e.target.value, day)}>{Array.from({length:8},(_,i)=><option key={i}>{i+1}</option>)}</select></label>
+          <label>Week<select aria-label="Week" value={week} disabled={busy} onChange={e => choose(+e.target.value, day)}>{Array.from({length:Math.max(...program.map(e=>e.week))},(_,i)=><option key={i}>{i+1}</option>)}</select></label>
           <label>Day<select aria-label="Day" value={day} disabled={busy} onChange={e => choose(week,+e.target.value)}>{Array.from({length:6},(_,i)=><option key={i}>{i+1}</option>)}</select></label>
         </div>
-        <p>Program day {ordinal({week,day})} of 48 · {ex.dayLabel}</p>
+        <p>Program day {ordinal({week,day})} · {ex.dayLabel}</p>
         {!target && <p>This day is outside the saved upcoming plan. Original program targets will be used.</p>}
         {!currentDay(remote.plan, remote.queue) && <p>Program complete. Select a day to repeat it.</p>}
         <button disabled={busy} onClick={begin}>Start workout</button>

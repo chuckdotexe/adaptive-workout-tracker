@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {empty,start,record,recordOptionalTreadmill,validate} from '../lib/workout.mjs';
-import {appendToQueue,makeSubmission,seedPlan,validatePlan,validateQueue,currentDay} from '../lib/online-workflow.mjs';
+import {appendToQueue,makeSubmission,seedPlan,validatePlan,validateQueue,currentDay,following,extendProgram} from '../lib/online-workflow.mjs';
 import {GitHubStore} from '../lib/github-store.mjs';
 import {prepareBatch,finalizeProcessing,sheetRows} from '../lib/processing.mjs';
 import {GitHubFixture} from './helpers/github-fixture.mjs';
@@ -19,7 +19,11 @@ function receipt(batch){return {spreadsheetId:'staging-test-only',range:"'Workou
 
 test('rolling plan covers six days and handles the end of the eight-week program',()=>{
   assert.equal(seedPlan(program).workouts.length,6);
-  assert.equal(seedPlan(program,{week:8,day:5}).workouts.length,2);
+  assert.equal(seedPlan(program,{week:8,day:5}).workouts.length,6);
+  assert.deepEqual(following({week:8,day:6}),{week:9,day:1});
+  assert.deepEqual(following({week:99,day:6}),{week:100,day:1});
+  const extended=extendProgram(program,12);
+  assert.doesNotThrow(()=>validatePlan(seedPlan(extended,{week:11,day:6}),extended));
   assert.equal(seedPlan(program,null).workouts.length,0);
   assert.deepEqual(currentDay(seedPlan(program),{sessions:[submission()]}),{week:1,day:2});
   const bad=seedPlan(program);bad.workouts[0].exercises[0].targetReps=999;

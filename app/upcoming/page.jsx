@@ -42,7 +42,7 @@ export default function Upcoming(){
    {snapshot.queue.sessions.length>0&&<p>Submitted workouts are awaiting processing. They are excluded from this preview.</p>}
    {!next&&<p>Program complete. Return to the tracker to select a workout to repeat.</p>}
    {next&&workouts.length===0&&<p>The next workouts have not been published yet. Refresh after processing completes.</p>}
-   {workouts.length>0&&workouts.length<5&&<p>{workouts.length} workouts currently available{ordinal(workouts.at(-1))===48?' before the end of the program.':'; more targets will appear after processing.'}</p>}
+   {workouts.length>0&&workouts.length<5&&<p>{workouts.length} workouts currently available; more targets will appear after processing.</p>}
    <div className="upcoming-workouts">{workouts.map((workout,index)=><section className="card upcoming-workout" key={`${workout.week}-${workout.day}`}>
     <span className="muted">{index===0?'Next workout':`Workout ${index+1}`}</span>
     <h2>Week {workout.week}, day {workout.day}</h2>

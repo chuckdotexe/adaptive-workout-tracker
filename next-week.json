@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "weekly-2026-12-14",
+  "revision": "continuous-week-9-2026-12-14",
   "updatedAt": "2026-12-14T10:30:00Z",
   "processedSessions": [
     {
@@ -176,12 +176,12 @@
   ],
   "workouts": [
     {
-      "week": 1,
+      "week": 9,
       "day": 1,
       "dayLabel": "Monday - Upper A — Chest",
       "exercises": [
         {
-          "exerciseId": "w1d1e1",
+          "exerciseId": "w9d1e1",
           "weight": 255,
           "targetReps": 6,
           "increment": null,
@@ -196,7 +196,7 @@
           }
         },
         {
-          "exerciseId": "w1d1new1",
+          "exerciseId": "w9d1new1",
           "weight": 70,
           "targetReps": 10,
           "increment": null,
@@ -211,7 +211,7 @@
           }
         },
         {
-          "exerciseId": "w1d1e3",
+          "exerciseId": "w9d1e3",
           "weight": 200,
           "targetReps": 11,
           "increment": null,
@@ -226,7 +226,7 @@
           }
         },
         {
-          "exerciseId": "w1d1e4",
+          "exerciseId": "w9d1e4",
           "weight": 170,
           "targetReps": 11,
           "increment": null,
@@ -241,7 +241,7 @@
           }
         },
         {
-          "exerciseId": "w1d1e5",
+          "exerciseId": "w9d1e5",
           "weight": 20,
           "targetReps": 16,
           "increment": null,
@@ -256,7 +256,7 @@
           }
         },
         {
-          "exerciseId": "w1d1e6",
+          "exerciseId": "w9d1e6",
           "weight": 80,
           "targetReps": 10,
           "increment": null,
@@ -271,7 +271,7 @@
           }
         },
         {
-          "exerciseId": "w1d1e7",
+          "exerciseId": "w9d1e7",
           "weight": 40,
           "targetReps": 12,
           "increment": null,
@@ -288,12 +288,12 @@
       ]
     },
     {
-      "week": 1,
+      "week": 9,
       "day": 2,
       "dayLabel": "Tuesday - Lower A — Quad Emphasis",
       "exercises": [
         {
-          "exerciseId": "w1d2new1",
+          "exerciseId": "w9d2new1",
           "weight": 360,
           "targetReps": 10,
           "increment": null,
@@ -308,7 +308,7 @@
           }
         },
         {
-          "exerciseId": "w1d2e2",
+          "exerciseId": "w9d2e2",
           "weight": 165,
           "targetReps": 9,
           "increment": null,
@@ -323,7 +323,7 @@
           }
         },
         {
-          "exerciseId": "w1d2new2",
+          "exerciseId": "w9d2new2",
           "weight": 200,
           "targetReps": 10,
           "increment": null,
@@ -338,7 +338,7 @@
           }
         },
         {
-          "exerciseId": "w1d2e3",
+          "exerciseId": "w9d2e3",
           "weight": 150,
           "targetReps": 10,
           "increment": null,
@@ -353,7 +353,7 @@
           }
         },
         {
-          "exerciseId": "w1d2e4",
+          "exerciseId": "w9d2e4",
           "weight": 190,
           "targetReps": 12,
           "increment": null,
@@ -370,12 +370,12 @@
       ]
     },
     {
-      "week": 1,
+      "week": 9,
       "day": 3,
       "dayLabel": "Wednesday - Cardio + Core",
       "exercises": [
         {
-          "exerciseId": "w1d3new1",
+          "exerciseId": "w9d3new1",
           "weight": 200,
           "targetReps": 11,
           "increment": null,
@@ -390,7 +390,7 @@
           }
         },
         {
-          "exerciseId": "w1d3e3",
+          "exerciseId": "w9d3e3",
           "weight": 55,
           "targetReps": 15,
           "increment": null,
@@ -405,7 +405,7 @@
           }
         },
         {
-          "exerciseId": "w1d3e1",
+          "exerciseId": "w9d3e1",
           "weight": null,
           "targetReps": 1,
           "increment": null,
@@ -417,12 +417,12 @@
       ]
     },
     {
-      "week": 1,
+      "week": 9,
       "day": 4,
       "dayLabel": "Thursday - Upper B — Back and Chest",
       "exercises": [
         {
-          "exerciseId": "w1d4e1",
+          "exerciseId": "w9d4e1",
           "weight": 160,
           "targetReps": 10,
           "increment": null,
@@ -437,7 +437,7 @@
           }
         },
         {
-          "exerciseId": "w1d4new1",
+          "exerciseId": "w9d4new1",
           "weight": 85,
           "targetReps": 9,
           "increment": null,
@@ -452,7 +452,7 @@
           }
         },
         {
-          "exerciseId": "w1d4new2",
+          "exerciseId": "w9d4new2",
           "weight": 205,
           "targetReps": 11,
           "increment": null,
@@ -467,7 +467,7 @@
           }
         },
         {
-          "exerciseId": "w1d4new3",
+          "exerciseId": "w9d4new3",
           "weight": 220,
           "targetReps": 12,
           "increment": null,
@@ -482,7 +482,7 @@
           }
         },
         {
-          "exerciseId": "w1d4e5",
+          "exerciseId": "w9d4e5",
           "weight": 110,
           "targetReps": 19,
           "increment": null,
@@ -497,7 +497,7 @@
           }
         },
         {
-          "exerciseId": "w1d4e6",
+          "exerciseId": "w9d4e6",
           "weight": 90,
           "targetReps": 15,
           "increment": null,
@@ -512,7 +512,7 @@
           }
         },
         {
-          "exerciseId": "w1d4new4",
+          "exerciseId": "w9d4new4",
           "weight": 70,
           "targetReps": 15,
           "increment": null,
@@ -529,12 +529,12 @@
       ]
     },
     {
-      "week": 1,
+      "week": 9,
       "day": 5,
       "dayLabel": "Friday - Lower B — Glute Emphasis",
       "exercises": [
         {
-          "exerciseId": "w1d5new1",
+          "exerciseId": "w9d5new1",
           "weight": 90,
           "targetReps": 11,
           "increment": null,
@@ -549,7 +549,7 @@
           }
         },
         {
-          "exerciseId": "w1d5e1",
+          "exerciseId": "w9d5e1",
           "weight": 200,
           "targetReps": 12,
           "increment": null,
@@ -564,7 +564,7 @@
           }
         },
         {
-          "exerciseId": "w1d5new2",
+          "exerciseId": "w9d5new2",
           "weight": 85,
           "targetReps": 12,
           "increment": null,
@@ -579,7 +579,7 @@
           }
         },
         {
-          "exerciseId": "w1d5e3",
+          "exerciseId": "w9d5e3",
           "weight": 150,
           "targetReps": 12,
           "increment": null,
@@ -594,7 +594,7 @@
           }
         },
         {
-          "exerciseId": "w1d5e5",
+          "exerciseId": "w9d5e5",
           "weight": 320,
           "targetReps": 18,
           "increment": null,
@@ -609,7 +609,7 @@
           }
         },
         {
-          "exerciseId": "w1d5e7",
+          "exerciseId": "w9d5e7",
           "weight": null,
           "targetReps": 1,
           "increment": null,
@@ -621,12 +621,12 @@
       ]
     },
     {
-      "week": 1,
+      "week": 9,
       "day": 6,
       "dayLabel": "Saturday - Upper C — Shoulders and Arms",
       "exercises": [
         {
-          "exerciseId": "w1d6new1",
+          "exerciseId": "w9d6new1",
           "weight": 65,
           "targetReps": 11,
           "increment": null,
@@ -641,7 +641,7 @@
           }
         },
         {
-          "exerciseId": "w1d6e11",
+          "exerciseId": "w9d6e11",
           "weight": 35,
           "targetReps": 13,
           "increment": null,
@@ -656,7 +656,7 @@
           }
         },
         {
-          "exerciseId": "w1d6e4",
+          "exerciseId": "w9d6e4",
           "weight": 70,
           "targetReps": 12,
           "increment": null,
@@ -671,7 +671,7 @@
           }
         },
         {
-          "exerciseId": "w1d6e7",
+          "exerciseId": "w9d6e7",
           "weight": 30,
           "targetReps": 12,
           "increment": null,
@@ -686,7 +686,7 @@
           }
         },
         {
-          "exerciseId": "w1d6e8",
+          "exerciseId": "w9d6e8",
           "weight": 32.5,
           "targetReps": 15,
           "increment": null,
@@ -701,7 +701,7 @@
           }
         },
         {
-          "exerciseId": "w1d6e10",
+          "exerciseId": "w9d6e10",
           "weight": 85,
           "targetReps": 15,
           "increment": null,
