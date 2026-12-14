@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "continuous-week-9-2026-12-14",
+  "revision": "week9-specific-rationale-2026-12-14",
   "updatedAt": "2026-12-14T10:30:00Z",
   "processedSessions": [
     {
@@ -185,7 +185,7 @@
           "weight": 255,
           "targetReps": 6,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "All four sets reached 5 reps at 255 lb and 2 RIR; add one rep per set at the same barbell load.",
           "lastSet": {
             "date": "2026-12-07",
             "weight": 255,
@@ -200,7 +200,7 @@
           "weight": 70,
           "targetReps": 10,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Four sets of 9 at 70 lb and 2 RIR; target 10 at the same total plate load.",
           "lastSet": {
             "date": "2026-12-07",
             "weight": 70,
@@ -215,7 +215,7 @@
           "weight": 200,
           "targetReps": 11,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 10 at 200 lb and 2 RIR; add one rep on comparable machine.",
           "lastSet": {
             "date": "2026-12-07",
             "weight": 200,
@@ -230,7 +230,7 @@
           "weight": 170,
           "targetReps": 11,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 10 at 170 lb and 2 RIR; add one rep on comparable pulley.",
           "lastSet": {
             "date": "2026-12-07",
             "weight": 170,
@@ -245,7 +245,7 @@
           "weight": 20,
           "targetReps": 16,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 15 at 20 lb and 2 RIR; add one rep per arm on comparable cable.",
           "lastSet": {
             "date": "2026-12-07",
             "weight": 20,
@@ -260,7 +260,7 @@
           "weight": 80,
           "targetReps": 10,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 9 at 80 lb and 2 RIR; add one rep at the same EZ-bar total load.",
           "lastSet": {
             "date": "2026-12-07",
             "weight": 80,
@@ -275,7 +275,7 @@
           "weight": 40,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 15 at 35 lb and 2 RIR reached ceiling; try 40 for 12 if available, otherwise retain 35.",
           "lastSet": {
             "date": "2026-12-07",
             "weight": 35,
@@ -297,7 +297,7 @@
           "weight": 360,
           "targetReps": 10,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Final set 360 × 10 at 2 RIR; consolidate working sets at that load if comparable sled and RIR permit.",
           "lastSet": {
             "date": "2026-12-08",
             "weight": 360,
@@ -312,7 +312,7 @@
           "weight": 165,
           "targetReps": 9,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 8 at 165 lb and 2 RIR; add one rep at same barbell load.",
           "lastSet": {
             "date": "2026-12-08",
             "weight": 165,
@@ -327,7 +327,7 @@
           "weight": 200,
           "targetReps": 10,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 9 at 200 lb and 2 RIR; add one rep on comparable machine.",
           "lastSet": {
             "date": "2026-12-08",
             "weight": 200,
@@ -342,7 +342,7 @@
           "weight": 150,
           "targetReps": 10,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 12 at 145 lb and 2 RIR reached ceiling; try 150 for 10 if available.",
           "lastSet": {
             "date": "2026-12-08",
             "weight": 145,
@@ -357,7 +357,7 @@
           "weight": 190,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 15 at 185 lb and 2 RIR reached ceiling; try 190 for 12 if available.",
           "lastSet": {
             "date": "2026-12-08",
             "weight": 185,
@@ -379,7 +379,7 @@
           "weight": 200,
           "targetReps": 11,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Final two sets 200 × 11 at 2 RIR; consolidate three sets at comparable load.",
           "lastSet": {
             "date": "2026-12-09",
             "weight": 200,
@@ -394,7 +394,7 @@
           "weight": 55,
           "targetReps": 15,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Last week 55 and 50 lb for 15 at 2 RIR; aim for 55 on both sets if form and RIR permit.",
           "lastSet": {
             "date": "2026-12-09",
             "weight": 50,
@@ -409,7 +409,7 @@
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Repeat last week's 30 minutes at 2.6 mph and 11.3% incline.",
           "durationMinutes": 30,
           "speedMph": 2.6,
           "inclinePercent": 11.3
@@ -426,7 +426,7 @@
           "weight": 160,
           "targetReps": 10,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 12 at 150 lb and 2 RIR reached ceiling; try 160 for 10 on comparable pulley.",
           "lastSet": {
             "date": "2026-12-10",
             "weight": 150,
@@ -441,7 +441,7 @@
           "weight": 85,
           "targetReps": 9,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Four sets of 10 at 85 lb per hand, final set 1 RIR; target 9 to restore 2 RIR.",
           "lastSet": {
             "date": "2026-12-10",
             "weight": 85,
@@ -456,7 +456,7 @@
           "weight": 205,
           "targetReps": 11,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 10 at 205 lb and 2 RIR; add one rep on comparable cable.",
           "lastSet": {
             "date": "2026-12-10",
             "weight": 205,
@@ -471,7 +471,7 @@
           "weight": 220,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 15 at 210 lb and 2 RIR reached ceiling; try 220 for 12 on comparable machine.",
           "lastSet": {
             "date": "2026-12-10",
             "weight": 210,
@@ -486,7 +486,7 @@
           "weight": 110,
           "targetReps": 19,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 18 at 110 lb and 2 RIR; add one rep on comparable machine.",
           "lastSet": {
             "date": "2026-12-10",
             "weight": 110,
@@ -501,7 +501,7 @@
           "weight": 90,
           "targetReps": 15,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "15 and 14 reps at 90 lb and 2 RIR; aim for 15 on both sets.",
           "lastSet": {
             "date": "2026-12-10",
             "weight": 90,
@@ -516,7 +516,7 @@
           "weight": 70,
           "targetReps": 15,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "15 and 14 reps at 70 lb and 2 RIR; aim for 15 on both sets.",
           "lastSet": {
             "date": "2026-12-10",
             "weight": 70,
@@ -538,7 +538,7 @@
           "weight": 90,
           "targetReps": 11,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 10 at 90 lb and 2 RIR; add one rep on comparable machine.",
           "lastSet": {
             "date": "2026-12-11",
             "weight": 90,
@@ -553,7 +553,7 @@
           "weight": 200,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 11 at 200 lb and 2 RIR; add one rep on comparable hack squat.",
           "lastSet": {
             "date": "2026-12-11",
             "weight": 200,
@@ -568,7 +568,7 @@
           "weight": 85,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 15 at 80 lb per leg and 2 RIR reached ceiling; try 85 for 12 if available.",
           "lastSet": {
             "date": "2026-12-11",
             "weight": 80,
@@ -583,7 +583,7 @@
           "weight": 150,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 15 at 145 lb and 2 RIR reached ceiling; try 150 for 12 if available.",
           "lastSet": {
             "date": "2026-12-11",
             "weight": 145,
@@ -598,7 +598,7 @@
           "weight": 320,
           "targetReps": 18,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "17 and 18 reps at 320 lb and 2 RIR; aim for 18 on both sets.",
           "lastSet": {
             "date": "2026-12-11",
             "weight": 320,
@@ -613,7 +613,7 @@
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Repeat last week's 10 minutes at 2.8 mph and 12% incline.",
           "durationMinutes": 10,
           "speedMph": 2.8,
           "inclinePercent": 12
@@ -630,7 +630,7 @@
           "weight": 65,
           "targetReps": 11,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 10 at 65 lb per hand and 2 RIR; add one rep.",
           "lastSet": {
             "date": "2026-12-12",
             "weight": 65,
@@ -645,7 +645,7 @@
           "weight": 35,
           "targetReps": 13,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 12 at 35 lb per hand and 2 RIR; add one rep.",
           "lastSet": {
             "date": "2026-12-12",
             "weight": 35,
@@ -660,7 +660,7 @@
           "weight": 70,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 11 at 70 lb total and 2 RIR; add one rep.",
           "lastSet": {
             "date": "2026-12-12",
             "weight": 70,
@@ -675,7 +675,7 @@
           "weight": 30,
           "targetReps": 12,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Three sets of 15 at 25 lb and 2 RIR reached ceiling; try 30 for 12 if available.",
           "lastSet": {
             "date": "2026-12-12",
             "weight": 25,
@@ -690,7 +690,7 @@
           "weight": 32.5,
           "targetReps": 15,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Two sets of 14 at 32.5 lb per hand and 2 RIR; add one rep.",
           "lastSet": {
             "date": "2026-12-12",
             "weight": 32.5,
@@ -705,7 +705,7 @@
           "weight": 85,
           "targetReps": 15,
           "increment": null,
-          "reason": "Progression from Dec 7–12 actual sets; maintain 2 RIR. Machine loads conditional on comparable equipment.",
+          "reason": "Final two sets 85 × 15 at 2 RIR; consolidate three sets at 85 on comparable cable.",
           "lastSet": {
             "date": "2026-12-12",
             "weight": 85,
