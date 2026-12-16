@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-80e53a34-28a5-4c0e-9be1-04fd41769382",
-  "updatedAt": "2026-12-15T21:02:19.214Z",
+  "revision": "ack-47e70541-e1e1-425c-97de-2cc036d4c7eb",
+  "updatedAt": "2026-12-16T12:36:37.288Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -178,56 +178,12 @@
     },
     {
       "id": "76051df4-ea3c-4625-9c0d-8d1f15d365da"
+    },
+    {
+      "id": "ba915fe7-04cf-4319-8be0-7cbdce3d1b14"
     }
   ],
   "workouts": [
-    {
-      "week": 9,
-      "day": 3,
-      "dayLabel": "Wednesday - Cardio + Core",
-      "exercises": [
-        {
-          "exerciseId": "w9d3new1",
-          "weight": 200,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Final two sets 200 × 11 at 2 RIR; consolidate three sets at comparable load.",
-          "lastSet": {
-            "date": "2026-12-09",
-            "weight": 200,
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d3e3",
-          "weight": 55,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Last week 55 and 50 lb for 15 at 2 RIR; aim for 55 on both sets if form and RIR permit.",
-          "lastSet": {
-            "date": "2026-12-09",
-            "weight": 50,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d3e1",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "Repeat last week's 30 minutes at 2.6 mph and 11.3% incline.",
-          "durationMinutes": 30,
-          "speedMph": 2.6,
-          "inclinePercent": 11.3
-        }
-      ]
-    },
     {
       "week": 9,
       "day": 4,
@@ -666,14 +622,61 @@
           }
         }
       ]
+    },
+    {
+      "week": 10,
+      "day": 3,
+      "dayLabel": "Wednesday - Cardio + Core",
+      "exercises": [
+        {
+          "exerciseId": "w10d3new1",
+          "weight": 200,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-09",
+            "weight": 200,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d3e3",
+          "weight": 55,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-09",
+            "weight": 50,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d3e1",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "durationMinutes": 30,
+          "speedMph": 2.6,
+          "inclinePercent": 11.3
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1690:V1702",
-    "verifiedAt": "2026-12-15T21:02:19.214Z",
+    "range": "'Workout Log'!A1703:V1708",
+    "verifiedAt": "2026-12-16T12:36:37.288Z",
     "sessionIds": [
-      "76051df4-ea3c-4625-9c0d-8d1f15d365da"
+      "ba915fe7-04cf-4319-8be0-7cbdce3d1b14"
     ]
   }
 }
