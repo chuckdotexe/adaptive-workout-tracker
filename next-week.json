@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-47e70541-e1e1-425c-97de-2cc036d4c7eb",
-  "updatedAt": "2026-12-16T12:36:37.288Z",
+  "revision": "ack-1ecc28ad-498e-4ac4-972e-66b2032d7b9a",
+  "updatedAt": "2026-12-17T11:16:29.892Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -181,121 +181,12 @@
     },
     {
       "id": "ba915fe7-04cf-4319-8be0-7cbdce3d1b14"
+    },
+    {
+      "id": "12c81851-ce7f-41be-893d-f66359060e3f"
     }
   ],
   "workouts": [
-    {
-      "week": 9,
-      "day": 4,
-      "dayLabel": "Thursday - Upper B — Back and Chest",
-      "exercises": [
-        {
-          "exerciseId": "w9d4e1",
-          "weight": 160,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "Three sets of 12 at 150 lb and 2 RIR reached ceiling; try 160 for 10 on comparable pulley.",
-          "lastSet": {
-            "date": "2026-12-10",
-            "weight": 150,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d4new1",
-          "weight": 85,
-          "targetReps": 9,
-          "increment": null,
-          "reason": "Four sets of 10 at 85 lb per hand, final set 1 RIR; target 9 to restore 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-10",
-            "weight": 85,
-            "reps": 10,
-            "rir": 1,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w9d4new2",
-          "weight": 205,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Three sets of 10 at 205 lb and 2 RIR; add one rep on comparable cable.",
-          "lastSet": {
-            "date": "2026-12-10",
-            "weight": 205,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d4new3",
-          "weight": 220,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Two sets of 15 at 210 lb and 2 RIR reached ceiling; try 220 for 12 on comparable machine.",
-          "lastSet": {
-            "date": "2026-12-10",
-            "weight": 210,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d4e5",
-          "weight": 110,
-          "targetReps": 19,
-          "increment": null,
-          "reason": "Three sets of 18 at 110 lb and 2 RIR; add one rep on comparable machine.",
-          "lastSet": {
-            "date": "2026-12-10",
-            "weight": 110,
-            "reps": 18,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d4e6",
-          "weight": 90,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "15 and 14 reps at 90 lb and 2 RIR; aim for 15 on both sets.",
-          "lastSet": {
-            "date": "2026-12-10",
-            "weight": 90,
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d4new4",
-          "weight": 70,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "15 and 14 reps at 70 lb and 2 RIR; aim for 15 on both sets.",
-          "lastSet": {
-            "date": "2026-12-10",
-            "weight": 70,
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 9,
       "day": 5,
@@ -669,14 +560,126 @@
           "inclinePercent": 11.3
         }
       ]
+    },
+    {
+      "week": 10,
+      "day": 4,
+      "dayLabel": "Thursday - Upper B — Back and Chest",
+      "exercises": [
+        {
+          "exerciseId": "w10d4e1",
+          "weight": 160,
+          "targetReps": 10,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 150,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d4new1",
+          "weight": 85,
+          "targetReps": 9,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 85,
+            "reps": 10,
+            "rir": 1,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w10d4new2",
+          "weight": 205,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 205,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d4new3",
+          "weight": 220,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 210,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d4e5",
+          "weight": 110,
+          "targetReps": 19,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 110,
+            "reps": 18,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d4e6",
+          "weight": 90,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 90,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d4new4",
+          "weight": 70,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-10",
+            "weight": 70,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1703:V1708",
-    "verifiedAt": "2026-12-16T12:36:37.288Z",
+    "range": "'Workout Log'!A1709:V1727",
+    "verifiedAt": "2026-12-17T11:16:29.892Z",
     "sessionIds": [
-      "ba915fe7-04cf-4319-8be0-7cbdce3d1b14"
+      "12c81851-ce7f-41be-893d-f66359060e3f"
     ]
   }
 }
