@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-1ecc28ad-498e-4ac4-972e-66b2032d7b9a",
-  "updatedAt": "2026-12-17T11:16:29.892Z",
+  "revision": "ack-45a46225-1b7f-4077-aa7f-5cd52d53d319",
+  "updatedAt": "2026-12-18T12:04:00.002Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -184,101 +184,12 @@
     },
     {
       "id": "12c81851-ce7f-41be-893d-f66359060e3f"
+    },
+    {
+      "id": "3d91164e-2663-40d8-9771-7faade27979f"
     }
   ],
   "workouts": [
-    {
-      "week": 9,
-      "day": 5,
-      "dayLabel": "Friday - Lower B — Glute Emphasis",
-      "exercises": [
-        {
-          "exerciseId": "w9d5new1",
-          "weight": 90,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Three sets of 10 at 90 lb and 2 RIR; add one rep on comparable machine.",
-          "lastSet": {
-            "date": "2026-12-11",
-            "weight": 90,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d5e1",
-          "weight": 200,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Two sets of 11 at 200 lb and 2 RIR; add one rep on comparable hack squat.",
-          "lastSet": {
-            "date": "2026-12-11",
-            "weight": 200,
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d5new2",
-          "weight": 85,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Two sets of 15 at 80 lb per leg and 2 RIR reached ceiling; try 85 for 12 if available.",
-          "lastSet": {
-            "date": "2026-12-11",
-            "weight": 80,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per leg"
-          }
-        },
-        {
-          "exerciseId": "w9d5e3",
-          "weight": 150,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Two sets of 15 at 145 lb and 2 RIR reached ceiling; try 150 for 12 if available.",
-          "lastSet": {
-            "date": "2026-12-11",
-            "weight": 145,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d5e5",
-          "weight": 320,
-          "targetReps": 18,
-          "increment": null,
-          "reason": "17 and 18 reps at 320 lb and 2 RIR; aim for 18 on both sets.",
-          "lastSet": {
-            "date": "2026-12-11",
-            "weight": 320,
-            "reps": 18,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d5e7",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "Repeat last week's 10 minutes at 2.8 mph and 12% incline.",
-          "durationMinutes": 10,
-          "speedMph": 2.8,
-          "inclinePercent": 12
-        }
-      ]
-    },
     {
       "week": 9,
       "day": 6,
@@ -672,14 +583,106 @@
           }
         }
       ]
+    },
+    {
+      "week": 10,
+      "day": 5,
+      "dayLabel": "Friday - Lower B — Glute Emphasis",
+      "exercises": [
+        {
+          "exerciseId": "w10d5new1",
+          "weight": 90,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 90,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d5e1",
+          "weight": 200,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 200,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d5new2",
+          "weight": 85,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 80,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per leg"
+          }
+        },
+        {
+          "exerciseId": "w10d5e3",
+          "weight": 150,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 145,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d5e5",
+          "weight": 320,
+          "targetReps": 18,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-11",
+            "weight": 320,
+            "reps": 18,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d5e7",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "durationMinutes": 10,
+          "speedMph": 2.8,
+          "inclinePercent": 12
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1709:V1727",
-    "verifiedAt": "2026-12-17T11:16:29.892Z",
+    "range": "'Workout Log'!A1728:V1739",
+    "verifiedAt": "2026-12-18T12:04:00.002Z",
     "sessionIds": [
-      "12c81851-ce7f-41be-893d-f66359060e3f"
+      "3d91164e-2663-40d8-9771-7faade27979f"
     ]
   }
 }
