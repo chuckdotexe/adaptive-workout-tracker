@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-45a46225-1b7f-4077-aa7f-5cd52d53d319",
-  "updatedAt": "2026-12-18T12:04:00.002Z",
+  "revision": "ack-bb1b6f1c-bcc9-41a3-94c5-f87cb50f7098",
+  "updatedAt": "2026-12-19T20:03:31.349Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -187,106 +187,12 @@
     },
     {
       "id": "3d91164e-2663-40d8-9771-7faade27979f"
+    },
+    {
+      "id": "205016f4-b2ba-4507-b3db-93eaf9255c48"
     }
   ],
   "workouts": [
-    {
-      "week": 9,
-      "day": 6,
-      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
-      "exercises": [
-        {
-          "exerciseId": "w9d6new1",
-          "weight": 65,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Three sets of 10 at 65 lb per hand and 2 RIR; add one rep.",
-          "lastSet": {
-            "date": "2026-12-12",
-            "weight": 65,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w9d6e11",
-          "weight": 35,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "Three sets of 12 at 35 lb per hand and 2 RIR; add one rep.",
-          "lastSet": {
-            "date": "2026-12-12",
-            "weight": 35,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w9d6e4",
-          "weight": 70,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Three sets of 11 at 70 lb total and 2 RIR; add one rep.",
-          "lastSet": {
-            "date": "2026-12-12",
-            "weight": 70,
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d6e7",
-          "weight": 30,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Three sets of 15 at 25 lb and 2 RIR reached ceiling; try 30 for 12 if available.",
-          "lastSet": {
-            "date": "2026-12-12",
-            "weight": 25,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w9d6e8",
-          "weight": 32.5,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Two sets of 14 at 32.5 lb per hand and 2 RIR; add one rep.",
-          "lastSet": {
-            "date": "2026-12-12",
-            "weight": 32.5,
-            "reps": 14,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w9d6e10",
-          "weight": 85,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Final two sets 85 × 15 at 2 RIR; consolidate three sets at 85 on comparable cable.",
-          "lastSet": {
-            "date": "2026-12-12",
-            "weight": 85,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 10,
       "day": 1,
@@ -675,14 +581,111 @@
           "inclinePercent": 12
         }
       ]
+    },
+    {
+      "week": 10,
+      "day": 6,
+      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
+      "exercises": [
+        {
+          "exerciseId": "w10d6new1",
+          "weight": 65,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 65,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w10d6e11",
+          "weight": 35,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 35,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w10d6e4",
+          "weight": 70,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 70,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d6e7",
+          "weight": 30,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 25,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w10d6e8",
+          "weight": 32.5,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 32.5,
+            "reps": 14,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w10d6e10",
+          "weight": 85,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-12",
+            "weight": 85,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1728:V1739",
-    "verifiedAt": "2026-12-18T12:04:00.002Z",
+    "range": "'Workout Log'!A1740:V1757",
+    "verifiedAt": "2026-12-19T20:03:31.349Z",
     "sessionIds": [
-      "3d91164e-2663-40d8-9771-7faade27979f"
+      "205016f4-b2ba-4507-b3db-93eaf9255c48"
     ]
   }
 }
