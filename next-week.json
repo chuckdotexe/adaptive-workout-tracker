@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-8fe2ee60-a3d1-4c19-8fff-22c53fb4fc32",
-  "updatedAt": "2026-12-23T15:20:08.242Z",
+  "revision": "ack-4bfcbdf5-8017-4678-867e-09fcb962738d",
+  "updatedAt": "2026-12-24T13:27:30.802Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -199,101 +199,12 @@
     },
     {
       "id": "157d77fe-93fa-4c79-b34d-82332710f5bb"
+    },
+    {
+      "id": "8b05b8e2-dfe0-4ec0-99a9-49e288b945b4"
     }
   ],
   "workouts": [
-    {
-      "week": 10,
-      "day": 5,
-      "dayLabel": "Friday - Lower B — Glute Emphasis",
-      "exercises": [
-        {
-          "exerciseId": "w10d5new1",
-          "weight": 90,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Dec 18: 90×11 @2 RIR, 90×11 @2 RIR, 90×11 @2 RIR. Set goal to 90×12; stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-18",
-            "weight": 90,
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w10d5e1",
-          "weight": 200,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "Dec 18: 200×12 @2 RIR, 200×12 @2 RIR. Set goal to 200×13; stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-18",
-            "weight": 200,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w10d5new2",
-          "weight": 85,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "Dec 18: 85×12 @2 RIR, 85×12 @2 RIR. Set goal to 85×13; stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-18",
-            "weight": 85,
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per leg"
-          }
-        },
-        {
-          "exerciseId": "w10d5e3",
-          "weight": 150,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Dec 18: 150×10 @2 RIR, 150×10 @2 RIR. Aim 11 rather than stale 12 at 150; build at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-18",
-            "weight": 150,
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w10d5e5",
-          "weight": 340,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "Dec 18: 320×20 @2 RIR, 320×20 @2 RIR. Conditional load trial 340×15 if increment available; otherwise retain 320 and build reps within the range at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-18",
-            "weight": 320,
-            "reps": 20,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w10d5e7",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "Dec 18: 15 min; Speed 2.8 mph; Incline 12%. Keep programmed cardio duration/intensity; no increase this week.",
-          "durationMinutes": 10,
-          "speedMph": 2.8,
-          "inclinePercent": 12
-        }
-      ]
-    },
     {
       "week": 10,
       "day": 6,
@@ -743,14 +654,106 @@
           }
         }
       ]
+    },
+    {
+      "week": 11,
+      "day": 5,
+      "dayLabel": "Friday - Lower B — Glute Emphasis",
+      "exercises": [
+        {
+          "exerciseId": "w11d5new1",
+          "weight": 90,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-18",
+            "weight": 90,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w11d5e1",
+          "weight": 200,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-18",
+            "weight": 200,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w11d5new2",
+          "weight": 85,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-18",
+            "weight": 85,
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per leg"
+          }
+        },
+        {
+          "exerciseId": "w11d5e3",
+          "weight": 150,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-18",
+            "weight": 150,
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w11d5e5",
+          "weight": 340,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-18",
+            "weight": 320,
+            "reps": 20,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w11d5e7",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "durationMinutes": 10,
+          "speedMph": 2.8,
+          "inclinePercent": 12
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1794:V1813",
-    "verifiedAt": "2026-12-23T15:20:08.242Z",
+    "range": "'Workout Log'!A1814:V1825",
+    "verifiedAt": "2026-12-24T13:27:30.802Z",
     "sessionIds": [
-      "157d77fe-93fa-4c79-b34d-82332710f5bb"
+      "8b05b8e2-dfe0-4ec0-99a9-49e288b945b4"
     ]
   }
 }
