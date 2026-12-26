@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-4bfcbdf5-8017-4678-867e-09fcb962738d",
-  "updatedAt": "2026-12-24T13:27:30.802Z",
+  "revision": "ack-9d53a9de-26e8-43ce-bb43-64e6719d97d5",
+  "updatedAt": "2026-12-26T14:49:28.991Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -202,106 +202,12 @@
     },
     {
       "id": "8b05b8e2-dfe0-4ec0-99a9-49e288b945b4"
+    },
+    {
+      "id": "46f36e4f-dd27-4bde-8bfd-73749a7bea51"
     }
   ],
   "workouts": [
-    {
-      "week": 10,
-      "day": 6,
-      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
-      "exercises": [
-        {
-          "exerciseId": "w10d6new1",
-          "weight": 65,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "Dec 19: 65×11 @2 RIR, 65×11 @2 RIR, 65×9 @2 RIR. Hold 65×11 as a suggested goal; stop at 2 RIR and allow later-set rep drop.",
-          "lastSet": {
-            "date": "2026-12-19",
-            "weight": 65,
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w10d6e11",
-          "weight": 35,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "Dec 19: 35×13 @2 RIR, 35×13 @2 RIR, 35×13 @2 RIR. Set goal to 35×14; stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-19",
-            "weight": 35,
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w10d6e4",
-          "weight": 70,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Dec 19: 70×12 @2 RIR, 70×12 @2 RIR, 70×12 @1 RIR. Hold 70×12 as a suggested goal; stop at 2 RIR even if fewer reps are achieved.",
-          "lastSet": {
-            "date": "2026-12-19",
-            "weight": 70,
-            "reps": 12,
-            "rir": 1,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w10d6e7",
-          "weight": 30,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "Dec 19: 30×12 @2 RIR, 30×12 @2 RIR, 30×11 @2 RIR. Set goal to 30×13; stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-19",
-            "weight": 30,
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w10d6e8",
-          "weight": 35,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Dec 19: 32.5×15 @2 RIR, 32.5×15 @2 RIR. Conditional load trial 35×12 if increment available; otherwise retain 32.5 and build reps within the range at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-19",
-            "weight": 32.5,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w10d6e10",
-          "weight": 90,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "Dec 19: 85×15 @2 RIR, 85×15 @2 RIR, 85×15 @2 RIR. Conditional load trial 90×12 if increment available; otherwise retain 85 and build reps within the range at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-19",
-            "weight": 85,
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 11,
       "day": 1,
@@ -746,14 +652,111 @@
           "inclinePercent": 12
         }
       ]
+    },
+    {
+      "week": 11,
+      "day": 6,
+      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
+      "exercises": [
+        {
+          "exerciseId": "w11d6new1",
+          "weight": 65,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-19",
+            "weight": 65,
+            "reps": 9,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w11d6e11",
+          "weight": 35,
+          "targetReps": 14,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-19",
+            "weight": 35,
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w11d6e4",
+          "weight": 70,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-19",
+            "weight": 70,
+            "reps": 12,
+            "rir": 1,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w11d6e7",
+          "weight": 30,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-19",
+            "weight": 30,
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w11d6e8",
+          "weight": 35,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-19",
+            "weight": 32.5,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w11d6e10",
+          "weight": 90,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-19",
+            "weight": 85,
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1814:V1825",
-    "verifiedAt": "2026-12-24T13:27:30.802Z",
+    "range": "'Workout Log'!A1826:V1842",
+    "verifiedAt": "2026-12-26T14:49:28.991Z",
     "sessionIds": [
-      "8b05b8e2-dfe0-4ec0-99a9-49e288b945b4"
+      "46f36e4f-dd27-4bde-8bfd-73749a7bea51"
     ]
   }
 }
