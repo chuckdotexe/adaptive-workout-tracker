@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-9d53a9de-26e8-43ce-bb43-64e6719d97d5",
-  "updatedAt": "2026-12-26T14:49:28.991Z",
+  "revision": "ack-b68358c8-6662-4de6-a896-6c534f1f3a79",
+  "updatedAt": "2026-12-26T14:50:11.042Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -205,6 +205,9 @@
     },
     {
       "id": "46f36e4f-dd27-4bde-8bfd-73749a7bea51"
+    },
+    {
+      "id": "1a51e14b-150f-4849-9b7f-a673b2403bba"
     }
   ],
   "workouts": [
@@ -753,10 +756,10 @@
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1826:V1842",
-    "verifiedAt": "2026-12-26T14:49:28.991Z",
+    "range": "'Workout Log'!A1843:V1848",
+    "verifiedAt": "2026-12-26T14:50:11.042Z",
     "sessionIds": [
-      "46f36e4f-dd27-4bde-8bfd-73749a7bea51"
+      "1a51e14b-150f-4849-9b7f-a673b2403bba"
     ]
   }
 }
