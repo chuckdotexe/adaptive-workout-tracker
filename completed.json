@@ -317,6 +317,145 @@
           "increment": null
         }
       ]
+    },
+    {
+      "id": "1a51e14b-150f-4849-9b7f-a673b2403bba",
+      "week": 10,
+      "day": 3,
+      "date": "2026-12-26",
+      "status": "finished",
+      "sets": [
+        {
+          "id": "eecd857e-3abf-4d55-8dd7-c7ee0ae155e9",
+          "notes": "",
+          "created": "2026-12-26T13:25:46.523Z",
+          "weight": 55,
+          "reps": 13,
+          "rir": 2,
+          "exerciseId": "w10d3e3",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "a10db628-964f-4765-86a6-b2f969385977",
+          "notes": "",
+          "created": "2026-12-26T13:27:20.317Z",
+          "weight": 55,
+          "reps": 13,
+          "rir": 2,
+          "exerciseId": "w10d3e3",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "b5b6802d-0ee5-4f15-94f8-733c1a45a907",
+          "notes": "",
+          "created": "2026-12-26T13:28:43.824Z",
+          "weight": 200,
+          "reps": 9,
+          "rir": 2,
+          "exerciseId": "w10d3new1",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "169c82d8-cb6f-46dc-b1ce-ebcff7fe5b94",
+          "notes": "",
+          "created": "2026-12-26T13:31:20.365Z",
+          "weight": 200,
+          "reps": 9,
+          "rir": 2,
+          "exerciseId": "w10d3new1",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "5026530d-8c79-41cb-a0c7-3a47b3f6a028",
+          "notes": "",
+          "created": "2026-12-26T13:35:01.767Z",
+          "weight": 200,
+          "reps": 10,
+          "rir": 2,
+          "exerciseId": "w10d3new1",
+          "unit": "lb",
+          "loadSemantics": "",
+          "rpe": 8,
+          "rpeSource": "derived"
+        },
+        {
+          "id": "bf3b4c67-9dbe-4642-bb41-d57b7dbf2a7d",
+          "notes": "",
+          "created": "2026-12-26T14:08:04.392Z",
+          "kind": "cardio",
+          "durationMinutes": 30,
+          "speedMph": 2.6,
+          "inclinePercent": 11,
+          "reps": 0,
+          "weight": null,
+          "rir": null,
+          "exerciseId": "w10d3e1",
+          "unit": "",
+          "loadSemantics": "",
+          "rpe": null,
+          "rpeSource": "missing"
+        }
+      ],
+      "decisions": {},
+      "increments": {},
+      "elapsedSeconds": 2664.66,
+      "timerStartedAt": null,
+      "durationMinutes": 44.41,
+      "submittedAt": "2026-12-26T14:08:05.828Z",
+      "planRevision": "ack-4bfcbdf5-8017-4678-867e-09fcb962738d",
+      "prescriptions": [
+        {
+          "exerciseId": "w10d3new1",
+          "name": "Machine Abdominal Crunch",
+          "sets": 3,
+          "minReps": 8,
+          "maxReps": 12,
+          "weight": 200,
+          "targetReps": 8,
+          "rirMin": 2,
+          "rirMax": 2,
+          "loadSemantics": "",
+          "increment": null
+        },
+        {
+          "exerciseId": "w10d3e3",
+          "name": "Cable Woodchop",
+          "sets": 2,
+          "minReps": 12,
+          "maxReps": 15,
+          "weight": 55,
+          "targetReps": 12,
+          "rirMin": 2,
+          "rirMax": 2,
+          "loadSemantics": "",
+          "increment": null
+        },
+        {
+          "exerciseId": "w10d3e1",
+          "name": "Incline Treadmill Walk",
+          "sets": 1,
+          "minReps": 1,
+          "maxReps": 1,
+          "weight": null,
+          "targetReps": 1,
+          "rirMin": null,
+          "rirMax": null,
+          "loadSemantics": "",
+          "increment": null
+        }
+      ]
     }
   ]
 }
