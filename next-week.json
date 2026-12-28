@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-b68358c8-6662-4de6-a896-6c534f1f3a79",
-  "updatedAt": "2026-12-26T14:50:11.042Z",
+  "revision": "week-11-review-2026-12-28-114421",
+  "updatedAt": "2026-12-28T11:44:21.161Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -221,11 +221,12 @@
           "weight": 255,
           "targetReps": 5,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-21: 255×5 @2 RIR, 255×5 @2 RIR, 255×5 @2 RIR, 255×5 @2 RIR. Consolidate four sets of 5; try a sixth only if it still leaves 2 RIR. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-14",
+            "date": "2026-12-21",
             "weight": 255,
-            "reps": 4,
+            "unit": "lb",
+            "reps": 5,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -234,13 +235,14 @@
         {
           "exerciseId": "w11d1new1",
           "weight": 75,
-          "targetReps": 8,
+          "targetReps": 9,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-21: 75×8 @2 RIR, 75×8 @2 RIR, 75×8 @2 RIR, 75×8 @2 RIR. Build reps at the demonstrated heavier load. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-14",
-            "weight": 70,
-            "reps": 10,
+            "date": "2026-12-21",
+            "weight": 75,
+            "unit": "lb",
+            "reps": 8,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -249,13 +251,14 @@
         {
           "exerciseId": "w11d1e3",
           "weight": 200,
-          "targetReps": 11,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-21: 200×11 @2 RIR, 200×11 @2 RIR, 200×11 @2 RIR. Build toward the rep ceiling. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-14",
+            "date": "2026-12-21",
             "weight": 200,
-            "reps": 10,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -264,13 +267,14 @@
         {
           "exerciseId": "w11d1e4",
           "weight": 170,
-          "targetReps": 11,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-21: 170×11 @2 RIR, 170×11 @2 RIR, 170×11 @2 RIR. Build toward the rep ceiling. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-14",
+            "date": "2026-12-21",
             "weight": 170,
-            "reps": 10,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -279,13 +283,14 @@
         {
           "exerciseId": "w11d1e5",
           "weight": 20,
-          "targetReps": 16,
+          "targetReps": 17,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-21: 20×16 @2 RIR, 20×16 @2 RIR, 20×16 @2 RIR. Build one rep where available with no body swing. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-14",
+            "date": "2026-12-21",
             "weight": 20,
-            "reps": 15,
+            "unit": "lb",
+            "reps": 16,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -296,10 +301,11 @@
           "weight": 80,
           "targetReps": 10,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-21: 80×10 @2 RIR, 80×9 @2 RIR. Consolidate both sets at 10 with comfortable elbows. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-14",
+            "date": "2026-12-21",
             "weight": 80,
+            "unit": "lb",
             "reps": 9,
             "rir": 2,
             "bodyweight": false,
@@ -311,11 +317,12 @@
           "weight": 40,
           "targetReps": 14,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-21: 40×14 @2 RIR, 40×15 @2 RIR. Consolidate both sets at 14–15 before increasing. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-14",
+            "date": "2026-12-21",
             "weight": 40,
-            "reps": 13,
+            "unit": "lb",
+            "reps": 15,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -331,13 +338,14 @@
         {
           "exerciseId": "w11d2new1",
           "weight": 360,
-          "targetReps": 11,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-22: 360×11 @2 RIR, 360×11 @2 RIR, 360×11 @2 RIR. Build toward three sets of 12. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-15",
+            "date": "2026-12-22",
             "weight": 360,
-            "reps": 10,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -345,13 +353,14 @@
         },
         {
           "exerciseId": "w11d2e2",
-          "weight": 165,
+          "weight": 175,
           "targetReps": 10,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-22: 175×9 @2 RIR, 175×9 @2 RIR, 175×9 @2 RIR. Adopt the demonstrated 175 lb; aim for 10 only with a controlled 3-second eccentric and consistent ROM. No further load increase. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-15",
-            "weight": 165,
+            "date": "2026-12-22",
+            "weight": 175,
+            "unit": "lb",
             "reps": 9,
             "rir": 2,
             "bodyweight": false,
@@ -361,13 +370,14 @@
         {
           "exerciseId": "w11d2new2",
           "weight": 200,
-          "targetReps": 10,
+          "targetReps": 11,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-22: 200×10 @2 RIR, 200×10 @2 RIR, 200×10 @2 RIR. Build reps on the same machine; do not equate other machines. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "weight": 200,
-            "reps": 9,
+            "unit": "lb",
+            "reps": 10,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -378,11 +388,12 @@
           "weight": 150,
           "targetReps": 11,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-22: 150×11 @2 RIR, 150×10 @2 RIR. Consolidate both sets at 11. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-15",
+            "date": "2026-12-24",
             "weight": 150,
-            "reps": 10,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -391,13 +402,14 @@
         {
           "exerciseId": "w11d2e4",
           "weight": 190,
-          "targetReps": 13,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-22: 190×13 @2 RIR, 190×13 @2 RIR. Build toward 15 with a controlled stretch. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-15",
+            "date": "2026-12-22",
             "weight": 190,
-            "reps": 12,
+            "unit": "lb",
+            "reps": 13,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -413,13 +425,14 @@
         {
           "exerciseId": "w11d3new1",
           "weight": 200,
-          "targetReps": 12,
+          "targetReps": 10,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 200×9 @2 RIR, 200×9 @2 RIR, 200×10 @2 RIR. Reduce the stale goal of 12 after the holiday session; aim for 10 without increasing load. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-16",
+            "date": "2026-12-26",
             "weight": 200,
-            "reps": 11,
+            "unit": "lb",
+            "reps": 10,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -427,14 +440,15 @@
         },
         {
           "exerciseId": "w11d3e3",
-          "weight": 60,
-          "targetReps": 12,
+          "weight": 55,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 55×13 @2 RIR, 55×13 @2 RIR. Use the demonstrated 55 lb rather than untested 60; build toward 15 per side. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-16",
+            "date": "2026-12-26",
             "weight": 55,
-            "reps": 15,
+            "unit": "lb",
+            "reps": 13,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -445,10 +459,22 @@
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 30 min at 2.6 mph, 11% incline. Maintain 30 min at 2.6 mph and 11% incline, conversational pace; reduce incline if foot discomfort or effort rises.",
           "durationMinutes": 30,
           "speedMph": 2.6,
-          "inclinePercent": 11.3
+          "inclinePercent": 11.3,
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": null,
+            "reps": 0,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "cardio",
+            "kind": "cardio",
+            "durationMinutes": 30,
+            "speedMph": 2.6,
+            "inclinePercent": 11
+          }
         }
       ]
     },
@@ -460,13 +486,14 @@
         {
           "exerciseId": "w11d4e1",
           "weight": 160,
-          "targetReps": 11,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-23: 160×11 @2 RIR, 160×11 @2 RIR, 160×11 @2 RIR. Build toward three sets of 12. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-17",
+            "date": "2026-12-23",
             "weight": 160,
-            "reps": 10,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -477,10 +504,11 @@
           "weight": 85,
           "targetReps": 11,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-23: 85×11 @2 RIR, 85×11 @2 RIR, 85×11 @2 RIR, 85×10 @2 RIR. Consolidate four sets of 11 before increasing load; weight per hand. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-17",
+            "date": "2026-12-23",
             "weight": 85,
+            "unit": "lb",
             "reps": 10,
             "rir": 2,
             "bodyweight": false,
@@ -492,10 +520,11 @@
           "weight": 205,
           "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-23: 205×11 @2 RIR, 205×11 @2 RIR, 205×11 @2 RIR. Build toward three sets of 12. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-17",
+            "date": "2026-12-23",
             "weight": 205,
+            "unit": "lb",
             "reps": 11,
             "rir": 2,
             "bodyweight": false,
@@ -504,13 +533,14 @@
         },
         {
           "exerciseId": "w11d4new3",
-          "weight": 220,
-          "targetReps": 12,
+          "weight": 230,
+          "targetReps": 13,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-23: 230×12 @2 RIR, 230×12 @2 RIR. Adopt demonstrated 230 lb instead of stale 220; build reps. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-17",
-            "weight": 220,
+            "date": "2026-12-23",
+            "weight": 230,
+            "unit": "lb",
             "reps": 12,
             "rir": 2,
             "bodyweight": false,
@@ -519,13 +549,14 @@
         },
         {
           "exerciseId": "w11d4e5",
-          "weight": 120,
+          "weight": 130,
           "targetReps": 19,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-23: 130×20 @2 RIR, 130×20 @2 RIR, 130×18 @2 RIR. Adopt demonstrated 130 lb instead of stale 120; focus on consistency, not extra load. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-17",
-            "weight": 120,
+            "date": "2026-12-23",
+            "weight": 130,
+            "unit": "lb",
             "reps": 18,
             "rir": 2,
             "bodyweight": false,
@@ -534,14 +565,15 @@
         },
         {
           "exerciseId": "w11d4e6",
-          "weight": 95,
-          "targetReps": 12,
+          "weight": 100,
+          "targetReps": 13,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-23: 100×12 @2 RIR, 100×12 @2 RIR. Adopt demonstrated 100 lb machine setting instead of stale 95; build reps. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-17",
-            "weight": 90,
-            "reps": 15,
+            "date": "2026-12-23",
+            "weight": 100,
+            "unit": "lb",
+            "reps": 12,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -550,13 +582,14 @@
         {
           "exerciseId": "w11d4new4",
           "weight": 75,
-          "targetReps": 12,
+          "targetReps": 13,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-23: 75×13 @2 RIR, 75×12 @2 RIR. Consolidate both sets at 13. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-17",
-            "weight": 70,
-            "reps": 15,
+            "date": "2026-12-23",
+            "weight": 75,
+            "unit": "lb",
+            "reps": 12,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -572,13 +605,14 @@
         {
           "exerciseId": "w11d5new1",
           "weight": 90,
-          "targetReps": 12,
+          "targetReps": 13,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-24: 90×12 @2 RIR, 90×12 @2 RIR, 90×12 @2 RIR. Build reps at the established load. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-18",
+            "date": "2026-12-24",
             "weight": 90,
-            "reps": 11,
+            "unit": "lb",
+            "reps": 12,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -587,13 +621,14 @@
         {
           "exerciseId": "w11d5e1",
           "weight": 200,
-          "targetReps": 13,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-24: 200×13 @2 RIR, 200×13 @2 RIR. Build toward two sets of 15 before attempting a heavier load. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-18",
+            "date": "2026-12-24",
             "weight": 200,
-            "reps": 12,
+            "unit": "lb",
+            "reps": 13,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -602,13 +637,14 @@
         {
           "exerciseId": "w11d5new2",
           "weight": 85,
-          "targetReps": 13,
+          "targetReps": 15,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-24: 85×13 @4 RIR, 85×15 @2 RIR. First set had headroom and final set reached 15; aim for both at 15 per leg, then reassess. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-18",
+            "date": "2026-12-24",
             "weight": 85,
-            "reps": 12,
+            "unit": "lb",
+            "reps": 15,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "per leg"
@@ -617,13 +653,14 @@
         {
           "exerciseId": "w11d5e3",
           "weight": 150,
-          "targetReps": 11,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-24: 150×11 @2 RIR, 150×11 @2 RIR. Build reps at established load. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-18",
+            "date": "2026-12-24",
             "weight": 150,
-            "reps": 10,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -632,13 +669,14 @@
         {
           "exerciseId": "w11d5e5",
           "weight": 340,
-          "targetReps": 15,
+          "targetReps": 17,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-24: 340×16 @2 RIR, 340×16 @2 RIR. Consolidate demonstrated 340 lb and build reps. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-18",
-            "weight": 320,
-            "reps": 20,
+            "date": "2026-12-24",
+            "weight": 340,
+            "unit": "lb",
+            "reps": 16,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -649,10 +687,22 @@
           "weight": null,
           "targetReps": 1,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-24: 10 min at 2.7 mph, 13% incline. Maintain planned 10 min at 2.8 mph and 12% incline; lower intensity if needed to maintain comfortable pace.",
           "durationMinutes": 10,
           "speedMph": 2.8,
-          "inclinePercent": 12
+          "inclinePercent": 12,
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": null,
+            "reps": 0,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "cardio",
+            "kind": "cardio",
+            "durationMinutes": 30,
+            "speedMph": 2.6,
+            "inclinePercent": 11
+          }
         }
       ]
     },
@@ -664,13 +714,14 @@
         {
           "exerciseId": "w11d6new1",
           "weight": 65,
-          "targetReps": 11,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 65×11 @2 RIR, 65×11 @2 RIR, 65×11 @2 RIR. Build toward three sets of 12 per hand; avoid adding load. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-19",
+            "date": "2026-12-26",
             "weight": 65,
-            "reps": 9,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "per hand"
@@ -679,13 +730,14 @@
         {
           "exerciseId": "w11d6e11",
           "weight": 35,
-          "targetReps": 14,
+          "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 35×14 @2 RIR, 35×11 @2 RIR, 35×11 @2 RIR. Reduce stale goal of 14 to 12; if 35 lb cannot deliver 12 controlled reps at 2 RIR, use the next lighter available dumbbell. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-19",
+            "date": "2026-12-26",
             "weight": 35,
-            "reps": 13,
+            "unit": "lb",
+            "reps": 11,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "per hand"
@@ -696,12 +748,13 @@
           "weight": 70,
           "targetReps": 12,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 70×13 @2 RIR, 70×12 @2 RIR, 70×11 @2 RIR. Consolidate 12 reps without grinding; reduce reps if needed to maintain 2 RIR. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-19",
+            "date": "2026-12-26",
             "weight": 70,
-            "reps": 12,
-            "rir": 1,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
           }
@@ -711,11 +764,12 @@
           "weight": 30,
           "targetReps": 13,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 30×13 @2 RIR, 30×13 @2 RIR, 30×12 @2 RIR. Build toward three sets of 13 per side without sacrificing form. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-19",
+            "date": "2026-12-26",
             "weight": 30,
-            "reps": 11,
+            "unit": "lb",
+            "reps": 12,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
@@ -724,13 +778,14 @@
         {
           "exerciseId": "w11d6e8",
           "weight": 35,
-          "targetReps": 12,
+          "targetReps": 14,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 35×13 @2 RIR, 35×13 @2 RIR. Build toward two sets of 14 per hand. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-19",
-            "weight": 32.5,
-            "reps": 15,
+            "date": "2026-12-26",
+            "weight": 35,
+            "unit": "lb",
+            "reps": 13,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "per hand"
@@ -739,13 +794,14 @@
         {
           "exerciseId": "w11d6e10",
           "weight": 90,
-          "targetReps": 12,
+          "targetReps": 13,
           "increment": null,
-          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "reason": "2026-12-26: 90×12 @2 RIR, 90×13 @2 RIR, 90×13 @2 RIR. Consolidate all three sets at 13 with controlled spinal flexion. Stop at 2 RIR.",
           "lastSet": {
-            "date": "2026-12-19",
-            "weight": 85,
-            "reps": 15,
+            "date": "2026-12-26",
+            "weight": 90,
+            "unit": "lb",
+            "reps": 13,
             "rir": 2,
             "bodyweight": false,
             "loadSemantics": "total"
