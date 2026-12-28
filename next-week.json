@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "week-11-review-2026-12-28-114421",
-  "updatedAt": "2026-12-28T11:44:21.161Z",
+  "revision": "week-11-lateral-raise-swap-20261228115315764",
+  "updatedAt": "2026-12-28T11:53:15.764Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -282,19 +282,10 @@
         },
         {
           "exerciseId": "w11d1e5",
-          "weight": 20,
-          "targetReps": 17,
+          "weight": null,
+          "targetReps": 15,
           "increment": null,
-          "reason": "2026-12-21: 20×16 @2 RIR, 20×16 @2 RIR, 20×16 @2 RIR. Build one rep where available with no body swing. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-21",
-            "weight": 20,
-            "unit": "lb",
-            "reps": 16,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
+          "reason": "New machine lateral raise; no comparable machine-specific history found. Establish a comfortable starting load for 12–20 controlled repetitions, aiming for 15 at 2 RIR."
         },
         {
           "exerciseId": "w11d1e6",
@@ -729,18 +720,18 @@
         },
         {
           "exerciseId": "w11d6e11",
-          "weight": 35,
-          "targetReps": 12,
+          "weight": 20,
+          "targetReps": 16,
           "increment": null,
-          "reason": "2026-12-26: 35×14 @2 RIR, 35×11 @2 RIR, 35×11 @2 RIR. Reduce stale goal of 14 to 12; if 35 lb cannot deliver 12 controlled reps at 2 RIR, use the next lighter available dumbbell. Stop at 2 RIR.",
+          "reason": "2026-12-21: single-arm cable lateral raise 20 lb × 16/16/16 at 2 RIR. Move this exercise to Saturday; consolidate 16 reps at 2 RIR after shoulder presses before increasing.",
           "lastSet": {
-            "date": "2026-12-26",
-            "weight": 35,
+            "date": "2026-12-21",
+            "weight": 20,
             "unit": "lb",
-            "reps": 11,
+            "reps": 16,
             "rir": 2,
             "bodyweight": false,
-            "loadSemantics": "per hand"
+            "loadSemantics": "total"
           }
         },
         {

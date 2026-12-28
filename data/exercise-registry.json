@@ -289,6 +289,14 @@
       "name": "Machine Abdominal Crunch",
       "aliases": [],
       "loadSemantics": "total"
+    },
+    {
+      "id": "machine-lateral-raise",
+      "name": "Machine Lateral Raise",
+      "aliases": [
+        "Lateral Raise (Machine)"
+      ],
+      "loadSemantics": "total"
     }
   ]
 }
