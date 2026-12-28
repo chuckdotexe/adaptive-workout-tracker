@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "week-11-lateral-raise-swap-20261228115315764",
-  "updatedAt": "2026-12-28T11:53:15.764Z",
+  "revision": "week-11-sldl-clarification-20261228122133537",
+  "updatedAt": "2026-12-28T12:21:33.537Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -345,18 +345,9 @@
         {
           "exerciseId": "w11d2e2",
           "weight": 175,
-          "targetReps": 10,
+          "targetReps": 9,
           "increment": null,
-          "reason": "2026-12-22: 175×9 @2 RIR, 175×9 @2 RIR, 175×9 @2 RIR. Adopt the demonstrated 175 lb; aim for 10 only with a controlled 3-second eccentric and consistent ROM. No further load increase. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-22",
-            "weight": 175,
-            "unit": "lb",
-            "reps": 9,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
+          "reason": "User clarified current hinge uses nearly straight knees. Previous session on 2026-12-22 was logged as Romanian Deadlift: 175 lb × 9/9/9 at 2 RIR. Retain that load only if the same controlled technique was used; otherwise establish a lower baseline. Confirm 3 × 9–10 with unlocked knees, neutral spine, a 3-second eccentric and 2 RIR before progressing."
         },
         {
           "exerciseId": "w11d2new2",

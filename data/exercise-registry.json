@@ -297,6 +297,16 @@
         "Lateral Raise (Machine)"
       ],
       "loadSemantics": "total"
+    },
+    {
+      "id": "stiff-legged-deadlift",
+      "name": "Stiff-Legged Deadlift",
+      "aliases": [
+        "Stiff-Leg Deadlift",
+        "Stiff Leg Deadlift",
+        "Stiff Legged Deadlift"
+      ],
+      "loadSemantics": "total"
     }
   ]
 }
