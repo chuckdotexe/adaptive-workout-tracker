@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-98c2a9eb-d1e4-490b-a6a8-f952e28930ef",
-  "updatedAt": "2026-12-28T14:23:15.698Z",
+  "revision": "ack-cf7e8910-d01d-42b3-bd94-ce0512392c60",
+  "updatedAt": "2026-12-29T13:26:21.039Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -211,87 +211,12 @@
     },
     {
       "id": "5f93ff89-e4be-4625-9883-c117f1965b64"
+    },
+    {
+      "id": "b93df89d-0144-4651-a870-e502b6828a29"
     }
   ],
   "workouts": [
-    {
-      "week": 11,
-      "day": 2,
-      "dayLabel": "Tuesday - Lower A — Quad Emphasis",
-      "exercises": [
-        {
-          "exerciseId": "w11d2new1",
-          "weight": 360,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "2026-12-22: 360×11 @2 RIR, 360×11 @2 RIR, 360×11 @2 RIR. Build toward three sets of 12. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-22",
-            "weight": 360,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d2e2",
-          "weight": 175,
-          "targetReps": 9,
-          "increment": null,
-          "reason": "User clarified current hinge uses nearly straight knees. Previous session on 2026-12-22 was logged as Romanian Deadlift: 175 lb × 9/9/9 at 2 RIR. Retain that load only if the same controlled technique was used; otherwise establish a lower baseline. Confirm 3 × 9–10 with unlocked knees, neutral spine, a 3-second eccentric and 2 RIR before progressing."
-        },
-        {
-          "exerciseId": "w11d2new2",
-          "weight": 200,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "2026-12-22: 200×10 @2 RIR, 200×10 @2 RIR, 200×10 @2 RIR. Build reps on the same machine; do not equate other machines. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-22",
-            "weight": 200,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d2e3",
-          "weight": 150,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "2026-12-22: 150×11 @2 RIR, 150×10 @2 RIR. Consolidate both sets at 11. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-24",
-            "weight": 150,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d2e4",
-          "weight": 190,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "2026-12-22: 190×13 @2 RIR, 190×13 @2 RIR. Build toward 15 with a controlled stretch. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-22",
-            "weight": 190,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 11,
       "day": 3,
@@ -793,14 +718,92 @@
           }
         }
       ]
+    },
+    {
+      "week": 12,
+      "day": 2,
+      "dayLabel": "Tuesday - Lower A — Quad Emphasis",
+      "exercises": [
+        {
+          "exerciseId": "w12d2new1",
+          "weight": 360,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-22",
+            "weight": 360,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d2e2",
+          "weight": 175,
+          "targetReps": 9,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review."
+        },
+        {
+          "exerciseId": "w12d2new2",
+          "weight": 200,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-22",
+            "weight": 200,
+            "unit": "lb",
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d2e3",
+          "weight": 150,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-24",
+            "weight": 150,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d2e4",
+          "weight": 190,
+          "targetReps": 14,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-22",
+            "weight": 190,
+            "unit": "lb",
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1849:V1870",
-    "verifiedAt": "2026-12-28T14:23:15.698Z",
+    "range": "'Workout Log'!A1871:V1884",
+    "verifiedAt": "2026-12-29T13:26:21.039Z",
     "sessionIds": [
-      "5f93ff89-e4be-4625-9883-c117f1965b64"
+      "b93df89d-0144-4651-a870-e502b6828a29"
     ]
   }
 }
