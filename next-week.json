@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-cf7e8910-d01d-42b3-bd94-ce0512392c60",
-  "updatedAt": "2026-12-29T13:26:21.039Z",
+  "revision": "ack-ca82c26f-a679-4109-81b8-f0f97839d2fc",
+  "updatedAt": "2026-12-30T14:09:21.829Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -214,189 +214,12 @@
     },
     {
       "id": "b93df89d-0144-4651-a870-e502b6828a29"
+    },
+    {
+      "id": "25422a0f-0bda-4dfc-9321-dd3fe188011d"
     }
   ],
   "workouts": [
-    {
-      "week": 11,
-      "day": 3,
-      "dayLabel": "Wednesday - Cardio + Core",
-      "exercises": [
-        {
-          "exerciseId": "w11d3new1",
-          "weight": 200,
-          "targetReps": 10,
-          "increment": null,
-          "reason": "2026-12-26: 200×9 @2 RIR, 200×9 @2 RIR, 200×10 @2 RIR. Reduce the stale goal of 12 after the holiday session; aim for 10 without increasing load. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": 200,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d3e3",
-          "weight": 55,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "2026-12-26: 55×13 @2 RIR, 55×13 @2 RIR. Use the demonstrated 55 lb rather than untested 60; build toward 15 per side. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": 55,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d3e1",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "2026-12-26: 30 min at 2.6 mph, 11% incline. Maintain 30 min at 2.6 mph and 11% incline, conversational pace; reduce incline if foot discomfort or effort rises.",
-          "durationMinutes": 30,
-          "speedMph": 2.6,
-          "inclinePercent": 11.3,
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": null,
-            "reps": 0,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "cardio",
-            "kind": "cardio",
-            "durationMinutes": 30,
-            "speedMph": 2.6,
-            "inclinePercent": 11
-          }
-        }
-      ]
-    },
-    {
-      "week": 11,
-      "day": 4,
-      "dayLabel": "Thursday - Upper B — Back and Chest",
-      "exercises": [
-        {
-          "exerciseId": "w11d4e1",
-          "weight": 160,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "2026-12-23: 160×11 @2 RIR, 160×11 @2 RIR, 160×11 @2 RIR. Build toward three sets of 12. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-23",
-            "weight": 160,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d4new1",
-          "weight": 85,
-          "targetReps": 11,
-          "increment": null,
-          "reason": "2026-12-23: 85×11 @2 RIR, 85×11 @2 RIR, 85×11 @2 RIR, 85×10 @2 RIR. Consolidate four sets of 11 before increasing load; weight per hand. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-23",
-            "weight": 85,
-            "unit": "lb",
-            "reps": 10,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w11d4new2",
-          "weight": 205,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "2026-12-23: 205×11 @2 RIR, 205×11 @2 RIR, 205×11 @2 RIR. Build toward three sets of 12. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-23",
-            "weight": 205,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d4new3",
-          "weight": 230,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "2026-12-23: 230×12 @2 RIR, 230×12 @2 RIR. Adopt demonstrated 230 lb instead of stale 220; build reps. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-23",
-            "weight": 230,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d4e5",
-          "weight": 130,
-          "targetReps": 19,
-          "increment": null,
-          "reason": "2026-12-23: 130×20 @2 RIR, 130×20 @2 RIR, 130×18 @2 RIR. Adopt demonstrated 130 lb instead of stale 120; focus on consistency, not extra load. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-23",
-            "weight": 130,
-            "unit": "lb",
-            "reps": 18,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d4e6",
-          "weight": 100,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "2026-12-23: 100×12 @2 RIR, 100×12 @2 RIR. Adopt demonstrated 100 lb machine setting instead of stale 95; build reps. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-23",
-            "weight": 100,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d4new4",
-          "weight": 75,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "2026-12-23: 75×13 @2 RIR, 75×12 @2 RIR. Consolidate both sets at 13. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-23",
-            "weight": 75,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 11,
       "day": 5,
@@ -796,14 +619,194 @@
           }
         }
       ]
+    },
+    {
+      "week": 12,
+      "day": 3,
+      "dayLabel": "Wednesday - Cardio + Core",
+      "exercises": [
+        {
+          "exerciseId": "w12d3new1",
+          "weight": 200,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": 200,
+            "unit": "lb",
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d3e3",
+          "weight": 55,
+          "targetReps": 14,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": 55,
+            "unit": "lb",
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d3e1",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "durationMinutes": 30,
+          "speedMph": 2.6,
+          "inclinePercent": 11.3,
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": null,
+            "reps": 0,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "cardio",
+            "kind": "cardio",
+            "durationMinutes": 30,
+            "speedMph": 2.6,
+            "inclinePercent": 11
+          }
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "day": 4,
+      "dayLabel": "Thursday - Upper B — Back and Chest",
+      "exercises": [
+        {
+          "exerciseId": "w12d4e1",
+          "weight": 160,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-23",
+            "weight": 160,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d4new1",
+          "weight": 85,
+          "targetReps": 11,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-23",
+            "weight": 85,
+            "unit": "lb",
+            "reps": 10,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w12d4new2",
+          "weight": 205,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-23",
+            "weight": 205,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d4new3",
+          "weight": 230,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-23",
+            "weight": 230,
+            "unit": "lb",
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d4e5",
+          "weight": 130,
+          "targetReps": 19,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-23",
+            "weight": 130,
+            "unit": "lb",
+            "reps": 18,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d4e6",
+          "weight": 100,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-23",
+            "weight": 100,
+            "unit": "lb",
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d4new4",
+          "weight": 75,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-23",
+            "weight": 75,
+            "unit": "lb",
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1871:V1884",
-    "verifiedAt": "2026-12-29T13:26:21.039Z",
+    "range": "'Workout Log'!A1885:V1904",
+    "verifiedAt": "2026-12-30T14:09:21.829Z",
     "sessionIds": [
-      "b93df89d-0144-4651-a870-e502b6828a29"
+      "25422a0f-0bda-4dfc-9321-dd3fe188011d"
     ]
   }
 }
