@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-ca82c26f-a679-4109-81b8-f0f97839d2fc",
-  "updatedAt": "2026-12-30T14:09:21.829Z",
+  "revision": "ack-83cfa5c1-5366-4b71-bd0a-c22ea2df3767",
+  "updatedAt": "2026-12-31T13:46:22.602Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -217,118 +217,12 @@
     },
     {
       "id": "25422a0f-0bda-4dfc-9321-dd3fe188011d"
+    },
+    {
+      "id": "d018ed52-a225-45e1-a82e-f522a8baa4a3"
     }
   ],
   "workouts": [
-    {
-      "week": 11,
-      "day": 5,
-      "dayLabel": "Friday - Lower B — Glute Emphasis",
-      "exercises": [
-        {
-          "exerciseId": "w11d5new1",
-          "weight": 90,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "2026-12-24: 90×12 @2 RIR, 90×12 @2 RIR, 90×12 @2 RIR. Build reps at the established load. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-24",
-            "weight": 90,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d5e1",
-          "weight": 200,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "2026-12-24: 200×13 @2 RIR, 200×13 @2 RIR. Build toward two sets of 15 before attempting a heavier load. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-24",
-            "weight": 200,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d5new2",
-          "weight": 85,
-          "targetReps": 15,
-          "increment": null,
-          "reason": "2026-12-24: 85×13 @4 RIR, 85×15 @2 RIR. First set had headroom and final set reached 15; aim for both at 15 per leg, then reassess. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-24",
-            "weight": 85,
-            "unit": "lb",
-            "reps": 15,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per leg"
-          }
-        },
-        {
-          "exerciseId": "w11d5e3",
-          "weight": 150,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "2026-12-24: 150×11 @2 RIR, 150×11 @2 RIR. Build reps at established load. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-24",
-            "weight": 150,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d5e5",
-          "weight": 340,
-          "targetReps": 17,
-          "increment": null,
-          "reason": "2026-12-24: 340×16 @2 RIR, 340×16 @2 RIR. Consolidate demonstrated 340 lb and build reps. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-24",
-            "weight": 340,
-            "unit": "lb",
-            "reps": 16,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d5e7",
-          "weight": null,
-          "targetReps": 1,
-          "increment": null,
-          "reason": "2026-12-24: 10 min at 2.7 mph, 13% incline. Maintain planned 10 min at 2.8 mph and 12% incline; lower intensity if needed to maintain comfortable pace.",
-          "durationMinutes": 10,
-          "speedMph": 2.8,
-          "inclinePercent": 12,
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": null,
-            "reps": 0,
-            "rir": null,
-            "bodyweight": false,
-            "loadSemantics": "cardio",
-            "kind": "cardio",
-            "durationMinutes": 30,
-            "speedMph": 2.6,
-            "inclinePercent": 11
-          }
-        }
-      ]
-    },
     {
       "week": 11,
       "day": 6,
@@ -799,14 +693,123 @@
           }
         }
       ]
+    },
+    {
+      "week": 12,
+      "day": 5,
+      "dayLabel": "Friday - Lower B — Glute Emphasis",
+      "exercises": [
+        {
+          "exerciseId": "w12d5new1",
+          "weight": 90,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-24",
+            "weight": 90,
+            "unit": "lb",
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d5e1",
+          "weight": 200,
+          "targetReps": 14,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-24",
+            "weight": 200,
+            "unit": "lb",
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d5new2",
+          "weight": 85,
+          "targetReps": 15,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-24",
+            "weight": 85,
+            "unit": "lb",
+            "reps": 15,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per leg"
+          }
+        },
+        {
+          "exerciseId": "w12d5e3",
+          "weight": 150,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-24",
+            "weight": 150,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d5e5",
+          "weight": 340,
+          "targetReps": 17,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-24",
+            "weight": 340,
+            "unit": "lb",
+            "reps": 16,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d5e7",
+          "weight": null,
+          "targetReps": 1,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "durationMinutes": 10,
+          "speedMph": 2.8,
+          "inclinePercent": 12,
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": null,
+            "reps": 0,
+            "rir": null,
+            "bodyweight": false,
+            "loadSemantics": "cardio",
+            "kind": "cardio",
+            "durationMinutes": 30,
+            "speedMph": 2.6,
+            "inclinePercent": 11
+          }
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1885:V1904",
-    "verifiedAt": "2026-12-30T14:09:21.829Z",
+    "range": "'Workout Log'!A1905:V1916",
+    "verifiedAt": "2026-12-31T13:46:22.602Z",
     "sessionIds": [
-      "25422a0f-0bda-4dfc-9321-dd3fe188011d"
+      "d018ed52-a225-45e1-a82e-f522a8baa4a3"
     ]
   }
 }
