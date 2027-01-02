@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": "ack-83cfa5c1-5366-4b71-bd0a-c22ea2df3767",
-  "updatedAt": "2026-12-31T13:46:22.602Z",
+  "revision": "ack-8dd02f3b-b061-49fe-9526-ccb11d48a3de",
+  "updatedAt": "2027-01-02T13:26:07.664Z",
   "processedSessions": [
     {
       "id": "b4774b22-e8b1-406f-914c-cab7b67a2f86",
@@ -220,112 +220,12 @@
     },
     {
       "id": "d018ed52-a225-45e1-a82e-f522a8baa4a3"
+    },
+    {
+      "id": "b47c65fc-ffa3-4600-83e1-1bbb010814ef"
     }
   ],
   "workouts": [
-    {
-      "week": 11,
-      "day": 6,
-      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
-      "exercises": [
-        {
-          "exerciseId": "w11d6new1",
-          "weight": 65,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "2026-12-26: 65×11 @2 RIR, 65×11 @2 RIR, 65×11 @2 RIR. Build toward three sets of 12 per hand; avoid adding load. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": 65,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w11d6e11",
-          "weight": 20,
-          "targetReps": 16,
-          "increment": null,
-          "reason": "2026-12-21: single-arm cable lateral raise 20 lb × 16/16/16 at 2 RIR. Move this exercise to Saturday; consolidate 16 reps at 2 RIR after shoulder presses before increasing.",
-          "lastSet": {
-            "date": "2026-12-21",
-            "weight": 20,
-            "unit": "lb",
-            "reps": 16,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d6e4",
-          "weight": 70,
-          "targetReps": 12,
-          "increment": null,
-          "reason": "2026-12-26: 70×13 @2 RIR, 70×12 @2 RIR, 70×11 @2 RIR. Consolidate 12 reps without grinding; reduce reps if needed to maintain 2 RIR. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": 70,
-            "unit": "lb",
-            "reps": 11,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d6e7",
-          "weight": 30,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "2026-12-26: 30×13 @2 RIR, 30×13 @2 RIR, 30×12 @2 RIR. Build toward three sets of 13 per side without sacrificing form. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": 30,
-            "unit": "lb",
-            "reps": 12,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        },
-        {
-          "exerciseId": "w11d6e8",
-          "weight": 35,
-          "targetReps": 14,
-          "increment": null,
-          "reason": "2026-12-26: 35×13 @2 RIR, 35×13 @2 RIR. Build toward two sets of 14 per hand. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": 35,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "per hand"
-          }
-        },
-        {
-          "exerciseId": "w11d6e10",
-          "weight": 90,
-          "targetReps": 13,
-          "increment": null,
-          "reason": "2026-12-26: 90×12 @2 RIR, 90×13 @2 RIR, 90×13 @2 RIR. Consolidate all three sets at 13 with controlled spinal flexion. Stop at 2 RIR.",
-          "lastSet": {
-            "date": "2026-12-26",
-            "weight": 90,
-            "unit": "lb",
-            "reps": 13,
-            "rir": 2,
-            "bodyweight": false,
-            "loadSemantics": "total"
-          }
-        }
-      ]
-    },
     {
       "week": 12,
       "day": 1,
@@ -802,14 +702,117 @@
           }
         }
       ]
+    },
+    {
+      "week": 12,
+      "day": 6,
+      "dayLabel": "Saturday - Upper C — Shoulders and Arms",
+      "exercises": [
+        {
+          "exerciseId": "w12d6new1",
+          "weight": 65,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": 65,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w12d6e11",
+          "weight": 20,
+          "targetReps": 16,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-21",
+            "weight": 20,
+            "unit": "lb",
+            "reps": 16,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d6e4",
+          "weight": 70,
+          "targetReps": 12,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": 70,
+            "unit": "lb",
+            "reps": 11,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d6e7",
+          "weight": 30,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": 30,
+            "unit": "lb",
+            "reps": 12,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        },
+        {
+          "exerciseId": "w12d6e8",
+          "weight": 35,
+          "targetReps": 14,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": 35,
+            "unit": "lb",
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "per hand"
+          }
+        },
+        {
+          "exerciseId": "w12d6e10",
+          "weight": 90,
+          "targetReps": 13,
+          "increment": null,
+          "reason": "Carry forward existing prescription pending weekly progression review.",
+          "lastSet": {
+            "date": "2026-12-26",
+            "weight": 90,
+            "unit": "lb",
+            "reps": 13,
+            "rir": 2,
+            "bodyweight": false,
+            "loadSemantics": "total"
+          }
+        }
+      ]
     }
   ],
   "sheetsReceipt": {
     "spreadsheetId": "1sNIsfGpvUEk_qcd5oj23vur7xdBFrBC4NfxOs6WVML4",
-    "range": "'Workout Log'!A1905:V1916",
-    "verifiedAt": "2026-12-31T13:46:22.602Z",
+    "range": "'Workout Log'!A1917:V1933",
+    "verifiedAt": "2027-01-02T13:26:07.664Z",
     "sessionIds": [
-      "d018ed52-a225-45e1-a82e-f522a8baa4a3"
+      "b47c65fc-ffa3-4600-83e1-1bbb010814ef"
     ]
   }
 }
